@@ -131,6 +131,13 @@
     </div>
   </div>
 
+  <h2>Estadísticas</h2>
+  <div class="card">
+    <button class="btn" id="bGuardar">📊 Guardar en estadísticas</button>
+    <p class="hint" id="estGuardar">Cuando el reparto sea definitivo, guárdalo: las estadísticas se actualizan solas en 1-2 minutos.</p>
+    <p class="hint" id="zonaToken" hidden>Este móvil tiene guardada la clave de GitHub. <a href="#" id="bOlvidar">Olvidar clave</a></p>
+  </div>
+
   <div class="acts" style="margin-top:30px"><button class="btn peligro" id="bNueva">Empezar una noche nueva</button></div>
 </div>
 <div class="toast" id="toast"></div>
@@ -395,6 +402,76 @@ $("bNueva").onclick = () => {
   S = {...nueva(), inicio, n, dur, acto, pasillo, hab};
   pintarCfg(); pintar();
 };
+
+/* ---------- guardar la noche en GitHub (el repositorio hace de base de datos) ---------- */
+const REPO = "AngelGarcia/AdoracionNocturna", ARCHIVO = "turnos_adoracion.json", KEY_TOKEN = "reparto-token-github";
+const API = `https://api.github.com/repos/${REPO}/contents/${ARCHIVO}`;
+const b64ATexto = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g, "")), c => c.charCodeAt(0)));
+const textoAB64 = t => {
+  const b = new TextEncoder().encode(t); let s = "";
+  for(let i=0; i<b.length; i+=0x8000) s += String.fromCharCode(...b.subarray(i, i+0x8000));
+  return btoa(s);
+};
+const pintarToken = () => { $("zonaToken").hidden = !localStorage.getItem(KEY_TOKEN); };
+
+function pedirToken(){
+  let t = localStorage.getItem(KEY_TOKEN);
+  if(t) return t;
+  t = (prompt("Pega la clave de GitHub (token) para guardar en las estadísticas.\nSolo hace falta la primera vez en este móvil.") || "").trim();
+  if(!t) return null;
+  localStorage.setItem(KEY_TOKEN, t); pintarToken();
+  return t;
+}
+
+/* misma estructura que extraer_turnos.py: los turnos vacíos no se guardan */
+function entradaNoche(){
+  const T = turnos();
+  const tt = T.map((t,i) => ({hora_inicio:t.i, hora_fin:t.f, personas:S.gente.filter(g => g.turno===i).map(g => g.nombre)}))
+    .filter(t => t.personas.length);
+  return {fecha:S.fecha, turnos:tt, todas_personas:[...new Set(tt.flatMap(t => t.personas))].sort()};
+}
+
+async function guardarEnGitHub(){
+  if(!S.gente.length){ toast("No hay nadie en la lista"); return; }
+  const sinTurno = S.gente.filter(g => g.turno==null);
+  if(sinTurno.length){ toast("Hay adoradores sin turno"); return; }
+  const token = pedirToken(); if(!token) return;
+  const cab = {Authorization:`Bearer ${token}`, Accept:"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28"};
+  const b = $("bGuardar"), txt = b.textContent;
+  b.disabled = true; b.textContent = "Guardando…";
+  try{
+    const r = await fetch(`${API}?ref=main`, {headers:cab, cache:"no-store"});
+    if(r.status===401 || r.status===403 || r.status===404){
+      localStorage.removeItem(KEY_TOKEN); pintarToken();
+      throw new Error("la clave de GitHub no es válida o no tiene permiso. Vuelve a intentarlo con una clave correcta");
+    }
+    if(!r.ok) throw new Error(`GitHub respondió ${r.status}`);
+    const actual = await r.json();
+    const datos = JSON.parse(b64ATexto(actual.content));
+    const noche = entradaNoche(), f = S.fecha.split("-").reverse().join("/");
+    const i = datos.findIndex(d => d.fecha===noche.fecha);
+    if(i>=0 && !confirm(`Ya hay una vigilia guardada el ${f}. ¿Sustituirla por este reparto?`)) return;
+    if(i>=0) datos[i] = noche; else datos.push(noche);
+    datos.sort((a,b) => a.fecha.localeCompare(b.fecha));
+    const w = await fetch(API, {method:"PUT", headers:cab, body:JSON.stringify({
+      message:`Vigilia ${f} (desde el reparto)`, branch:"main", sha:actual.sha,
+      content:textoAB64(JSON.stringify(datos, null, 2))})});
+    if(w.status===409) throw new Error("alguien ha guardado a la vez. Vuelve a pulsar el botón");
+    if(!w.ok) throw new Error(`GitHub respondió ${w.status}`);
+    $("estGuardar").textContent = `✅ Vigilia del ${f} guardada. Las estadísticas estarán al día en 1-2 minutos.`;
+    toast("Guardado en estadísticas");
+  }catch(err){
+    alert("No se pudo guardar: " + err.message);
+  }finally{
+    b.disabled = false; b.textContent = txt;
+  }
+}
+$("bGuardar").onclick = guardarEnGitHub;
+$("bOlvidar").onclick = e => {
+  e.preventDefault();
+  if(confirm("¿Olvidar la clave de GitHub en este móvil?")){ localStorage.removeItem(KEY_TOKEN); pintarToken(); }
+};
+pintarToken();
 
 ajustarTurnos();
 pintarCfg();

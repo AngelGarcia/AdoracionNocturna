@@ -1296,6 +1296,17 @@ activar("tAnio");
 with open("estadisticas.html", "w", encoding="utf-8") as f:
     f.write(HTML.replace("__DATA__", payload))
 
+# turnos_verificacion.txt: copia legible del JSON (nombres tal cual, sin alias)
+with open("turnos_verificacion.txt", "w", encoding="utf-8") as f:
+    for r in DATOS:
+        f.write(f"{'=' * 60}\n")
+        f.write(f"FECHA ADORACIÓN: {r['fecha']}\n")
+        f.write(f"Asistentes ({len(r['todas_personas'])}): {', '.join(r['todas_personas'])}\n")
+        f.write("Turnos:\n")
+        for t in r["turnos"]:
+            f.write(f"  {t['hora_inicio']} - {t['hora_fin']}: {', '.join(t['personas'])}\n")
+        f.write("\n")
+
 # ---------- reparto.html: catálogo de adoradores para autocompletar ----------
 veces, ultima = {}, {}
 for a in adoraciones:
