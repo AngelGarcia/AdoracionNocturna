@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reparto de turnos · Adoración Nocturna</title>
+<style>
+  :root{
+    --bg:#0f1117; --panel:#171a23; --panel2:#1e222d; --line:#2a2f3d;
+    --tx:#e6e8ee; --tx2:#9aa3b8; --acc:#7c9cff; --acc2:#f0b86e; --ok:#6ee7a8; --ko:#ff9b8a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);
+       font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 14px 80px}
+  a{color:var(--acc)}
+  h1{font-size:22px;margin:0}
+  .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  h2{font-size:16px;margin:26px 0 10px;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:4px;height:16px;background:var(--acc);border-radius:2px}
+  h2 .n{color:var(--tx2);font-weight:400}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .muted{color:var(--tx2)}
+  .hint{color:var(--tx2);font-size:12.5px;margin:8px 0 0}
+  input,select,textarea,button{font:inherit;color:var(--tx)}
+  input,select,textarea{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:-1px}
+  .cfg{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+  .cfg label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--tx2)}
+  .cfg input,.cfg select{width:100%}
+  .btn{border:0;border-radius:10px;padding:11px 16px;font-weight:650;cursor:pointer;background:var(--ok);color:#0b0d12}
+  .btn.wa{background:#25d366}
+  .btn.sec{background:var(--panel2);color:var(--tx);border:1px solid var(--line);font-weight:500}
+  .btn.peligro{background:transparent;color:var(--ko);border:1px solid #ff9b8a55;font-weight:500}
+  .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .buscar{position:relative}
+  .buscar input{width:100%;font-size:16px;padding:12px}
+  .sug{position:absolute;left:0;right:0;top:100%;z-index:5;margin:4px 0 0;padding:4px;list-style:none;
+    background:var(--panel2);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0008}
+  .sug li{padding:9px 10px;border-radius:7px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+  .sug li small{color:var(--tx2)}
+  .sug li.on,.sug li:hover{background:#2a3350}
+  .sug li.alta{color:var(--ok)}
+  .fila{display:grid;grid-template-columns:1fr auto auto auto;gap:8px;align-items:center;
+    padding:8px 0;border-bottom:1px solid var(--line)}
+  .fila:last-child{border-bottom:0}
+  .fila .nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .fila select{padding:7px 6px;max-width:150px}
+  .ico{background:var(--panel2);border:1px solid var(--line);border-radius:8px;width:38px;height:36px;cursor:pointer;font-size:16px}
+  .ico.off{opacity:.45}
+  .badge{display:inline-block;font-size:10.5px;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:1px;
+    background:rgba(240,184,110,.15);color:var(--acc2);font-weight:600}
+  .badge.nuevo{background:rgba(110,231,168,.14);color:var(--ok)}
+  .turno{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+  .turno:last-child{border-bottom:0}
+  .turno .h{color:var(--acc2);font-weight:600;font-variant-numeric:tabular-nums}
+  .turno .c{color:var(--tx2);font-size:12px}
+  .vacio{color:var(--ko)}
+  .hab{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+  .hab:last-child{border-bottom:0}
+  .hab b{color:var(--acc)}
+  .aviso{background:rgba(255,155,138,.1);border:1px solid #ff9b8a55;color:var(--ko);border-radius:10px;padding:10px 12px;margin-top:10px}
+  textarea{width:100%;min-height:340px;font:13.5px/1.45 ui-monospace,Consolas,monospace;resize:vertical}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#2a3350;padding:10px 16px;
+    border-radius:10px;box-shadow:0 10px 30px #0008;opacity:0;transition:opacity .2s;pointer-events:none}
+  .toast.on{opacity:1}
+  @media(max-width:520px){
+    .fila{gap:6px}
+    .fila select{max-width:112px;font-size:13.5px}
+    .ico{width:34px}
+    .turno{grid-template-columns:96px 1fr}
+  }
+  @media(max-width:340px){
+    .fila{grid-template-columns:1fr auto auto;grid-template-areas:"nm nm x" "sel sel hab"}
+    .fila .nm{grid-area:nm}.fila select{grid-area:sel;max-width:none;width:100%}
+    .fila .hb{grid-area:hab}.fila .x{grid-area:x}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <h1>Reparto de turnos</h1>
+    <a href="estadisticas.html">← Estadísticas</a>
+  </div>
+  <p class="muted" style="margin:4px 0 0">Adoración Nocturna · San Francisco Javier</p>
+
+  <h2>La noche</h2>
+  <div class="card">
+    <div class="cfg">
+      <label>Fecha<input type="date" id="cFecha"></label>
+      <label>Primer turno<input type="time" id="cInicio" step="900"></label>
+      <label>Nº de turnos<input type="number" id="cN" min="1" max="12"></label>
+      <label>Duración (min)<input type="number" id="cDur" min="15" max="180" step="15"></label>
+      <label>Acto final<input type="text" id="cActo" placeholder="Santa Misa"></label>
+      <label>Pasillo<input type="text" id="cPasillo" maxlength="12"></label>
+      <label>Habitaciones dobles<input type="number" id="cHab" min="0" max="40"></label>
+    </div>
+  </div>
+
+  <h2>Adoradores presentes <span class="n" id="nPres"></span></h2>
+  <div class="card">
+    <div class="buscar">
+      <input type="text" id="qNombre" placeholder="Escribe un nombre…" autocomplete="off" autocapitalize="words" enterkeyhint="done">
+      <ul class="sug" id="sug" hidden></ul>
+    </div>
+    <div id="lista" style="margin-top:8px"></div>
+    <p class="hint">Turno «Auto»: se reparte para equilibrar los turnos. Elige un turno para fijarlo.
+      Los Tarsicios entran fijos en el primer turno. 🛏️ = necesita habitación · 🚪 = se va tras su turno.</p>
+  </div>
+
+  <h2>Turnos</h2>
+  <div class="card">
+    <div id="turnos"></div>
+    <div class="acts"><button class="btn sec" id="bSortear">🔀 Volver a sortear los «Auto»</button></div>
+  </div>
+
+  <h2>Habitaciones <span class="n" id="nHab"></span></h2>
+  <div class="card">
+    <div id="habs"></div>
+    <div id="habAviso"></div>
+  </div>
+
+  <h2>Mensaje para WhatsApp</h2>
+  <div class="card">
+    <textarea id="msg" spellcheck="false"></textarea>
+    <p class="hint">Puedes retocar el texto antes de enviarlo; si cambias el reparto se vuelve a generar.</p>
+    <div class="acts">
+      <button class="btn wa" id="bWa">Enviar por WhatsApp</button>
+      <button class="btn sec" id="bCopiar">📋 Copiar</button>
+    </div>
+  </div>
+
+  <div class="acts" style="margin-top:30px"><button class="btn peligro" id="bNueva">Empezar una noche nueva</button></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(() => {
+const D = {"personas":[{"n":"Alejandro","v":1,"u":"2018-08-02"},{"n":"Alejandro Pollicino","v":1,"u":"2026-03-12"},{"n":"Ana Medina","v":3,"u":"2024-07-18"},{"n":"Andrés Arévalo","v":1,"u":"2025-04-10"},{"n":"Antonio Gausi","v":8,"u":"2022-02-10"},{"n":"Antonio Melgarejo","v":2,"u":"2020-05-14"},{"n":"Antonio Pérez-Mosso","v":29,"u":"2026-12-10"},{"n":"Antonio Vargas","v":1,"u":"2021-05-13"},{"n":"Aránzazu","v":1,"u":"2025-04-10"},{"n":"Berardo Castiñeira","v":34,"u":"2026-12-10"},{"n":"Berardo Castiñeira Lorenzo","v":1,"u":"2026-09-10"},{"n":"Bernardo Pollicino","v":106,"u":"2026-12-10"},{"n":"Blanca Lizárraga","v":2,"u":"2026-08-06"},{"n":"Blas Granada","v":1,"u":"2025-03-13"},{"n":"Borja Parrondo","v":4,"u":"2022-03-10"},{"n":"Borja Vargas","v":1,"u":"2026-01-08"},{"n":"Carlos","v":1,"u":"2022-07-21"},{"n":"Carmen","v":2,"u":"2024-08-01"},{"n":"Carmen Cabrerizo","v":2,"u":"2018-11-08"},{"n":"Carmen Pérez-Mosso","v":1,"u":"2018-11-08"},{"n":"Clara Tendero","v":1,"u":"2018-11-08"},{"n":"Cris Pulido","v":1,"u":"2018-08-02"},{"n":"Cris Velasco","v":4,"u":"2022-08-04"},{"n":"Cristina Fuentes","v":2,"u":"2020-08-06"},{"n":"Daniel Lozano","v":37,"u":"2021-12-09"},{"n":"David Fernández","v":2,"u":"2020-05-14"},{"n":"Diego D'Arche","v":1,"u":"2026-10-08"},{"n":"Emilio Carpio","v":3,"u":"2026-05-14"},{"n":"Espe Navarro","v":1,"u":"2018-11-08"},{"n":"Fernando Pollicino","v":6,"u":"2025-07-17"},{"n":"Flora","v":1,"u":"2025-04-10"},{"n":"Francisco de Asís Serna","v":1,"u":"2022-04-07"},{"n":"Gabi","v":1,"u":"2017-02-09"},{"n":"Gonzalo Ulloa","v":29,"u":"2026-11-12"},{"n":"Ignacio Castiñeira","v":7,"u":"2026-12-10"},{"n":"Inés Díez","v":1,"u":"2018-11-08"},{"n":"Irene Sánchez","v":1,"u":"2018-11-08"},{"n":"Isabella","v":1,"u":"2024-08-01"},{"n":"Jaime Terres","v":1,"u":"2025-05-08"},{"n":"Jaume Vives","v":3,"u":"2026-12-10"},{"n":"Javi Echeve","v":1,"u":"2026-09-10"},{"n":"Javier López","v":38,"u":"2026-12-10"},{"n":"Javier Pollicino","v":50,"u":"2026-02-12"},{"n":"Javier Pérez-Mosso","v":1,"u":"2026-08-06"},{"n":"Javier Rabentos","v":1,"u":"2019-04-11"},{"n":"Javier Rodríguez","v":41,"u":"2026-12-10"},{"n":"Jerónimo","v":21,"u":"2026-12-10"},{"n":"Jesús Lozano","v":2,"u":"2019-09-12"},{"n":"Jesús Serna","v":95,"u":"2026-12-10"},{"n":"Jose Antonio","v":3,"u":"2018-10-11"},{"n":"Jose Garcia Polavieja","v":4,"u":"2016-11-10"},{"n":"Josito Carreras","v":19,"u":"2024-12-12"},{"n":"José","v":1,"u":"2018-12-13"},{"n":"José Carlos","v":61,"u":"2026-10-08"},{"n":"José Luis Ayllón","v":1,"u":"2018-11-08"},{"n":"José Luis Lebredo","v":2,"u":"2022-10-13"},{"n":"José Luis Parrondo","v":21,"u":"2026-01-08"},{"n":"José Manuel Vives","v":6,"u":"2025-08-07"},{"n":"José María B.","v":1,"u":"2026-02-12"},{"n":"José Palomar","v":6,"u":"2017-08-03"},{"n":"Juan Corchado","v":1,"u":"2026-06-12"},{"n":"Juan Ignacio","v":1,"u":"2018-11-08"},{"n":"Juan Pollicino","v":5,"u":"2026-05-14"},{"n":"Juan Pollicino Cabrerizo","v":0,"u":""},{"n":"Juanjo","v":17,"u":"2026-12-10"},{"n":"Julen","v":1,"u":"2017-06-08"},{"n":"Julen Barinaga","v":1,"u":"2016-11-10"},{"n":"Leticia","v":1,"u":"2017-08-03"},{"n":"Leyre","v":1,"u":"2022-08-04"},{"n":"Lucas Rivilla","v":6,"u":"2017-06-08"},{"n":"Luis Fernández","v":1,"u":"2018-09-13"},{"n":"Luis Pollicino Ganuza","v":4,"u":"2026-12-10"},{"n":"Luis Zayas","v":54,"u":"2026-12-10"},{"n":"Luis Zayas Jr","v":2,"u":"2026-05-14"},{"n":"Lurdes","v":1,"u":"2026-08-06"},{"n":"Magdalena Pollicino","v":9,"u":"2026-08-06"},{"n":"Maite","v":1,"u":"2017-08-03"},{"n":"Maria","v":1,"u":"2019-08-01"},{"n":"Marta","v":3,"u":"2025-04-10"},{"n":"María Pola","v":1,"u":"2025-07-17"},{"n":"Miguel Jiménez de Cisneros","v":21,"u":"2021-05-13"},{"n":"Miguel Serrano","v":2,"u":"2020-04-09"},{"n":"Miriam García Medina","v":1,"u":"2026-08-06"},{"n":"Mirian","v":1,"u":"2026-08-06"},{"n":"Nicolás Azofra","v":3,"u":"2026-10-08"},{"n":"Nuria Díez","v":1,"u":"2018-11-08"},{"n":"P. Daniel","v":1,"u":"2018-06-14"},{"n":"P. Enrique","v":36,"u":"2026-09-10"},{"n":"P. Gabriel","v":1,"u":"2024-05-09"},{"n":"P. Ignacio","v":1,"u":"2023-02-09"},{"n":"P. Juan","v":1,"u":"2020-08-06"},{"n":"P. Juan Ganuza","v":1,"u":"2026-12-10"},{"n":"P. Pablo","v":2,"u":"2023-01-12"},{"n":"P. Pedro","v":1,"u":"2019-09-12"},{"n":"P. Rubén","v":1,"u":"2018-06-14"},{"n":"P. Ángel Luis","v":1,"u":"2025-09-11"},{"n":"Pablo Garcia","v":1,"u":"2018-02-08"},{"n":"Pablo Pollicino","v":31,"u":"2026-12-10"},{"n":"Pablo Pérez-Mosso","v":1,"u":"2026-08-06"},{"n":"Paul","v":25,"u":"2021-03-11"},{"n":"Paula Garibay","v":3,"u":"2026-08-06"},{"n":"Paz","v":1,"u":"2018-11-08"},{"n":"Pepe Azofra","v":84,"u":"2026-12-10"},{"n":"Pepe Lara","v":8,"u":"2026-03-12"},{"n":"Pilar Cardenas","v":3,"u":"2026-08-06"},{"n":"Pilar G.","v":1,"u":"2025-07-17"},{"n":"Ramiro Pollicino","v":63,"u":"2026-12-10"},{"n":"Reyes Palomar","v":2,"u":"2018-11-08"},{"n":"Roberto López","v":24,"u":"2020-04-09"},{"n":"Rocio Palomar","v":4,"u":"2026-08-06"},{"n":"Roció Cabrerizo","v":1,"u":"2018-11-08"},{"n":"Rodrigo Castiñeira","v":3,"u":"2026-12-10"},{"n":"Rodrigo L.","v":1,"u":"2026-02-12"},{"n":"Rubén Barrial","v":1,"u":"2026-10-08"},{"n":"Santiago Echeve","v":1,"u":"2026-09-10"},{"n":"Sara Garcia","v":2,"u":"2018-11-08"},{"n":"Sara Morais","v":1,"u":"2018-11-08"},{"n":"Segundo Llorente","v":8,"u":"2021-06-10"},{"n":"Tere Cabrerizo","v":4,"u":"2026-08-06"},{"n":"Teresa","v":1,"u":"2024-08-01"},{"n":"Tomás Pollicino López","v":1,"u":"2026-05-14"},{"n":"Verónica","v":1,"u":"2018-08-02"},{"n":"Xavi Serra","v":1,"u":"2016-11-10"},{"n":"y Miguel Ángel","v":1,"u":"2018-11-08"},{"n":"Álvaro","v":6,"u":"2018-08-02"},{"n":"Ángel García","v":86,"u":"2026-12-10"},{"n":"Ángel García Medina","v":1,"u":"2026-05-14"}],"alias":{"Berna":"Bernardo Pollicino","Bernardo":"Bernardo Pollicino","Bernardo P.":"Bernardo Pollicino","Angel":"Ángel García","Angel G.":"Ángel García","Angelillo":"Ángel García","Ángel":"Ángel García","Ángel G.":"Ángel García","Ángel Garcia":"Ángel García","JL Parrondo":"José Luis Parrondo","Jose Luis":"José Luis Parrondo","José Luis":"José Luis Parrondo","José Luis P.":"José Luis Parrondo","Javi R.":"Javier Rodríguez","Javi Rodríguez":"Javier Rodríguez","Javier R.":"Javier Rodríguez","Javi P.":"Javier Pollicino","Javi Poli":"Javier Pollicino","Javi Pollicino":"Javier Pollicino","Javier P.":"Javier Pollicino","Javi L.":"Javier López","Javi L":"Javier López","Javi Lopez":"Javier López","Javi López":"Javier López","Javier L.":"Javier López","Pepe":"Pepe Azofra","Pepe A.":"Pepe Azofra","Pepe L.":"Pepe Lara","Jose Carlos":"José Carlos","José C.":"José Carlos","Roberto":"Roberto López","Pablo Poli":"Pablo Pollicino","Pablo P.":"Pablo Pollicino","Rami":"Ramiro Pollicino","Ramiro":"Ramiro Pollicino","Luis Z.":"Luis Zayas","Luis. Zayas":"Luis Zayas","Luiszayasjunior":"Luis Zayas Jr","Luis Zayas (hijo)":"Luis Zayas Jr","Dani":"Daniel Lozano","Daniel":"Daniel Lozano","Dani Lozano":"Daniel Lozano","Jesus":"Jesús Serna","Jesús":"Jesús Serna","Jesús S.":"Jesús Serna","Berardo":"Berardo Castiñeira","Ignacio Castiñeira Lorenzo":"Ignacio Castiñeira","Rodrigo Castiñeira Lorenzo":"Rodrigo Castiñeira","Jero":"Jerónimo","Jero B.":"Jerónimo","Jero Bergado":"Jerónimo","Jeronimo":"Jerónimo","Lucas":"Lucas Rivilla","Miguel Cisneros":"Miguel Jiménez de Cisneros","Miguel J.":"Miguel Jiménez de Cisneros","Miguel Jiménez":"Miguel Jiménez de Cisneros","Jose Palomar":"José Palomar","Jose Garcia Pola":"Jose Garcia Polavieja","José García":"Jose Garcia Polavieja","José Pola":"Jose Garcia Polavieja","Polavieja":"Jose Garcia Polavieja","Josito":"Josito Carreras","José María Carrera":"Josito Carreras","Gonzalo":"Gonzalo Ulloa","Gonzalo U.":"Gonzalo Ulloa","Antonio P-M":"Antonio Pérez-Mosso","Antonio PM":"Antonio Pérez-Mosso","Antonio P.M":"Antonio Pérez-Mosso","Antonio P.M.":"Antonio Pérez-Mosso","Antonio Pérez":"Antonio Pérez-Mosso","Gausi":"Antonio Gausi","D. Juan Pollicino":"Juan Pollicino","P. Juan Pollicino":"Juan Pollicino","Juanjo Sanchez":"Juanjo","Juan José":"Juanjo","Jose Manuel Vives":"José Manuel Vives","José Manuel":"José Manuel Vives","Segundo":"Segundo Llorente","Alvaro":"Álvaro","Borja":"Borja Parrondo","Fer. P.":"Fernando Pollicino","Fernando":"Fernando Pollicino","Luis Pollicino":"Luis Pollicino Ganuza","Padre Enrique con otro sacerdote":"P. Enrique","P. Angel Luis":"P. Ángel Luis","P. Pablo Pollicino":"P. Pablo","Tere":"Tere Cabrerizo","Tere C.":"Tere Cabrerizo","Tere Cabre":"Tere Cabrerizo","Carmen Cabre":"Carmen Cabrerizo","Rocio":"Rocio Palomar","Reyes":"Reyes Palomar","Cris":"Cris Velasco","Cristina":"Cris Velasco","Sara":"Sara Garcia","Magda":"Magdalena Pollicino","Ana":"Ana Medina","Pilar":"Pilar Cardenas","Jaume":"Jaume Vives","Cucu":"José Luis Lebredo","Nicolás":"Nicolás Azofra","Paula":"Paula Garibay","Emilio":"Emilio Carpio","Luis A. Pollicino":"Alejandro Pollicino","Carmen Perez Mosso":"Carmen Pérez-Mosso","José Luís":"José Luis Parrondo","Tomás Pollicino":"Tomás Pollicino López","Rubén B.":"Rubén Barrial"},"tarsicios":{"Berardo Castiñeira Lorenzo":{"padre":"Berardo Castiñeira","parentesco":"hijo"},"Ignacio Castiñeira":{"padre":"Berardo Castiñeira","parentesco":"hijo"},"Rodrigo Castiñeira":{"padre":"Berardo Castiñeira","parentesco":"hijo"},"Pablo Pérez-Mosso":{"padre":"Antonio Pérez-Mosso","parentesco":"hijo"},"Javier Pérez-Mosso":{"padre":"Antonio Pérez-Mosso","parentesco":"hijo"},"Luis Zayas Jr":{"padre":"Luis Zayas","parentesco":"hijo"},"Ángel García Medina":{"padre":"Ángel García","parentesco":"hijo"},"Miriam García Medina":{"padre":"Ángel García","parentesco":"hija"},"Nicolás Azofra":{"padre":"Pepe Azofra","parentesco":"hijo"},"Santiago Echeve":{"padre":"Javi Echeve","parentesco":"hijo"},"Tomás Pollicino López":{"padre":"Ramiro Pollicino","parentesco":"hijo"},"Luis Pollicino Ganuza":{"padre":"Bernardo Pollicino","parentesco":"hijo"},"Juan Pollicino Cabrerizo":{"padre":"Javier Pollicino","parentesco":"hijo"}}};
+const KEY = "reparto-v1", KEY_NUEVOS = "reparto-nuevos";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const pad = n => String(n).padStart(2, "0");
+
+function toast(t){ const e=$("toast"); e.textContent=t; e.classList.add("on"); clearTimeout(e._t); e._t=setTimeout(()=>e.classList.remove("on"),1800); }
+
+/* la vigilia es la noche del jueves: de madrugada sigue siendo la fecha de la víspera */
+function fechaPorDefecto(){
+  const d=new Date(); if(d.getHours()<12) d.setDate(d.getDate()-1);
+  return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+}
+const nueva = () => ({fecha:fechaPorDefecto(), inicio:"00:00", n:6, dur:60, acto:"Santa Misa",
+  pasillo:"D", hab:10, gente:[]});
+let S;
+try { S = JSON.parse(localStorage.getItem(KEY)) || nueva(); } catch { S = nueva(); }
+const guardar = () => localStorage.setItem(KEY, JSON.stringify(S));
+
+/* ---------- catálogo de nombres ---------- */
+let nuevosLoc;
+try { nuevosLoc = JSON.parse(localStorage.getItem(KEY_NUEVOS)) || []; } catch { nuevosLoc = []; }
+const CAT = new Map(D.personas.map(p => [p.n, {nombre:p.n, v:p.v, u:p.u, claves:[norm(p.n)]}]));
+nuevosLoc.forEach(n => { if(!CAT.has(n)) CAT.set(n, {nombre:n, v:0, u:"", claves:[norm(n)], local:true}); });
+Object.entries(D.alias).forEach(([a,c]) => { const e=CAT.get(c); if(e) e.claves.push(norm(a)); });
+
+function buscar(q){
+  const trozos = s => s.split(/[\s.\-]+/).filter(Boolean);
+  const qs = trozos(norm(q));
+  if(!qs.length) return [];
+  const presentes = new Set(S.gente.map(g => g.nombre));
+  const ok = clave => { const ws = trozos(clave); return qs.every(t => ws.some(w => w.startsWith(t))); };
+  const hace2 = `${new Date().getFullYear()-2}${fechaPorDefecto().slice(4)}`;
+  const activo = e => e.local || e.u >= hace2 ? 1 : 0;
+  return [...CAT.values()]
+    .filter(e => !presentes.has(e.nombre) && e.claves.some(ok))
+    .sort((a,b) => activo(b)-activo(a) || b.v-a.v || a.nombre.localeCompare(b.nombre,"es"))
+    .slice(0, 8);
+}
+
+/* ---------- turnos ---------- */
+const aMin = t => { const [h,m] = t.split(":").map(Number); return h*60+m; };
+const aHora = m => { m=((m%1440)+1440)%1440; return `${pad(Math.floor(m/60))}:${pad(m%60)}`; };
+const turnos = () => Array.from({length:S.n}, (_,i) => ({
+  i:aHora(aMin(S.inicio)+i*S.dur), f:aHora(aMin(S.inicio)+(i+1)*S.dur)}));
+
+function colocar(g){
+  const cuenta = Array(S.n).fill(0);
+  S.gente.forEach(x => { if(x!==g && x.turno!=null && x.turno<S.n) cuenta[x.turno]++; });
+  const min = Math.min(...cuenta);
+  const opciones = cuenta.map((c,i) => c===min ? i : -1).filter(i => i>=0);
+  g.turno = opciones[Math.floor(Math.random()*opciones.length)];
+}
+function sortear(){
+  const autos = S.gente.filter(g => !g.fijo);
+  autos.forEach(g => g.turno = null);
+  for(let i=autos.length-1; i>0; i--){ const j=Math.floor(Math.random()*(i+1)); [autos[i],autos[j]]=[autos[j],autos[i]]; }
+  autos.forEach(colocar);
+}
+function ajustarTurnos(){
+  S.gente.forEach(g => { if(g.turno!=null && g.turno>=S.n){ g.turno=null; g.fijo=false; } });
+  S.gente.filter(g => g.turno==null).forEach(colocar);
+}
+/* mueve los mínimos «Auto» posibles para que ningún turno tenga 2 personas más que otro */
+function equilibrar(){
+  for(let vuelta=0; vuelta<500; vuelta++){
+    const c = Array(S.n).fill(0);
+    S.gente.forEach(g => { if(g.turno!=null) c[g.turno]++; });
+    const min = Math.min(...c);
+    let peor = -1;
+    c.forEach((v,i) => { if(v-min>1 && S.gente.some(g => !g.fijo && g.turno===i) && (peor<0 || v>c[peor])) peor=i; });
+    if(peor<0) return;
+    const g = [...S.gente].reverse().find(g => !g.fijo && g.turno===peor);
+    const mins = c.map((v,i) => v===min ? i : -1).filter(i => i>=0);
+    g.turno = mins[Math.floor(Math.random()*mins.length)];
+  }
+}
+
+/* ---------- habitaciones ---------- */
+function habitaciones(){
+  const T = D.tarsicios;
+  const nec = S.gente.filter(g => !g.sinHab && g.turno!=null).sort((a,b) => a.turno-b.turno);
+  const faltan = nec.length - S.hab;
+  const libres = new Set(nec), pares = [];
+  const usar = (a,b) => {
+    if(pares.length<faltan && a!==b && libres.has(a) && libres.has(b)){ pares.push([a,b]); libres.delete(a); libres.delete(b); }
+  };
+  if(faltan>0){
+    const padre = g => T[g.nombre] && T[g.nombre].padre;
+    nec.forEach(g => { const p=nec.find(x => x.nombre===padre(g)); if(p) usar(p,g); });
+    nec.forEach(a => nec.forEach(b => { if(padre(a) && padre(a)===padre(b)) usar(a,b); }));
+    for(let t=0; t<S.n; t++){
+      const l = [...libres].filter(g => g.turno===t);
+      for(let i=0; i+1<l.length; i+=2) usar(l[i], l[i+1]);
+    }
+    const resto = [...libres].sort((a,b) => a.turno-b.turno);
+    for(let i=0; i+1<resto.length; i+=2) usar(resto[i], resto[i+1]);
+  }
+  const unidades = [...pares, ...[...libres].map(g => [g])]
+    .map(u => u.sort((a,b) => a.turno-b.turno))
+    .sort((a,b) => a[0].turno-b[0].turno);
+  return {
+    asign: unidades.slice(0, S.hab).map((u,i) => ({num:i+1, gente:u})),
+    fuera: unidades.slice(S.hab).flat(),
+    necesitan: nec.length
+  };
+}
+
+/* ---------- mensaje ---------- */
+const enumerar = ns => ns.length<2 ? ns.join("") : ns.slice(0,-1).join(", ")+" y "+ns[ns.length-1];
+function mensaje(H){
+  const T = turnos(), f = S.fecha.split("-").reverse().join("/");
+  let m = `*ADORACION NOCTURNA ${f}*\n\n*Asistencia y distribucion de turnos*\n\n`;
+  T.forEach((t,i) => {
+    const ns = S.gente.filter(g => g.turno===i).map(g => g.nombre);
+    m += `${i+1}. ${t.i} a ${t.f}: ${ns.length ? enumerar(ns) : "—"}\n`;
+  });
+  if(S.acto.trim()){
+    const fin = T.length ? T[T.length-1].f.replace(/^0/,"") : "";
+    m += `\n*${fin} - ${S.acto.trim()}*\n`;
+  }
+  if(H.asign.length){
+    m += `\nLas habitaciones del Pasillo ${S.pasillo.trim()}\n\n`;
+    H.asign.forEach(h => m += `${h.num}. ${enumerar(h.gente.map(g => g.nombre))}\n`);
+  }
+  return m.trim();
+}
+
+/* ---------- pintar ---------- */
+function pintar(){
+  equilibrar();
+  guardar();
+  const T = turnos();
+  $("nPres").textContent = S.gente.length ? `(${S.gente.length})` : "";
+
+  const opts = g => `<option value="auto"${g.fijo?"":" selected"}>Auto${!g.fijo && g.turno!=null ? " · "+T[g.turno].i : ""}</option>`
+    + T.map((t,i) => `<option value="${i}"${g.fijo && g.turno===i ? " selected" : ""}>${i+1}. ${t.i}</option>`).join("");
+  $("lista").innerHTML = S.gente.length ? S.gente.map((g,k) => {
+    const c = CAT.get(g.nombre);
+    const marca = D.tarsicios[g.nombre] ? '<span class="badge">Tarsicio</span>'
+      : (!c || c.local) ? '<span class="badge nuevo">nuevo</span>' : "";
+    return `<div class="fila" data-k="${k}">
+      <div class="nm">${esc(g.nombre)}${marca}</div>
+      <select data-a="turno" aria-label="Turno de ${esc(g.nombre)}">${opts(g)}</select>
+      <button class="ico hb${g.sinHab?" off":""}" data-a="hab" title="${g.sinHab?"Se va tras su turno":"Necesita habitación"}">${g.sinHab?"🚪":"🛏️"}</button>
+      <button class="ico x" data-a="quitar" title="Quitar">✕</button>
+    </div>`;
+  }).join("") : '<p class="muted" style="margin:6px 0 0">Aún no hay nadie en la lista.</p>';
+
+  $("turnos").innerHTML = T.map((t,i) => {
+    const ns = S.gente.filter(g => g.turno===i);
+    return `<div class="turno"><div><div class="h">${i+1}. ${t.i} – ${t.f}</div><div class="c">${ns.length} ${ns.length===1?"persona":"personas"}</div></div>
+      <div>${ns.length ? esc(enumerar(ns.map(g => g.nombre))) : '<span class="vacio">Sin nadie</span>'}</div></div>`;
+  }).join("");
+
+  const H = habitaciones();
+  $("nHab").textContent = H.necesitan ? `(${H.asign.length} de ${S.hab} ocupadas)` : "";
+  $("habs").innerHTML = H.asign.length
+    ? H.asign.map(h => `<div class="hab"><b>${h.num}.</b><div>${esc(enumerar(h.gente.map(g => g.nombre)))}</div></div>`).join("")
+    : '<p class="muted" style="margin:0">Nadie necesita habitación todavía.</p>';
+  $("habAviso").innerHTML = H.fuera.length
+    ? `<div class="aviso">Faltan habitaciones: ${esc(enumerar(H.fuera.map(g => g.nombre)))} se ${H.fuera.length>1?"quedan":"queda"} sin cama. Aumenta el número de habitaciones o marca a alguien con 🚪.</div>`
+    : "";
+
+  $("msg").value = mensaje(H);
+}
+
+function pintarCfg(){
+  $("cFecha").value=S.fecha; $("cInicio").value=S.inicio; $("cN").value=S.n; $("cDur").value=S.dur;
+  $("cActo").value=S.acto; $("cPasillo").value=S.pasillo; $("cHab").value=S.hab;
+}
+
+/* ---------- añadir adoradores ---------- */
+function anadir(nombre){
+  nombre = nombre.trim().replace(/\s+/g, " ");
+  if(!nombre) return;
+  if(S.gente.some(g => norm(g.nombre)===norm(nombre))){ toast(`${nombre} ya está en la lista`); return; }
+  const g = {nombre, turno:null, fijo:false, sinHab:false};
+  if(D.tarsicios[nombre]){ g.turno=0; g.fijo=true; } else colocar(g);
+  S.gente.push(g);
+  if(!CAT.has(nombre)){
+    nuevosLoc.push(nombre); localStorage.setItem(KEY_NUEVOS, JSON.stringify(nuevosLoc));
+    CAT.set(nombre, {nombre, v:0, u:"", claves:[norm(nombre)], local:true});
+  }
+  $("qNombre").value = ""; cerrarSug(); pintar(); $("qNombre").focus();
+}
+
+let sel = 0, opcionesSug = [];
+function cerrarSug(){ $("sug").hidden = true; opcionesSug = []; }
+function abrirSug(){
+  const q = $("qNombre").value.trim();
+  if(!q){ cerrarSug(); return; }
+  const r = buscar(q);
+  const exacto = r.some(e => norm(e.nombre)===norm(q)) || S.gente.some(g => norm(g.nombre)===norm(q));
+  opcionesSug = r.map(e => ({nombre:e.nombre,
+    info: e.local ? "añadido aquí" : e.v ? `${e.v} ${e.v===1?"vigilia":"vigilias"}` : "aún sin vigilias"}));
+  if(!exacto) opcionesSug.push({nombre:q, alta:true});
+  sel = 0;
+  $("sug").innerHTML = opcionesSug.map((o,i) => o.alta
+    ? `<li class="alta${i===sel?" on":""}" data-i="${i}">➕ Añadir «${esc(o.nombre)}» como nuevo</li>`
+    : `<li class="${i===sel?"on":""}" data-i="${i}">${esc(o.nombre)} <small>${o.info}</small></li>`).join("");
+  $("sug").hidden = !opcionesSug.length;
+}
+$("qNombre").addEventListener("input", abrirSug);
+$("qNombre").addEventListener("keydown", e => {
+  if($("sug").hidden) return;
+  if(e.key==="ArrowDown" || e.key==="ArrowUp"){
+    e.preventDefault();
+    sel = (sel + (e.key==="ArrowDown" ? 1 : -1) + opcionesSug.length) % opcionesSug.length;
+    [...$("sug").children].forEach((li,i) => li.classList.toggle("on", i===sel));
+  } else if(e.key==="Enter"){ e.preventDefault(); anadir(opcionesSug[sel].nombre); }
+  else if(e.key==="Escape") cerrarSug();
+});
+/* pointerdown: se dispara antes de que el input pierda el foco */
+$("sug").addEventListener("pointerdown", e => {
+  const li = e.target.closest("li"); if(!li) return;
+  e.preventDefault(); anadir(opcionesSug[+li.dataset.i].nombre);
+});
+$("qNombre").addEventListener("blur", () => setTimeout(cerrarSug, 150));
+
+/* ---------- lista: cambiar turno, habitación, quitar ---------- */
+$("lista").addEventListener("change", e => {
+  if(e.target.dataset.a!=="turno") return;
+  const g = S.gente[+e.target.closest(".fila").dataset.k];
+  if(e.target.value==="auto"){ g.fijo=false; colocar(g); } else { g.fijo=true; g.turno=+e.target.value; }
+  pintar();
+});
+$("lista").addEventListener("click", e => {
+  const b = e.target.closest("button[data-a]"); if(!b) return;
+  const k = +b.closest(".fila").dataset.k;
+  if(b.dataset.a==="hab") S.gente[k].sinHab = !S.gente[k].sinHab;
+  if(b.dataset.a==="quitar") S.gente.splice(k,1);
+  pintar();
+});
+
+/* ---------- configuración ---------- */
+const entero = (v,min,max,def) => { v=parseInt(v,10); return isNaN(v) ? def : Math.min(max, Math.max(min, v)); };
+$("cFecha").onchange = e => { S.fecha = e.target.value || fechaPorDefecto(); pintar(); };
+$("cInicio").onchange = e => { S.inicio = e.target.value || "00:00"; pintar(); };
+$("cN").onchange = e => { S.n = entero(e.target.value,1,12,6); e.target.value=S.n; ajustarTurnos(); pintar(); };
+$("cDur").onchange = e => { S.dur = entero(e.target.value,15,180,60); e.target.value=S.dur; pintar(); };
+$("cActo").oninput = e => { S.acto = e.target.value; pintar(); };
+$("cPasillo").oninput = e => { S.pasillo = e.target.value; pintar(); };
+$("cHab").onchange = e => { S.hab = entero(e.target.value,0,40,10); e.target.value=S.hab; pintar(); };
+
+$("bSortear").onclick = () => { sortear(); pintar(); toast("Turnos «Auto» sorteados de nuevo"); };
+$("bWa").onclick = () => window.open("https://wa.me/?text=" + encodeURIComponent($("msg").value), "_blank");
+$("bCopiar").onclick = async () => {
+  try { await navigator.clipboard.writeText($("msg").value); toast("Mensaje copiado"); }
+  catch { $("msg").select(); document.execCommand("copy"); toast("Mensaje copiado"); }
+};
+$("bNueva").onclick = () => {
+  if(!confirm("¿Borrar la lista y empezar una noche nueva?")) return;
+  const {inicio,n,dur,acto,pasillo,hab} = S;
+  S = {...nueva(), inicio, n, dur, acto, pasillo, hab};
+  pintarCfg(); pintar();
+};
+
+ajustarTurnos();
+pintarCfg();
+pintar();
+})();
+</script>
+</body>
+</html>

@@ -249,7 +249,10 @@ HTML = r"""<!DOCTYPE html>
 <body>
 <div class="wrap">
 
-  <h1>Adoración Nocturna · San Francisco Javier</h1>
+  <div class="flex" style="align-items:flex-start">
+    <h1>Adoración Nocturna · San Francisco Javier</h1>
+    <a class="btn2" href="reparto.html" style="text-decoration:none;font-size:14px;padding:8px 14px">🗓️ Reparto de turnos</a>
+  </div>
   <p class="sub" id="periodo"></p>
 
   <nav class="tabs" id="tabs">
@@ -1293,7 +1296,31 @@ activar("tAnio");
 with open("estadisticas.html", "w", encoding="utf-8") as f:
     f.write(HTML.replace("__DATA__", payload))
 
-print(f"estadisticas.html generado")
+# ---------- reparto.html: catálogo de adoradores para autocompletar ----------
+veces, ultima = {}, {}
+for a in adoraciones:
+    for p in a["personas"]:
+        veces[p] = veces.get(p, 0) + 1
+        ultima[p] = a["fecha"]
+for hijo in TARSICIOS:
+    veces.setdefault(hijo, 0)
+    ultima.setdefault(hijo, "")
+ALIAS_VALIDOS = {
+    k: v for k, v in ALIAS.items()
+    if isinstance(v, str) and v in veces and k != v and k[:1].isupper()
+}
+payload_reparto = json.dumps(
+    {"personas": [{"n": p, "v": veces[p], "u": ultima[p]} for p in sorted(veces)],
+     "alias": ALIAS_VALIDOS, "tarsicios": TARSICIOS},
+    ensure_ascii=False,
+    separators=(",", ":"),
+)
+with open("reparto_plantilla.html", encoding="utf-8") as f:
+    plantilla = f.read()
+with open("reparto.html", "w", encoding="utf-8") as f:
+    f.write(plantilla.replace("__DATA__", payload_reparto))
+
+print(f"estadisticas.html y reparto.html generados")
 print(f"  {len(adoraciones)} adoraciones")
 print(f"  {len({p for a in adoraciones for p in a['personas']})} personas distintas")
 print(f"  {len(PROVISIONALES)} nombres provisionales (REVISAR)")
