@@ -51,10 +51,15 @@
   .badge{display:inline-block;font-size:10.5px;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:1px;
     background:rgba(240,184,110,.15);color:var(--acc2);font-weight:600}
   .badge.nuevo{background:rgba(110,231,168,.14);color:var(--ok)}
-  .turno{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+  .turno{padding:9px 0;border-bottom:1px solid var(--line)}
   .turno:last-child{border-bottom:0}
-  .turno .h{color:var(--acc2);font-weight:600;font-variant-numeric:tabular-nums}
+  .turno .h{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .turno .h b{color:var(--acc2);min-width:22px}
+  .turno .h input{padding:5px 6px;width:auto}
+  .turno .h .ico{margin-left:auto;width:32px;height:30px;font-size:13px}
   .turno .c{color:var(--tx2);font-size:12px}
+  .turno .p{margin-top:4px}
+  .turno.esp .h b::after{content:" ★";color:var(--acc2)}
   .vacio{color:var(--ko)}
   .hab{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
   .hab:last-child{border-bottom:0}
@@ -68,7 +73,6 @@
     .fila{gap:6px}
     .fila select{max-width:112px;font-size:13.5px}
     .ico{width:34px}
-    .turno{grid-template-columns:96px 1fr}
   }
   @media(max-width:340px){
     .fila{grid-template-columns:1fr auto auto;grid-template-areas:"nm nm x" "sel sel hab"}
@@ -89,9 +93,9 @@
   <div class="card">
     <div class="cfg">
       <label>Fecha<input type="date" id="cFecha"></label>
-      <label>Primer turno<input type="time" id="cInicio" step="900"></label>
-      <label>Nº de turnos<input type="number" id="cN" min="1" max="12"></label>
-      <label>Duración (min)<input type="number" id="cDur" min="15" max="180" step="15"></label>
+      <label>Desde<input type="time" id="cInicio" step="900"></label>
+      <label>Hasta<input type="time" id="cFin" step="900"></label>
+      <label>Duración turno (min)<input type="number" id="cDur" min="15" max="180" step="15"></label>
       <label>Acto final<input type="text" id="cActo" placeholder="Santa Misa"></label>
       <label>Pasillo<input type="text" id="cPasillo" maxlength="12"></label>
       <label>Habitaciones dobles<input type="number" id="cHab" min="0" max="40"></label>
@@ -112,7 +116,12 @@
   <h2>Turnos</h2>
   <div class="card">
     <div id="turnos"></div>
-    <div class="acts"><button class="btn sec" id="bSortear">🔀 Volver a sortear los «Auto»</button></div>
+    <div class="acts">
+      <button class="btn sec" id="bEspecial">➕ Turno especial</button>
+      <button class="btn sec" id="bSortear">🔀 Volver a sortear los «Auto»</button>
+    </div>
+    <p class="hint">Los turnos se calculan con «Desde», «Hasta» y la duración; puedes cambiar las horas de cualquiera.
+      Un <b>turno especial</b> (★) no recibe a los «Auto»: solo a quien pongas a mano y a los Tarsicios si es el primero.</p>
   </div>
 
   <h2>Habitaciones <span class="n" id="nHab"></span></h2>
@@ -145,7 +154,7 @@
 <script>
 (() => {
 const D = __DATA__;
-const KEY = "reparto-v1", KEY_NUEVOS = "reparto-nuevos";
+const KEY = "reparto-v2", KEY_NUEVOS = "reparto-nuevos";
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -158,8 +167,8 @@ function fechaPorDefecto(){
   const d=new Date(); if(d.getHours()<12) d.setDate(d.getDate()-1);
   return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 }
-const nueva = () => ({fecha:fechaPorDefecto(), inicio:"00:00", n:6, dur:60, acto:"Santa Misa",
-  pasillo:"D", hab:10, gente:[]});
+const nueva = () => ({fecha:fechaPorDefecto(), inicio:"00:00", fin:"06:00", dur:60, acto:"Santa Misa",
+  pasillo:"D", hab:10, turnos:[], sig:1, gente:[]});
 let S;
 try { S = JSON.parse(localStorage.getItem(KEY)) || nueva(); } catch { S = nueva(); }
 const guardar = () => localStorage.setItem(KEY, JSON.stringify(S));
@@ -188,15 +197,53 @@ function buscar(q){
 /* ---------- turnos ---------- */
 const aMin = t => { const [h,m] = t.split(":").map(Number); return h*60+m; };
 const aHora = m => { m=((m%1440)+1440)%1440; return `${pad(Math.floor(m/60))}:${pad(m%60)}`; };
-const turnos = () => Array.from({length:S.n}, (_,i) => ({
-  i:aHora(aMin(S.inicio)+i*S.dur), f:aHora(aMin(S.inicio)+(i+1)*S.dur)}));
+/* minutos dentro de la noche: lo anterior a las 12:00 va después de medianoche */
+const noche = t => { const m=aMin(t); return m<720 ? m+1440 : m; };
+const finNoche = t => { const a=noche(t.i); let b=noche(t.f); if(b<=a) b+=1440; return b; };
+const duracion = t => finNoche(t) - noche(t.i);
+const ordenar = () => S.turnos.sort((a,b) => noche(a.i)-noche(b.i));
+const turnoDe = g => g.primero ? (S.turnos[0] && S.turnos[0].id) : g.turno;
+const pos = g => S.turnos.findIndex(t => t.id===turnoDe(g));
 
+/* recalcula los turnos normales; los editados a mano y los especiales se conservan */
+function generar(){
+  const a = noche(S.inicio), b = noche(S.fin);
+  const manuales = S.turnos.filter(t => t.manual);
+  const previos = new Map(S.turnos.filter(t => !t.manual).map(t => [t.i, t.id]));
+  const nuevos = [];
+  for(let t=a; t<b; ){
+    let e = Math.min(t+S.dur, b);
+    if(b-e>0 && b-e<S.dur/2) e = b;  // un resto corto se suma al último turno
+    const solapa = manuales.some(m => noche(m.i)<e && finNoche(m)>t);
+    if(!solapa){
+      const i = aHora(t);
+      nuevos.push({id: previos.get(i) || S.sig++, i, f:aHora(e), manual:false, auto:true});
+    }
+    t = e;
+  }
+  S.turnos = [...manuales, ...nuevos];
+  ordenar();
+  reubicar();
+}
+/* quien estaba en un turno que ya no existe vuelve a «Auto» */
+function reubicar(){
+  const ids = new Set(S.turnos.map(t => t.id));
+  S.gente.forEach(g => { if(!g.primero && !ids.has(g.turno)){ g.turno=null; g.fijo=false; } });
+  S.gente.filter(g => !g.fijo && g.turno==null).forEach(colocar);
+}
+
+const destinos = () => { const d=S.turnos.filter(t => t.auto); return d.length ? d : S.turnos; };
+function cuenta(excluir){
+  const c = new Map(S.turnos.map(t => [t.id, 0]));
+  S.gente.forEach(x => { const id=turnoDe(x); if(x!==excluir && c.has(id)) c.set(id, c.get(id)+1); });
+  return c;
+}
 function colocar(g){
-  const cuenta = Array(S.n).fill(0);
-  S.gente.forEach(x => { if(x!==g && x.turno!=null && x.turno<S.n) cuenta[x.turno]++; });
-  const min = Math.min(...cuenta);
-  const opciones = cuenta.map((c,i) => c===min ? i : -1).filter(i => i>=0);
-  g.turno = opciones[Math.floor(Math.random()*opciones.length)];
+  const c = cuenta(g), d = destinos();
+  if(!d.length){ g.turno=null; return; }
+  const min = Math.min(...d.map(t => c.get(t.id)));
+  const op = d.filter(t => c.get(t.id)===min);
+  g.turno = op[Math.floor(Math.random()*op.length)].id;
 }
 function sortear(){
   const autos = S.gente.filter(g => !g.fijo);
@@ -204,29 +251,27 @@ function sortear(){
   for(let i=autos.length-1; i>0; i--){ const j=Math.floor(Math.random()*(i+1)); [autos[i],autos[j]]=[autos[j],autos[i]]; }
   autos.forEach(colocar);
 }
-function ajustarTurnos(){
-  S.gente.forEach(g => { if(g.turno!=null && g.turno>=S.n){ g.turno=null; g.fijo=false; } });
-  S.gente.filter(g => g.turno==null).forEach(colocar);
-}
 /* mueve los mínimos «Auto» posibles para que ningún turno tenga 2 personas más que otro */
 function equilibrar(){
+  const ok = new Set(destinos().map(t => t.id));
+  S.gente.forEach(g => { if(!g.fijo && !ok.has(g.turno)) colocar(g); });
   for(let vuelta=0; vuelta<500; vuelta++){
-    const c = Array(S.n).fill(0);
-    S.gente.forEach(g => { if(g.turno!=null) c[g.turno]++; });
-    const min = Math.min(...c);
-    let peor = -1;
-    c.forEach((v,i) => { if(v-min>1 && S.gente.some(g => !g.fijo && g.turno===i) && (peor<0 || v>c[peor])) peor=i; });
-    if(peor<0) return;
-    const g = [...S.gente].reverse().find(g => !g.fijo && g.turno===peor);
-    const mins = c.map((v,i) => v===min ? i : -1).filter(i => i>=0);
-    g.turno = mins[Math.floor(Math.random()*mins.length)];
+    const c = cuenta(), d = destinos();
+    if(!d.length) return;
+    const min = Math.min(...d.map(t => c.get(t.id)));
+    const peor = d.filter(t => c.get(t.id)-min>1 && S.gente.some(g => !g.fijo && g.turno===t.id))
+      .sort((a,b) => c.get(b.id)-c.get(a.id))[0];
+    if(!peor) return;
+    const g = [...S.gente].reverse().find(g => !g.fijo && g.turno===peor.id);
+    const mins = d.filter(t => c.get(t.id)===min);
+    g.turno = mins[Math.floor(Math.random()*mins.length)].id;
   }
 }
 
 /* ---------- habitaciones ---------- */
 function habitaciones(){
   const T = D.tarsicios;
-  const nec = S.gente.filter(g => !g.sinHab && g.turno!=null).sort((a,b) => a.turno-b.turno);
+  const nec = S.gente.filter(g => !g.sinHab && pos(g)>=0).sort((a,b) => pos(a)-pos(b));
   const faltan = nec.length - S.hab;
   const libres = new Set(nec), pares = [];
   const usar = (a,b) => {
@@ -236,16 +281,16 @@ function habitaciones(){
     const padre = g => T[g.nombre] && T[g.nombre].padre;
     nec.forEach(g => { const p=nec.find(x => x.nombre===padre(g)); if(p) usar(p,g); });
     nec.forEach(a => nec.forEach(b => { if(padre(a) && padre(a)===padre(b)) usar(a,b); }));
-    for(let t=0; t<S.n; t++){
-      const l = [...libres].filter(g => g.turno===t);
+    S.turnos.forEach((_,t) => {
+      const l = [...libres].filter(g => pos(g)===t);
       for(let i=0; i+1<l.length; i+=2) usar(l[i], l[i+1]);
-    }
-    const resto = [...libres].sort((a,b) => a.turno-b.turno);
+    });
+    const resto = [...libres].sort((a,b) => pos(a)-pos(b));
     for(let i=0; i+1<resto.length; i+=2) usar(resto[i], resto[i+1]);
   }
   const unidades = [...pares, ...[...libres].map(g => [g])]
-    .map(u => u.sort((a,b) => a.turno-b.turno))
-    .sort((a,b) => a[0].turno-b[0].turno);
+    .map(u => u.sort((a,b) => pos(a)-pos(b)))
+    .sort((a,b) => pos(a[0])-pos(b[0]));
   return {
     asign: unidades.slice(0, S.hab).map((u,i) => ({num:i+1, gente:u})),
     fuera: unidades.slice(S.hab).flat(),
@@ -256,10 +301,10 @@ function habitaciones(){
 /* ---------- mensaje ---------- */
 const enumerar = ns => ns.length<2 ? ns.join("") : ns.slice(0,-1).join(", ")+" y "+ns[ns.length-1];
 function mensaje(H){
-  const T = turnos(), f = S.fecha.split("-").reverse().join("/");
+  const T = S.turnos, f = S.fecha.split("-").reverse().join("/");
   let m = `*ADORACION NOCTURNA ${f}*\n\n*Asistencia y distribucion de turnos*\n\n`;
   T.forEach((t,i) => {
-    const ns = S.gente.filter(g => g.turno===i).map(g => g.nombre);
+    const ns = S.gente.filter(g => turnoDe(g)===t.id).map(g => g.nombre);
     m += `${i+1}. ${t.i} a ${t.f}: ${ns.length ? enumerar(ns) : "—"}\n`;
   });
   if(S.acto.trim()){
@@ -277,11 +322,14 @@ function mensaje(H){
 function pintar(){
   equilibrar();
   guardar();
-  const T = turnos();
+  const T = S.turnos;
   $("nPres").textContent = S.gente.length ? `(${S.gente.length})` : "";
 
-  const opts = g => `<option value="auto"${g.fijo?"":" selected"}>Auto${!g.fijo && g.turno!=null ? " · "+T[g.turno].i : ""}</option>`
-    + T.map((t,i) => `<option value="${i}"${g.fijo && g.turno===i ? " selected" : ""}>${i+1}. ${t.i}</option>`).join("");
+  const opts = g => {
+    const p = pos(g);
+    return `<option value="auto"${g.fijo?"":" selected"}>Auto${!g.fijo && p>=0 ? " · "+T[p].i : ""}</option>`
+      + T.map((t,i) => `<option value="${t.id}"${g.fijo && turnoDe(g)===t.id ? " selected" : ""}>${i+1}. ${t.i}${t.auto?"":" ★"}</option>`).join("");
+  };
   $("lista").innerHTML = S.gente.length ? S.gente.map((g,k) => {
     const c = CAT.get(g.nombre);
     const marca = D.tarsicios[g.nombre] ? '<span class="badge">Tarsicio</span>'
@@ -294,11 +342,16 @@ function pintar(){
     </div>`;
   }).join("") : '<p class="muted" style="margin:6px 0 0">Aún no hay nadie en la lista.</p>';
 
-  $("turnos").innerHTML = T.map((t,i) => {
-    const ns = S.gente.filter(g => g.turno===i);
-    return `<div class="turno"><div><div class="h">${i+1}. ${t.i} – ${t.f}</div><div class="c">${ns.length} ${ns.length===1?"persona":"personas"}</div></div>
-      <div>${ns.length ? esc(enumerar(ns.map(g => g.nombre))) : '<span class="vacio">Sin nadie</span>'}</div></div>`;
-  }).join("");
+  $("turnos").innerHTML = T.length ? T.map((t,i) => {
+    const ns = S.gente.filter(g => turnoDe(g)===t.id);
+    return `<div class="turno${t.auto?"":" esp"}" data-id="${t.id}">
+      <div class="h"><b>${i+1}.</b>
+        <input type="time" step="900" data-c="i" value="${t.i}" aria-label="Inicio del turno ${i+1}"> –
+        <input type="time" step="900" data-c="f" value="${t.f}" aria-label="Fin del turno ${i+1}">
+        <span class="c">${duracion(t)} min · ${ns.length} ${ns.length===1?"persona":"personas"}</span>
+        <button class="ico" data-a="borrar" title="Quitar turno">✕</button></div>
+      <div class="p">${ns.length ? esc(enumerar(ns.map(g => g.nombre))) : '<span class="vacio">Sin nadie</span>'}</div></div>`;
+  }).join("") : '<p class="vacio" style="margin:0">No hay turnos: revisa «Desde» y «Hasta».</p>';
 
   const H = habitaciones();
   $("nHab").textContent = H.necesitan ? `(${H.asign.length} de ${S.hab} ocupadas)` : "";
@@ -313,7 +366,7 @@ function pintar(){
 }
 
 function pintarCfg(){
-  $("cFecha").value=S.fecha; $("cInicio").value=S.inicio; $("cN").value=S.n; $("cDur").value=S.dur;
+  $("cFecha").value=S.fecha; $("cInicio").value=S.inicio; $("cFin").value=S.fin; $("cDur").value=S.dur;
   $("cActo").value=S.acto; $("cPasillo").value=S.pasillo; $("cHab").value=S.hab;
 }
 
@@ -322,8 +375,8 @@ function anadir(nombre){
   nombre = nombre.trim().replace(/\s+/g, " ");
   if(!nombre) return;
   if(S.gente.some(g => norm(g.nombre)===norm(nombre))){ toast(`${nombre} ya está en la lista`); return; }
-  const g = {nombre, turno:null, fijo:false, sinHab:false};
-  if(D.tarsicios[nombre]){ g.turno=0; g.fijo=true; } else colocar(g);
+  const g = {nombre, turno:null, fijo:false, primero:false, sinHab:false};
+  if(D.tarsicios[nombre]){ g.fijo=true; g.primero=true; } else colocar(g);
   S.gente.push(g);
   if(!CAT.has(nombre)){
     nuevosLoc.push(nombre); localStorage.setItem(KEY_NUEVOS, JSON.stringify(nuevosLoc));
@@ -369,6 +422,7 @@ $("qNombre").addEventListener("blur", () => setTimeout(cerrarSug, 150));
 $("lista").addEventListener("change", e => {
   if(e.target.dataset.a!=="turno") return;
   const g = S.gente[+e.target.closest(".fila").dataset.k];
+  g.primero = false;
   if(e.target.value==="auto"){ g.fijo=false; colocar(g); } else { g.fijo=true; g.turno=+e.target.value; }
   pintar();
 });
@@ -383,14 +437,35 @@ $("lista").addEventListener("click", e => {
 /* ---------- configuración ---------- */
 const entero = (v,min,max,def) => { v=parseInt(v,10); return isNaN(v) ? def : Math.min(max, Math.max(min, v)); };
 $("cFecha").onchange = e => { S.fecha = e.target.value || fechaPorDefecto(); pintar(); };
-$("cInicio").onchange = e => { S.inicio = e.target.value || "00:00"; pintar(); };
-$("cN").onchange = e => { S.n = entero(e.target.value,1,12,6); e.target.value=S.n; ajustarTurnos(); pintar(); };
-$("cDur").onchange = e => { S.dur = entero(e.target.value,15,180,60); e.target.value=S.dur; pintar(); };
+$("cInicio").onchange = e => { S.inicio = e.target.value || "00:00"; generar(); pintar(); };
+$("cFin").onchange = e => { S.fin = e.target.value || "06:00"; generar(); pintar(); };
+$("cDur").onchange = e => { S.dur = entero(e.target.value,15,180,60); e.target.value=S.dur; generar(); pintar(); };
 $("cActo").oninput = e => { S.acto = e.target.value; pintar(); };
 $("cPasillo").oninput = e => { S.pasillo = e.target.value; pintar(); };
 $("cHab").onchange = e => { S.hab = entero(e.target.value,0,40,10); e.target.value=S.hab; pintar(); };
 
 $("bSortear").onclick = () => { sortear(); pintar(); toast("Turnos «Auto» sorteados de nuevo"); };
+$("bEspecial").onclick = () => {
+  const ref = S.turnos[0] ? S.turnos[0].i : S.inicio;
+  S.turnos.push({id:S.sig++, i:aHora(aMin(ref)-30), f:ref, manual:true, auto:false});
+  ordenar(); pintar();
+  toast("Turno especial añadido al principio: ajusta sus horas");
+};
+/* editar las horas de un turno lo convierte en manual: se conserva al recalcular */
+$("turnos").addEventListener("change", e => {
+  const c = e.target.dataset.c; if(!c || !e.target.value) return;
+  const t = S.turnos.find(t => t.id===+e.target.closest(".turno").dataset.id);
+  t[c] = e.target.value; t.manual = true;
+  ordenar(); pintar();
+});
+$("turnos").addEventListener("click", e => {
+  const b = e.target.closest("button[data-a=borrar]"); if(!b) return;
+  const id = +b.closest(".turno").dataset.id;
+  const n = S.gente.filter(g => turnoDe(g)===id).length;
+  if(n && !confirm(`Este turno tiene ${n} ${n>1?"personas":"persona"}. ¿Quitarlo? Pasarán a otro turno.`)) return;
+  S.turnos = S.turnos.filter(t => t.id!==id);
+  reubicar(); pintar();
+});
 $("bWa").onclick = () => window.open("https://wa.me/?text=" + encodeURIComponent($("msg").value), "_blank");
 $("bCopiar").onclick = async () => {
   try { await navigator.clipboard.writeText($("msg").value); toast("Mensaje copiado"); }
@@ -398,9 +473,9 @@ $("bCopiar").onclick = async () => {
 };
 $("bNueva").onclick = () => {
   if(!confirm("¿Borrar la lista y empezar una noche nueva?")) return;
-  const {inicio,n,dur,acto,pasillo,hab} = S;
-  S = {...nueva(), inicio, n, dur, acto, pasillo, hab};
-  pintarCfg(); pintar();
+  const {inicio,fin,dur,acto,pasillo,hab} = S;
+  S = {...nueva(), inicio, fin, dur, acto, pasillo, hab};
+  generar(); pintarCfg(); pintar();
 };
 
 /* ---------- guardar la noche en GitHub (el repositorio hace de base de datos) ---------- */
@@ -425,16 +500,15 @@ function pedirToken(){
 
 /* misma estructura que extraer_turnos.py: los turnos vacíos no se guardan */
 function entradaNoche(){
-  const T = turnos();
-  const tt = T.map((t,i) => ({hora_inicio:t.i, hora_fin:t.f, personas:S.gente.filter(g => g.turno===i).map(g => g.nombre)}))
+  const tt = S.turnos.map(t => ({hora_inicio:t.i, hora_fin:t.f,
+      personas:S.gente.filter(g => turnoDe(g)===t.id).map(g => g.nombre)}))
     .filter(t => t.personas.length);
   return {fecha:S.fecha, turnos:tt, todas_personas:[...new Set(tt.flatMap(t => t.personas))].sort()};
 }
 
 async function guardarEnGitHub(){
   if(!S.gente.length){ toast("No hay nadie en la lista"); return; }
-  const sinTurno = S.gente.filter(g => g.turno==null);
-  if(sinTurno.length){ toast("Hay adoradores sin turno"); return; }
+  if(S.gente.some(g => pos(g)<0)){ toast("Hay adoradores sin turno"); return; }
   const token = pedirToken(); if(!token) return;
   const cab = {Authorization:`Bearer ${token}`, Accept:"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28"};
   const b = $("bGuardar"), txt = b.textContent;
@@ -473,7 +547,7 @@ $("bOlvidar").onclick = e => {
 };
 pintarToken();
 
-ajustarTurnos();
+if(!S.turnos || !S.turnos.length) generar();
 pintarCfg();
 pintar();
 })();
