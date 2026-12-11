@@ -121,7 +121,8 @@
       <button class="btn sec" id="bSortear">🔀 Volver a sortear los «Auto»</button>
     </div>
     <p class="hint">Los turnos se calculan con «Desde», «Hasta» y la duración; puedes cambiar las horas de cualquiera.
-      Un <b>turno especial</b> (★) no recibe a los «Auto»: solo a quien pongas a mano y a los Tarsicios si es el primero.</p>
+      Un <b>turno especial</b> (★) puede coincidir en horario con otros y no recibe a los «Auto»:
+      solo a quien pongas a mano y a los Tarsicios si es el primero.</p>
   </div>
 
   <h2>Habitaciones <span class="n" id="nHab"></span></h2>
@@ -201,20 +202,23 @@ const aHora = m => { m=((m%1440)+1440)%1440; return `${pad(Math.floor(m/60))}:${
 const noche = t => { const m=aMin(t); return m<720 ? m+1440 : m; };
 const finNoche = t => { const a=noche(t.i); let b=noche(t.f); if(b<=a) b+=1440; return b; };
 const duracion = t => finNoche(t) - noche(t.i);
-const ordenar = () => S.turnos.sort((a,b) => noche(a.i)-noche(b.i));
+/* a igual hora de inicio, primero el especial (así los Tarsicios entran en él) y luego el más corto */
+const ordenar = () => S.turnos.sort((a,b) => noche(a.i)-noche(b.i) || a.auto-b.auto || finNoche(a)-finNoche(b));
 const turnoDe = g => g.primero ? (S.turnos[0] && S.turnos[0].id) : g.turno;
 const pos = g => S.turnos.findIndex(t => t.id===turnoDe(g));
 
-/* recalcula los turnos normales; los editados a mano y los especiales se conservan */
+/* recalcula los turnos normales; los editados a mano y los especiales se conservan.
+   Los especiales pueden solaparse; un normal editado sustituye al calculado que coincide con él */
 function generar(){
   const a = noche(S.inicio), b = noche(S.fin);
   const manuales = S.turnos.filter(t => t.manual);
+  const editados = manuales.filter(t => t.auto);
   const previos = new Map(S.turnos.filter(t => !t.manual).map(t => [t.i, t.id]));
   const nuevos = [];
   for(let t=a; t<b; ){
     let e = Math.min(t+S.dur, b);
     if(b-e>0 && b-e<S.dur/2) e = b;  // un resto corto se suma al último turno
-    const solapa = manuales.some(m => noche(m.i)<e && finNoche(m)>t);
+    const solapa = editados.some(m => noche(m.i)<e && finNoche(m)>t);
     if(!solapa){
       const i = aHora(t);
       nuevos.push({id: previos.get(i) || S.sig++, i, f:aHora(e), manual:false, auto:true});
@@ -447,9 +451,9 @@ $("cHab").onchange = e => { S.hab = entero(e.target.value,0,40,10); e.target.val
 $("bSortear").onclick = () => { sortear(); pintar(); toast("Turnos «Auto» sorteados de nuevo"); };
 $("bEspecial").onclick = () => {
   const ref = S.turnos[0] ? S.turnos[0].i : S.inicio;
-  S.turnos.push({id:S.sig++, i:aHora(aMin(ref)-30), f:ref, manual:true, auto:false});
+  S.turnos.push({id:S.sig++, i:ref, f:aHora(aMin(ref)+30), manual:true, auto:false});
   ordenar(); pintar();
-  toast("Turno especial añadido al principio: ajusta sus horas");
+  toast("Turno especial de 30 min añadido: ajusta sus horas si hace falta");
 };
 /* editar las horas de un turno lo convierte en manual: se conserva al recalcular */
 $("turnos").addEventListener("change", e => {
