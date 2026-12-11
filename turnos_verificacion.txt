@@ -1,0 +1,1284 @@
+============================================================
+FECHA ADORACIÓN: 2015-10-08
+Asistentes (8): Bernardo, Javi Pollicino, Javi Rodríguez, Jesús Serna, José Palomar, José Pola, Pablo Pollicino, Pepe
+Turnos:
+  23:15 - 00:15: Javi Rodríguez, José Palomar
+  00:15 - 1:15: Pablo Pollicino
+  1:15 - 2:15: Jesús Serna
+  2:15 - 3:15: Javi Pollicino
+  3:15 - 4:15: Bernardo
+  4:15 - 5:15: Pepe
+  5:15 - 6:15: José Pola
+
+============================================================
+FECHA ADORACIÓN: 2015-12-10
+Asistentes (9): Angel, Bernardo, Javi Pollicino, Jesus, Jose Luis, Jose Palomar, José García, Pablo Pollicino, Pepe
+Turnos:
+  00:15 - 1:15: Jose Luis, Angel
+  1:15 - 2:15: Pablo Pollicino
+  2:15 - 3:15: Javi Pollicino, Jesus
+  3:15 - 4:15: Bernardo
+  4:15 - 5:15: Jose Palomar, José García
+  5:15 - 6:15: Pepe
+
+============================================================
+FECHA ADORACIÓN: 2016-01-14
+Asistentes (15): Bernardo, Javi P., Javi R., Jesus, Jose Palomar, José C., José Luis P., Lucas, Luis Z., Miguel Jiménez de Cisneros, Pablo Pollicino, Pepe, Polavieja, Roberto, Ángel
+Turnos:
+  00:00 - 1:00: Jesus, Luis Z.
+  1:00 - 2:00: Miguel Jiménez de Cisneros, Ángel
+  2:00 - 3:00: Lucas, Javi R.
+  3:00 - 4:00: Bernardo, Javi P.
+  4:00 - 5:00: Jose Palomar, Pepe
+  5:00 - 6:15: Pablo Pollicino, José C., José Luis P., Roberto, Polavieja
+
+============================================================
+FECHA ADORACIÓN: 2016-04-14
+Asistentes (14): Angel, Bernardo, Javi Pollicino, Javi R., Jesus, Jose Antonio, Josito, Lucas, Miguel Jiménez de Cisneros, Pablo Pollicino, Pepe, Rami, Roberto, y Jose Luis
+Turnos:
+  00:00 - 1:00: Jesus, Pepe, y Jose Luis
+  1:00 - 2:00: Miguel Jiménez de Cisneros, Javi Pollicino
+  2:00 - 3:00: Javi R., Angel
+  3:00 - 4:00: Lucas, Jose Antonio
+  4:00 - 5:00: Pablo Pollicino, Josito
+  5:00 - 6:15: Bernardo, Rami, Roberto
+
+============================================================
+FECHA ADORACIÓN: 2016-11-10
+Asistentes (15): Berardo, Bernardo, Javi López, Javi Pollicino, Jose Garcia Pola, Jose Luis, Jose Palomar, Josito, Julen Barinaga, Lucas Rivilla, Miguel Jiménez, Pablo Pollicino, Roberto López, Xavi Serra, Ángel Garcia
+Turnos:
+  1:00 - 2:00: Pablo Pollicino, Josito, Xavi Serra, Jose Luis, Jose Palomar
+  2:00 - 3:00: Lucas Rivilla, Jose Garcia Pola
+  3:00 - 4:00: Bernardo, Javi Pollicino
+  4:00 - 5:00: Javi López, Miguel Jiménez
+  5:00 - 6:00: Roberto López, Julen Barinaga, Ángel Garcia, Berardo
+
+============================================================
+FECHA ADORACIÓN: 2016-12-08
+Asistentes (7): Berardo, Bernardo, Javi P., Javi R., Pablo Pollicino, Pepe, Ramiro
+Turnos:
+  0:00 - 1:00: Berardo
+  1:00 - 2:00: Pepe, Bernardo
+  2:00 - 3:00: Ramiro
+  3:00 - 4:00: Pablo Pollicino
+  4:00 - 5:00: Javi P.
+  5:00 - 6:00: Javi R.
+
+============================================================
+FECHA ADORACIÓN: 2017-02-09
+Asistentes (10): Berardo, Bernardo, Gabi, Javi Pollicino, Jose Carlos, Lucas, Miguel Jiménez de Cisneros, Pablo Pollicino, Pepe, Ángel
+Turnos:
+  00:15 - 1:15: Pepe, Jose Carlos
+  1:15 - 2:15: Berardo
+  2:15 - 3:15: Javi Pollicino, Gabi
+  3:15 - 4:15: Bernardo
+  4:15 - 5:15: Pablo Pollicino, Lucas
+  5:15 - 6:15: Miguel Jiménez de Cisneros, Ángel
+
+============================================================
+FECHA ADORACIÓN: 2017-03-09
+Asistentes (9): Bernardo, Javi Pollicino, Jero, Jose Carlos, Lucas, Miguel Jiménez de Cisneros, Pepe, Roberto, Ángel
+Turnos:
+  00:15 - 1:15: Ángel, Jose Carlos
+  1:15 - 2:15: Jero, Javi Pollicino
+  2:15 - 3:15: Miguel Jiménez de Cisneros
+  3:15 - 4:15: Lucas
+  4:15 - 5:15: Bernardo
+  5:15 - 6:15: Roberto, Pepe
+
+============================================================
+FECHA ADORACIÓN: 2017-05-11
+Asistentes (10): Berardo, Bernardo, Javi Pollicino, Javi Rodríguez, Jose Carlos, Miguel Cisneros, Pablo Pollicino, Pepe, Roberto, Ángel
+Turnos:
+  00:15 - 1:15: Roberto, Jose Carlos
+  1:15 - 2:15: Javi Rodríguez
+  2:15 - 3:15: Pablo Pollicino, Javi Pollicino
+  3:15 - 4:15: Bernardo
+  4:15 - 5:15: Berardo, Pepe
+  5:15 - 6:15: Ángel, Miguel Cisneros
+
+============================================================
+FECHA ADORACIÓN: 2017-06-08
+Asistentes (9): Berardo, Bernardo, Javi Pollicino, Javi Rodríguez, José Palomar, Julen, Lucas, Pepe Azofra, Roberto López
+Turnos:
+  00:15 - 1:15: Berardo
+  1:15 - 2:15: Roberto López, Pepe Azofra
+  2:15 - 3:15: Javi Pollicino, José Palomar
+  3:15 - 4:15: Bernardo
+  4:15 - 5:15: Julen, Lucas
+  5:15 - 6:15: Javi Rodríguez
+
+============================================================
+FECHA ADORACIÓN: 2017-08-03
+Asistentes (15): Bernardo, Cris, Dani, Javi Pollicino, Javi Rodríguez, Jose Palomar, José Carlos, Juan Pollicino, Leticia, Magda, Maite, Pablo Pollicino, Paul, Tere C., Ángel
+Turnos:
+  00:00 - 01:00: Dani, Cris, José Carlos
+  01:00 - 02:00: Jose Palomar, Javi Rodríguez
+  02:00 - 03:00: Paul, Pablo Pollicino
+  03:00 - 04:00: Bernardo, Maite
+  04:00 - 05:00: Juan Pollicino, Javi Pollicino
+  05:00 - 06:15: Leticia, Tere C., Ángel, Magda
+
+============================================================
+FECHA ADORACIÓN: 2017-09-14
+Asistentes (11): Berardo, Bernardo, Dani, Javi Pollicino, José Carlos, Miguel Jiménez de Cisneros, Pablo Pollicino, Paul, Pepe, Ramiro, Roberto
+Turnos:
+  00:00 - 01:00: José Carlos
+  01:00 - 02:00: Pablo Pollicino, Paul
+  02:00 - 03:00: Dani, Roberto
+  03:00 - 04:00: Bernardo, Ramiro
+  04:00 - 05:00: Pepe, Javi Pollicino
+  05:00 - 06:15: Miguel Jiménez de Cisneros, Berardo
+
+============================================================
+FECHA ADORACIÓN: 2017-10-12
+Asistentes (11): Alvaro, Berardo, Bernardo, Dani, Javi R., Jesús, Jose Luis, José Carlos, Pablo Pollicino, Paul, Pepe
+Turnos:
+  00:00 - 01:00: José Carlos
+  01:00 - 02:00: Alvaro, Berardo, Jose Luis
+  02:00 - 03:00: Dani, Javi R.
+  03:00 - 04:00: Bernardo, Pepe
+  04:00 - 05:00: Pablo Pollicino
+  05:00 - 06:15: Paul, Jesús
+
+============================================================
+FECHA ADORACIÓN: 2017-11-09
+Asistentes (12): Alvaro, Antonio Gausi, Berardo, Bernardo, Dani, Jero, Jesús, Jose Antonio, José Carlos, José Luis, Pablo Pollicino, Roberto
+Turnos:
+  00:15 - 01:15: José Carlos, José Luis
+  01:15 - 02:15: Alvaro, Berardo
+  02:15 - 03:15: Dani, Roberto
+  03:15 - 04:15: Jose Antonio, Pablo Pollicino
+  04:15 - 05:15: Bernardo, Jero
+  05:15 - 06:15: Jesús, Antonio Gausi
+
+============================================================
+FECHA ADORACIÓN: 2017-12-14
+Asistentes (7): Dani, Javi Rodríguez, Jesús, Jose Carlos, Padre Enrique con otro sacerdote, Paul, Rami
+Turnos:
+  00:15 - 01:15: Javi Rodríguez, Jose Carlos
+  01:15 - 02:15: Paul
+  02:15 - 03:15: Dani
+  03:15 - 04:15: Rami
+  04:15 - 05:15: Jesús
+  05:15 - 06:15: Padre Enrique con otro sacerdote
+
+============================================================
+FECHA ADORACIÓN: 2018-01-11
+Asistentes (10): Berardo, Bernardo, Dani, Jesús, José Carlos, Miguel Jiménez de Cisneros, Pablo Pollicino, Paul, Ramiro, Roberto
+Turnos:
+  00:00 - 01:00: José Carlos, Jesús
+  01:00 - 02:00: Dani, Berardo
+  02:00 - 03:00: Paul, Pablo Pollicino
+  03:00 - 04:00: Miguel Jiménez de Cisneros, Ramiro
+  04:00 - 05:00: Bernardo
+  05:00 - 06:15: Roberto
+
+============================================================
+FECHA ADORACIÓN: 2018-02-08
+Asistentes (12): Alvaro, Berardo, Bernardo, Dani, Jesús, Josito, José Luis, Luis Zayas, Pablo Garcia, Pablo Pollicino, Paul, Pepe
+Turnos:
+  00:00 - 01:00: Dani, José Luis
+  01:00 - 02:00: Luis Zayas, Pepe
+  02:00 - 03:00: Paul, Pablo Pollicino
+  03:00 - 04:00: Jesús, Bernardo
+  04:00 - 05:00: Pablo Garcia, Josito
+  05:00 - 06:15: Berardo, Alvaro
+
+============================================================
+FECHA ADORACIÓN: 2018-03-08
+Asistentes (10): Alvaro, Berardo, Bernardo, Dani, Jesus, José Carlos, Miguel Jiménez de Cisneros, Paul, Pepe, Roberto
+Turnos:
+  00:00 - 01:15: José Carlos
+  01:15 - 02:15: Alvaro, Berardo
+  02:15 - 03:15: Paul, Jesus
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Dani, Pepe
+  05:15 - 06:15: Roberto, Miguel Jiménez de Cisneros
+
+============================================================
+FECHA ADORACIÓN: 2018-04-12
+Asistentes (11): Antonio Gausi, Berardo, Bernardo, Dani, Javi Pollicino, Jesus, José Carlos, Miguel Jiménez de Cisneros, Paul, Pepe, Roberto
+Turnos:
+  00:00 - 01:15: José Carlos, Javi Pollicino, Dani
+  01:15 - 02:15: Pepe
+  02:15 - 03:15: Roberto, Berardo
+  03:15 - 04:15: Paul, Bernardo
+  04:15 - 05:15: Jesus, Antonio Gausi
+  05:15 - 06:15: Miguel Jiménez de Cisneros
+
+============================================================
+FECHA ADORACIÓN: 2018-05-10
+Asistentes (10): Berardo, Bernardo, Dani, Javi Rodríguez, Jesus, José Carlos, Miguel Jiménez de Cisneros, Pablo Pollicino, Paul, Roberto
+Turnos:
+  00:15 - 01:15: José Carlos, Roberto, Dani
+  01:15 - 02:15: Pablo Pollicino
+  02:15 - 03:15: Jesus, Berardo
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Javi Rodríguez
+  05:15 - 06:15: Paul, Miguel Jiménez de Cisneros
+
+============================================================
+FECHA ADORACIÓN: 2018-06-14
+Asistentes (12): Bernardo, Javi R., Jesús, José Carlos, P. Daniel, P. Rubén, Pablo Pollicino, Pepe, Ramiro, Roberto, y Álvaro, Ángel
+Turnos:
+  00:15 - 01:15: José Carlos
+  01:15 - 02:15: P. Rubén, P. Daniel, y Álvaro
+  02:15 - 03:15: Pablo Pollicino, Jesús
+  03:15 - 04:15: Ángel, Pepe
+  04:15 - 05:15: Javi R., Ramiro
+  05:15 - 06:15: Bernardo, Roberto
+
+============================================================
+FECHA ADORACIÓN: 2018-07-12
+Asistentes (10): Bernardo, Daniel, Javi R., Jesús, José Carlos, José Luis, Juan Pollicino, Pablo Pollicino, Ramiro, Roberto
+Turnos:
+  00:15 - 01:15: José Carlos, Juan Pollicino, José Luis
+  01:15 - 02:15: Jesús
+  02:15 - 03:15: Bernardo
+  03:15 - 04:15: Javi R., Ramiro
+  04:15 - 05:15: Pablo Pollicino
+  05:15 - 06:15: Daniel, Roberto
+
+============================================================
+FECHA ADORACIÓN: 2018-08-02
+Asistentes (14): Alejandro, Bernardo, Carmen Cabre, Cris Pulido, Daniel, Javi Pollicino, Jesús, Magda, Reyes, Rocio Palomar, Sara, Tere Cabre, Verónica, Álvaro
+Turnos:
+  00:15 - 01:15: Cris Pulido, Verónica, Alejandro
+  01:15 - 02:15: Magda, Rocio Palomar, Carmen Cabre, Tere Cabre, Sara, Reyes
+  02:15 - 03:15: Daniel
+  03:15 - 04:15: Jesús
+  04:15 - 05:15: Álvaro
+  05:15 - 06:15: Bernardo, Javi Pollicino
+
+============================================================
+FECHA ADORACIÓN: 2018-09-13
+Asistentes (14): Berardo, Bernardo, Dani Lozano, Javier López, Javier Pollicino, Javier Rodríguez, Jesús Serna, José Luis, Luis Fernández, Luis Zayas, Paul, Pepe, Roberto López, Segundo
+Turnos:
+  00:15 - 01:15: José Luis, Luis Zayas, Luis Fernández
+  01:15 - 02:15: Javier Pollicino, Segundo, Paul
+  02:15 - 03:15: Berardo, Pepe
+  03:15 - 04:15: Bernardo, Javier López
+  04:15 - 05:15: Javier Rodríguez, Jesús Serna
+  05:15 - 06:15: Dani Lozano, Roberto López
+
+============================================================
+FECHA ADORACIÓN: 2018-10-11
+Asistentes (17): Bernardo, Dani, Gausi, Javi P., Javi R., Jero, Jesús, Jose Antonio, José Carlos, Luis Zayas, Miguel Jiménez de Cisneros, Pablo Pollicino, Paul, Pepe, Ramiro, Roberto, y Segundo
+Turnos:
+  00:45 - 02:00: José Carlos, Dani, Luis Zayas
+  02:00 - 03:00: Javi P., Paul, y Segundo
+  03:00 - 04:00: Pepe, Pablo Pollicino, Jose Antonio, Bernardo
+  04:00 - 05:00: Ramiro, Javi R., Roberto
+  05:00 - 06:15: Jero, Miguel Jiménez de Cisneros, Jesús, Gausi
+
+============================================================
+FECHA ADORACIÓN: 2018-11-08
+Asistentes (37): Berardo, Bernardo, Blanca Lizárraga, Carmen Cabrerizo, Carmen Perez Mosso, Clara Tendero, Cris Velasco, Cristina Fuentes, Dani, Espe Navarro, Inés Díez, Irene Sánchez, Javi López, Javi P., Javi R., Jerónimo, Jesús, José Carlos, José Luis, José Luis Ayllón, Juan Ignacio, Luis Zayas, Nuria Díez, Paul, Paula Garibay, Paz, Pepe, Ramiro, Reyes Palomar, Roberto, Rocio Palomar, Roció Cabrerizo, Sara Garcia, Sara Morais, Tere Cabre, y Miguel Ángel, Ángel
+Turnos:
+  01:00 - 02:00: José Carlos, José Luis Ayllón, Paula Garibay, Rocio Palomar, Reyes Palomar, Cristina Fuentes, José Luis, Paz, Luis Zayas
+  02:00 - 03:00: Dani, Javi P., Paul, y Miguel Ángel, Jesús, Javi López, Juan Ignacio, Ramiro
+  03:00 - 04:00: Pepe, Bernardo, Berardo, Roberto
+  04:00 - 05:00: Jerónimo, Javi R., Ángel
+  05:00 - 06:15: Tere Cabre, Cris Velasco, Sara Garcia, Roció Cabrerizo, Inés Díez, Espe Navarro, Clara Tendero, Nuria Díez, Irene Sánchez, Carmen Cabrerizo, Carmen Perez Mosso, Sara Morais, Blanca Lizárraga
+
+============================================================
+FECHA ADORACIÓN: 2018-12-13
+Asistentes (12): Berardo, Bernardo, Dani, Javi López, Javi R., Jesus, José, Miguel Jiménez, Paul, Pepe, Rami, Ángel
+Turnos:
+  00:15 - 01:15: Ángel, Berardo, Javi R.
+  01:15 - 02:15: José, Pepe
+  02:15 - 03:15: Dani, Miguel Jiménez
+  03:15 - 04:15: Javi López, Rami
+  04:15 - 05:15: Jesus
+  05:15 - 06:15: Paul, Bernardo
+
+============================================================
+FECHA ADORACIÓN: 2019-02-14
+Asistentes (14): Berardo, Bernardo, Dani, Javi López, Javier Pollicino, Jesus, Jesús Lozano, Miguel Jiménez de Cisneros, Paul, Pepe, Roberto, Segundo, y Jose Carlos, Ángel
+Turnos:
+  00:00 - 01:00: Paul, y Jose Carlos
+  01:00 - 02:15: Jesus, Segundo
+  02:15 - 03:15: Dani, Jesús Lozano
+  03:15 - 04:15: Javi López, Javier Pollicino
+  04:15 - 05:15: Ángel, Miguel Jiménez de Cisneros
+  05:15 - 06:15: Roberto, Berardo, Pepe, Bernardo
+
+============================================================
+FECHA ADORACIÓN: 2019-03-14
+Asistentes (11): Bernardo, Dani, Javi Pollicino, Jesus, Luis Zayas, Paul, Ramiro, Roberto, Segundo, y Jose Carlos, Ángel
+Turnos:
+  00:15 - 01:15: Dani, Roberto, y Jose Carlos
+  01:15 - 02:15: Paul, Luis Zayas
+  02:15 - 03:15: Jesus
+  03:15 - 04:15: Javi Pollicino, Bernardo
+  04:15 - 05:15: Ángel
+  05:15 - 06:15: Segundo, Ramiro
+
+============================================================
+FECHA ADORACIÓN: 2019-04-11
+Asistentes (10): Berardo, Bernardo, Javier Rabentos, Javier Rodríguez, Jesús, Jose Carlos, José Luís, Miguel Jiménez de Cisneros, Paul, Ramiro
+Turnos:
+  00:15 - 01:15: José Luís, Jose Carlos
+  01:15 - 02:15: Bernardo, Paul
+  02:15 - 03:15: Javier Rodríguez, Berardo
+  03:15 - 04:15: Jesús
+  04:15 - 05:15: Ramiro
+  05:15 - 06:15: Javier Rabentos, Miguel Jiménez de Cisneros
+
+============================================================
+FECHA ADORACIÓN: 2019-05-09
+Asistentes (8): Dani, Jesús, José Carlos, Luis Zayas, Miguel Jiménez de Cisneros, Paul, Roberto, Ángel
+Turnos:
+  00:15 - 01:15: Paul, José Carlos
+  01:15 - 02:15: Ángel
+  02:15 - 03:15: Roberto
+  03:15 - 04:15: Dani
+  04:15 - 05:15: Jesús
+  05:15 - 06:15: Luis Zayas, Miguel Jiménez de Cisneros
+
+============================================================
+FECHA ADORACIÓN: 2019-07-11
+Asistentes (10): Berardo, Bernardo, Dani, Jesús, Jose Luis, José Carlos, P. Enrique, Ramiro, Roberto, Segundo
+Turnos:
+  00:15 - 01:15: Jose Luis, José Carlos, Jesús
+  01:15 - 02:15: Berardo
+  02:15 - 03:15: Roberto
+  03:15 - 04:15: Ramiro, Dani
+  04:15 - 05:15: Segundo
+  05:15 - 06:15: Bernardo, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2019-08-01
+Asistentes (11): Bernardo, Cristina, Dani, Javi Pollicino, Javi Rodríguez, Jesus, Magda, Maria, P. Enrique, Pepe, Rocio
+Turnos:
+  00:15 - 01:15: Rocio, Magda
+  01:15 - 02:15: Maria, Cristina, Dani
+  02:15 - 03:15: Pepe
+  03:15 - 04:15: Jesus, Javi Pollicino
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: Javi Rodríguez, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2019-09-12
+Asistentes (10): Bernardo, Dani, Jesús, Jose Carlos, José Luis, P. Pedro, Ramiro, Roberto, hermano de Dani, Ángel
+Turnos:
+  00:15 - 01:15: Dani, Jose Carlos, hermano de Dani, P. Pedro
+  01:15 - 02:15: Roberto
+  02:15 - 03:15: José Luis, Ángel
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Jesús
+  05:15 - 06:15: Ramiro
+
+============================================================
+FECHA ADORACIÓN: 2019-10-10
+Asistentes (7): Antonio Gausi, Bernardo, Daniel, Javi Pollicino, Jesús, Paul, Pepe
+Turnos:
+  00:15 - 01:15: Daniel
+  01:15 - 02:15: Antonio Gausi, Pepe
+  02:15 - 03:15: Javi Pollicino
+  03:15 - 04:15: Paul
+  04:15 - 05:15: Jesús
+  05:15 - 06:15: Bernardo
+
+============================================================
+FECHA ADORACIÓN: 2019-11-14
+Asistentes (11): Antonio Gausi, Bernardo, Borja, Dani, Jesús, Jose Luis, José Carlos, Miguel Jiménez de Cisneros, Pepe, Ramiro, Ángel
+Turnos:
+  00:15 - 01:15: Antonio Gausi, José Carlos
+  01:15 - 02:15: Jose Luis, Borja, Ángel
+  02:15 - 03:15: Pepe, Ramiro
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Dani
+  05:15 - 06:15: Miguel Jiménez de Cisneros, Jesús
+
+============================================================
+FECHA ADORACIÓN: 2019-12-12
+Asistentes (9): Bernardo, Dani, Javi Rodríguez, Jesús, José Carlos, Luis Zayas, Paul, Ramiro, Ángel
+Turnos:
+  00:15 - 01:15: José Carlos, Ángel
+  01:15 - 02:15: Jesús, Paul
+  02:15 - 03:15: Ramiro
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Javi Rodríguez
+  05:15 - 06:15: Luis Zayas, Dani
+
+============================================================
+FECHA ADORACIÓN: 2020-01-09
+Asistentes (7): Bernardo, Dani, Javi Pollicino, José Carlos, Pepe, Roberto, Ángel
+Turnos:
+  00:30 - 01:30: José Carlos
+  02:15 - 03:15: Dani, Pepe
+  03:15 - 04:15: Ángel, Roberto
+  04:15 - 05:15: Javi Pollicino
+  05:15 - 06:15: Bernardo
+
+============================================================
+FECHA ADORACIÓN: 2020-02-13
+Asistentes (10): Bernardo, Dani, Javi Pollicino, Jesus, José Carlos, Luis Zayas, Miguel Serrano, Paul, Pepe, y Ángel
+Turnos:
+  00:15 - 01:15: José Carlos, Miguel Serrano, y Ángel
+  01:15 - 02:15: Bernardo
+  02:15 - 03:15: Pepe, Jesus
+  03:15 - 04:15: Paul, Javi Pollicino
+  04:15 - 05:15: Luis Zayas
+  05:15 - 06:15: Dani
+
+============================================================
+FECHA ADORACIÓN: 2020-04-09
+Asistentes (19): Antonio Melgarejo, Berardo Castiñeira, Bernardo Pollicino, Daniel Lozano, David Fernández, Fernando Pollicino, Javi Pollicino, Javi Rodríguez, Jero Bergado, Jesús Serna, José Luis Parrondo, Luis Zayas, Miguel Serrano, Pablo Pollicino, Pepe Azofra, Ramiro Pollicino, Roberto López, Segundo Llorente, Ángel García
+Turnos:
+  23:15 - 00:15: Javi Rodríguez, Miguel Serrano
+  00:00 - 01:00: Javi Pollicino, Roberto López
+  00:30 - 01:30: José Luis Parrondo, Luis Zayas
+  01:30 - 02:30: Daniel Lozano, Ángel García
+  02:30 - 03:30: Segundo Llorente, Pepe Azofra
+  03:30 - 04:30: Jesús Serna, Ramiro Pollicino
+  04:30 - 05:30: Antonio Melgarejo, Bernardo Pollicino
+  05:30 - 06:30: David Fernández, Pablo Pollicino
+  06:30 - 07:30: Jero Bergado, Berardo Castiñeira, Fernando Pollicino
+
+============================================================
+FECHA ADORACIÓN: 2020-05-14
+Asistentes (14): Antonio Melgarejo, Bernardo Pollicino, Daniel Lozano, David Fernández, Javi Pollicino, Jesús Serna, Juan Pollicino, Luis Zayas, Miguel Jiménez, Pablo Pollicino, Pepe Azofra, Ramiro Pollicino, Segundo Llorente, Ángel García
+Turnos:
+  23:30 - 00:30: Luis Zayas
+  00:00 - 01:00: Javi Pollicino
+  01:00 - 02:00: Daniel Lozano, Pablo Pollicino
+  02:00 - 03:00: Miguel Jiménez, Segundo Llorente
+  03:00 - 04:00: Jesús Serna, Ramiro Pollicino
+  04:00 - 05:00: Antonio Melgarejo, Bernardo Pollicino
+  05:00 - 06:00: Ángel García
+  06:00 - 07:00: Juan Pollicino
+  06:30 - 07:30: Pepe Azofra, David Fernández
+
+============================================================
+FECHA ADORACIÓN: 2020-06-11
+Asistentes (5): Bernardo, Jesus, Luis Zayas, P. Enrique, Ángel
+Turnos:
+  00:45 - 02:00: Luis Zayas
+  02:00 - 03:15: Jesus
+  03:15 - 04:30: Ángel
+  04:30 - 05:45: Bernardo
+  05:30 - 06:15: P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2020-07-09
+Asistentes (10): Bernardo, Javi Rodríguez, Jesus, Luis Zayas, P. Enrique, Pablo Pollicino, Paul, Pepe, Ramiro, Ángel
+Turnos:
+  00:15 - 01:15: Luis Zayas, Javi Rodríguez
+  01:15 - 02:15: Pepe, Bernardo
+  02:15 - 03:15: Jesus
+  03:15 - 04:15: Ramiro, Ángel
+  04:15 - 05:15: Pablo Pollicino, Paul
+  05:15 - 06:15: P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2020-08-06
+Asistentes (12): Ana Medina, Bernardo, Cristina Fuentes, Daniel Lozano, Fernando, Javier Pollicino, Jesus, Magdalena Pollicino, P. Enrique, P. Juan, Paul, Pepe
+Turnos:
+  00:00 - 01:15: Cristina Fuentes, Ana Medina, Magdalena Pollicino, Daniel Lozano
+  01:15 - 02:15: Pepe, Javier Pollicino
+  02:15 - 03:15: Jesus
+  03:15 - 04:15: Fernando, Bernardo
+  04:15 - 05:15: Paul
+  05:15 - 06:15: P. Enrique, P. Juan
+
+============================================================
+FECHA ADORACIÓN: 2020-09-10
+Asistentes (11): Bernardo, Javi Pollicino, Jesús, José Carlos, Luis Zayas, Miguel Jiménez de Cisneros, P. Enrique, Paul, Pepe, Ramiro, Ángel
+Turnos:
+  00:15 - 01:15: Ramiro, José Carlos, Luis Zayas
+  01:15 - 02:15: Javi Pollicino, Paul
+  02:15 - 03:15: Ángel
+  03:15 - 04:15: Miguel Jiménez de Cisneros, Jesús
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: Pepe, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2020-10-08
+Asistentes (8): Angel, Antonio Gausi, Bernardo, Javi Rodríguez, Jesus, Luis Zayas, P. Enrique, Pepe
+Turnos:
+  00:15 - 01:15: Angel
+  01:15 - 02:15: Antonio Gausi
+  02:15 - 03:15: Bernardo, Javi Rodríguez
+  03:15 - 04:15: Pepe
+  04:15 - 05:15: Jesus
+  05:15 - 06:15: Luis Zayas, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2020-12-10
+Asistentes (6): Javi Pollicino, Jesús, P. Enrique, Pepe, Ramiro, Ángel
+Turnos:
+  00:15 - 01:15: Ramiro
+  01:15 - 02:15: Ángel
+  02:15 - 03:15: Javi Pollicino
+  03:15 - 04:15: Jesús
+  04:15 - 05:15: Pepe
+  05:15 - 06:15: P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2021-01-14
+Asistentes (8): Bernardo, Javi Pollicino, Miguel Jiménez de Cisneros, Nicolás, P. Enrique, Pepe, Ramiro, Ángel
+Turnos:
+  00:00 - 01:15: Bernardo
+  01:15 - 02:15: Miguel Jiménez de Cisneros, Ramiro
+  02:15 - 03:15: Ángel
+  03:15 - 04:15: Pepe, Nicolás
+  04:15 - 05:15: Javi Pollicino
+  05:15 - 06:15: P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2021-02-11
+Asistentes (6): Bernardo, Jesus, P. Enrique, Paul, Pepe, Ángel
+Turnos:
+  00:15 - 01:15: Pepe
+  01:15 - 02:15: Ángel
+  02:15 - 03:15: Jesus
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Paul
+  05:15 - 06:15: P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2021-03-11
+Asistentes (8): Berna, Borja, Javi Pollicino, Jesus, P. Enrique, Paul, Pepe, Ángel
+Turnos:
+  00:45 - 01:45: Borja
+  01:15 - 02:15: Pepe
+  02:15 - 03:15: Ángel
+  03:15 - 04:15: Jesus, Berna
+  04:15 - 05:15: Paul, Javi Pollicino
+  05:15 - 06:15: P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2021-04-08
+Asistentes (11): Bernardo, Borja, Javi P., Javi R., Jesús, José Luis, Luis Zayas, P. Enrique, Pepe, Ramiro, Ángel
+Turnos:
+  00:00 - 01:15: Borja, José Luis
+  01:15 - 02:15: Pepe, Jesús
+  02:15 - 03:15: Ángel, Ramiro
+  03:15 - 04:15: Luis Zayas, Javi P.
+  04:15 - 05:15: Javi R., Ángel
+  05:15 - 06:15: P. Enrique, Bernardo
+
+============================================================
+FECHA ADORACIÓN: 2021-05-13
+Asistentes (12): Angel, Bernardo, Dani, Javi R., Javier P., Jesus, Luis. Zayas, Miguel J., P. Enrique, Pepe, Ramiro, amigo de Ángel
+Turnos:
+  00:15 - 01:15: Ramiro, amigo de Ángel
+  01:15 - 02:15: Luis. Zayas, Miguel J.
+  02:15 - 03:15: Angel, Javier P.
+  03:15 - 04:15: Bernardo, Pepe
+  04:15 - 05:15: Javi R., Jesus
+  05:15 - 06:15: P. Enrique, Dani
+
+============================================================
+FECHA ADORACIÓN: 2021-06-10
+Asistentes (13): Bernardo, Dani, Gonzalo, Javi P., Javi R., Jesus, José Carlos, P. Enrique, Pepe, Ramiro, Segundo, y Luis Zayas, Ángel
+Turnos:
+  00:15 - 01:15: Jesus, José Carlos
+  01:15 - 02:15: Bernardo, Pepe, Dani
+  02:15 - 03:15: Ramiro, Ángel
+  03:15 - 04:15: Javi P., Segundo
+  04:15 - 05:15: Javi R., Gonzalo
+  05:15 - 06:15: P. Enrique, y Luis Zayas
+
+============================================================
+FECHA ADORACIÓN: 2021-07-08
+Asistentes (10): Angel, Antonio Gausi, Bernardo, Dani, Gonzalo, Jesus, Luis Zayas, P. Enrique, Pepe, Ramiro
+Turnos:
+  00:35 - 01:35: Antonio Gausi, Gonzalo, Dani
+  01:15 - 02:15: Ramiro
+  02:15 - 03:15: Angel, Pepe
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Jesus
+  05:15 - 06:15: Luis Zayas, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2021-08-05
+Asistentes (4): Bernardo, Magda, Marta, Pepe
+Turnos:
+  00:15 - 01:30: Marta
+  01:30 - 03:00: Pepe
+  03:00 - 04:30: Bernardo
+  04:30 - 06:15: Magda
+
+============================================================
+FECHA ADORACIÓN: 2021-09-09
+Asistentes (8): Dani, Javi Pollicino, Javi Rodríguez, Jesús, Luis Zayas, Pepe, Ramiro, Ángel
+Turnos:
+  00:00 - 01:15: Luis Zayas
+  01:15 - 02:15: Ramiro, Jesús
+  02:15 - 03:15: Javi Pollicino, Ángel
+  03:15 - 04:15: Pepe
+  04:15 - 05:15: Javi Rodríguez
+  05:15 - 06:15: Dani
+
+============================================================
+FECHA ADORACIÓN: 2021-10-14
+Asistentes (11): Bernardo, Dani, Gonzalo, Javi P., Javi R., Jesus, Jose Luis, Luis Zayas, P. Enrique, Pepe, Ángel
+Turnos:
+  00:15 - 01:15: Bernardo, Ángel
+  01:15 - 02:15: Luis Zayas, Pepe
+  02:15 - 03:15: Javi P., Dani
+  03:15 - 04:15: Jesus, Gonzalo
+  04:15 - 05:15: Javi R.
+  05:15 - 06:15: Jose Luis, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2021-11-11
+Asistentes (9): Bernardo, Dani, Jesus, Jose Carlos, Josito Carreras, Luis Zayas, P. Enrique, Pepe, Ángel
+Turnos:
+  00:00 - 01:00: Jose Carlos, Josito Carreras
+  01:00 - 02:00: Dani
+  02:00 - 03:00: Pepe
+  02:15 - 03:15: Bernardo
+  03:15 - 04:15: Ángel
+  04:15 - 05:15: Jesus
+  05:15 - 06:15: Luis Zayas, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2021-12-09
+Asistentes (6): Dani, Gonzalo, Jesús, P. Enrique, Pepe, Ángel
+Turnos:
+  00:00 - 01:15: Ángel
+  01:15 - 02:30: Dani
+  02:30 - 03:45: Pepe
+  03:45 - 05:00: Gonzalo
+  05:00 - 06:15: P. Enrique, Jesús
+
+============================================================
+FECHA ADORACIÓN: 2022-01-13
+Asistentes (6): Bernardo, Jesus, Luis Zayas, P. Enrique, Ramiro, Ángel
+Turnos:
+  00:15 - 01:30: Luis Zayas
+  01:30 - 02:45: Ramiro
+  02:45 - 04:00: Ángel
+  04:00 - 05:15: Bernardo
+  05:15 - 06:15: Jesus, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2022-02-10
+Asistentes (10): Antonio Gausi, Bernardo, Javi Rodríguez, Jerónimo, Jesus, José Carlos, Luis Zayas, Pepe, Ramiro, Ángel
+Turnos:
+  00:00 - 01:00: José Carlos, Antonio Gausi, Ramiro
+  01:00 - 02:00: Luis Zayas
+  02:00 - 03:00: Ángel, Javi Rodríguez
+  02:15 - 03:15: Jerónimo
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Jesus
+  05:15 - 06:15: Pepe
+
+============================================================
+FECHA ADORACIÓN: 2022-03-10
+Asistentes (11): Angel, Bernardo, Borja, Gonzalo, Jero, Jesus, Jose Carlos, Luis Zayas, Pepe, Ramiro, p. Enrique
+Turnos:
+  01:00 - 02:00: Borja, Jose Carlos
+  02:00 - 03:00: Angel, Gonzalo
+  02:15 - 03:15: Ramiro
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Jesus, Jero
+  05:15 - 06:15: p. Enrique, Pepe, Luis Zayas
+
+============================================================
+FECHA ADORACIÓN: 2022-04-07
+Asistentes (9): Bernardo, Francisco de Asís Serna, Gonzalo, Jero, Jesús Serna, Luis Zayas, Pepe, Rami, p. Enrique
+Turnos:
+  00:15 - 01:15: Luis Zayas
+  01:15 - 02:15: Gonzalo
+  02:15 - 03:15: Pepe
+  03:15 - 04:15: Jesús Serna, Francisco de Asís Serna
+  04:15 - 05:15: Bernardo, Rami
+  05:15 - 06:15: p. Enrique, Jero
+
+============================================================
+FECHA ADORACIÓN: 2022-05-12
+Asistentes (7): Bernardo, Javi Rodríguez, Jesus, Jose Carlos, Luis Zayas, Pepe, p. Enrique
+Turnos:
+  00:15 - 01:15: Jose Carlos
+  01:15 - 02:15: Luis Zayas
+  02:15 - 03:15: Jesus
+  03:15 - 04:15: Pepe, Javi Rodríguez
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: p. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2022-06-09
+Asistentes (8): Bernardo, Gonzalo, Javi Pollicino, Jesus, Josito, Luis Zayas, Pepe, Rami
+Turnos:
+  00:30 - 01:30: Josito
+  01:15 - 02:15: Jesus, Javi Pollicino
+  02:15 - 03:15: Pepe
+  03:15 - 04:15: Rami
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: Luis Zayas, Gonzalo
+
+============================================================
+FECHA ADORACIÓN: 2022-07-21
+Asistentes (11): Ana, Berardo, Bernardo, Carlos, Javi Pollicino, Jesús, José Carlos, Magda, Marta, P. Enrique, Pilar
+Turnos:
+  00:30 - 01:30: Ana, Marta, José Carlos
+  01:15 - 02:15: Magda, Pilar
+  02:15 - 03:15: Carlos, Jesús
+  03:15 - 04:15: Javi Pollicino
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: P. Enrique, Berardo
+
+============================================================
+FECHA ADORACIÓN: 2022-08-04
+Asistentes (10): Berardo, Bernardo P., Carmen, Cris, Jesus, Leyre, Magda, Pepe, p. Enrique, Ángel Garcia
+Turnos:
+  00:15 - 01:15: Leyre, Carmen, Cris
+  01:15 - 02:15: Magda
+  02:15 - 03:15: Pepe
+  03:15 - 04:15: Jesus, Bernardo P.
+  04:15 - 05:15: Ángel Garcia
+  05:15 - 06:15: p. Enrique, Berardo
+
+============================================================
+FECHA ADORACIÓN: 2022-09-08
+Asistentes (13): Berardo, Bernardo, Cucu, Fernando, Javi Lopez, Javier P., Jesus, José María Carrera, P. Enrique, Pablo Pollicino, Pepe, Ramiro, Ángel
+Turnos:
+  00:00 - 01:00: Ángel, Cucu
+  00:15 - 01:15: José María Carrera
+  01:15 - 02:15: Bernardo, Fernando
+  02:15 - 03:15: Pepe, Berardo
+  03:15 - 04:15: Ramiro, Javi Lopez
+  04:15 - 05:15: Pablo Pollicino, Jesus
+  05:15 - 06:15: Javier P., P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2022-10-13
+Asistentes (10): Bernardo, Cucu, Gonzalo, Javi López, Jesus, Josito, José Carlos, P. Enrique, Ramiro, Ángel
+Turnos:
+  00:15 - 01:15: José Carlos, Josito, Cucu
+  01:15 - 02:15: Ramiro, Javi López
+  02:15 - 03:15: Ángel
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Jesus
+  05:15 - 06:15: Gonzalo, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2022-11-10
+Asistentes (8): Bernardo, Jesús, José Carlos, P. Enrique, Pepe, Ramiro, y Josito, Ángel
+Turnos:
+  00:15 - 01:15: José Carlos, y Josito
+  01:15 - 02:15: Ángel
+  02:15 - 03:15: Pepe
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Jesús
+  05:15 - 06:15: Ramiro, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2022-12-08
+Asistentes (6): Bernardo, Jesus, Juanjo, P. Pablo, Pepe, Ángel
+Turnos:
+  00:15 - 01:30: Ángel
+  01:15 - 02:15: Juanjo
+  02:15 - 03:15: Pepe
+  03:15 - 04:15: Jesus
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: P. Pablo
+
+============================================================
+FECHA ADORACIÓN: 2023-01-12
+Asistentes (13): Berna, Gonzalo, Javi L., Javi P., Javi R., Jesus, Josito, José Carlos, José Luis, Juanjo, P. Pablo, Rami, Ángel
+Turnos:
+  00:30 - 01:30: José Carlos, Josito, Juanjo
+  01:15 - 02:15: Gonzalo, Javi L.
+  02:15 - 03:15: Jesus, Javi P.
+  03:15 - 04:15: Rami, Javi R.
+  04:15 - 05:15: Ángel, Berna
+  05:15 - 06:15: José Luis, P. Pablo
+
+============================================================
+FECHA ADORACIÓN: 2023-02-09
+Asistentes (10): Antonio P-M, Berardo, Javi Pollicino, Josito, José Carlos, Juanjo, P. Ignacio, Pepe, Ramiro, Ángel
+Turnos:
+  00:30 - 01:30: José Carlos, Josito, Juanjo
+  01:30 - 02:30: Ángel, Ramiro, Javi Pollicino
+  02:30 - 03:30: Berardo, Antonio P-M
+  04:00 - 05:00: Pepe
+  05:00 - 06:00: P. Ignacio
+
+============================================================
+FECHA ADORACIÓN: 2023-03-09
+Asistentes (8): Antonio P-M, Berardo, Bernardo, Javi R., Jero, Jesus, Pepe, Ángel
+Turnos:
+  00:30 - 01:30: Berardo, Jero
+  01:15 - 02:15: Antonio P-M, Javi R.
+  02:15 - 03:15: Jesus
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Pepe
+  05:15 - 06:15: Ángel
+
+============================================================
+FECHA ADORACIÓN: 2023-04-13
+Asistentes (7): Antonio PM, Bernardo, Javi Pollicino, Jesus, José Carlos, Pepe, Ángel
+Turnos:
+  00:00 - 01:15: José Carlos, Bernardo
+  01:15 - 02:15: Antonio PM
+  02:15 - 03:15: Ángel
+  03:15 - 04:15: Javi Pollicino
+  04:15 - 05:15: Jesus
+  05:15 - 06:15: Pepe
+
+============================================================
+FECHA ADORACIÓN: 2023-05-11
+Asistentes (9): Bernardo, Gonzalo, Javier L., Jesús S., Josito, José Carlos, Juanjo, P. Enrique, Ángel G.
+Turnos:
+  00:15 - 01:15: José Carlos, Josito, Juanjo
+  01:15 - 02:15: Ángel G.
+  02:15 - 03:15: Jesús S.
+  03:15 - 04:15: Javier L.
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: P. Enrique, Gonzalo
+
+============================================================
+FECHA ADORACIÓN: 2023-06-08
+Asistentes (10): Bernardo, Javier L., Jesús S., Josito, José Carlos, Juanjo, P. Enrique, Ramiro, y Luis Zayas, Ángel G.
+Turnos:
+  00:45 - 01:45: José Carlos, Josito, Juanjo, y Luis Zayas
+  01:15 - 02:15: Ángel G.
+  02:15 - 03:15: Jesús S.
+  03:15 - 04:15: Javier L., Ramiro
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2023-07-13
+Asistentes (7): Angel, Berardo, Bernardo, Jesus, Josito, Luis Zayas, Pablo Pollicino
+Turnos:
+  00:45 - 01:45: Luis Zayas
+  01:15 - 02:15: Josito, Pablo Pollicino
+  02:15 - 03:15: Bernardo
+  03:15 - 04:15: Berardo
+  04:15 - 05:15: Angel
+  05:15 - 06:15: Jesus
+
+============================================================
+FECHA ADORACIÓN: 2023-09-14
+Asistentes (6): Bernardo, Javier L., Jesús, P. Enrique, Pepe, Ángel
+Turnos:
+  01:30 - 02:30: Pepe
+  02:15 - 03:15: Javier L.
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Ángel
+  05:15 - 06:15: Jesús, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2023-10-12
+Asistentes (5): Bernardo, Javier P., Jesús, Ramiro, Ángel
+Turnos:
+  00:15 - 01:30: Jesús
+  01:30 - 02:45: Ramiro
+  02:45 - 04:00: Ángel
+  04:00 - 05:15: Javier P.
+  05:00 - 06:15: Bernardo
+
+============================================================
+FECHA ADORACIÓN: 2023-11-09
+Asistentes (12): Antonio P-M, Bernardo, Gonzalo, Javi L., Javi P., Jesús, Josito, José Carlos, Juanjo, Pepe, Ramiro, Ángel
+Turnos:
+  00:15 - 01:15: Josito, José Carlos, Juanjo
+  01:15 - 02:15: Javi L., Ramiro
+  02:15 - 03:15: Bernardo, Ángel
+  03:15 - 04:15: Javi P., Jesús
+  04:15 - 05:15: Gonzalo
+  05:15 - 06:15: Antonio P-M, Pepe
+
+============================================================
+FECHA ADORACIÓN: 2023-12-14
+Asistentes (7): Antonio P-M, Javier López, Jesús, Luis Zayas, Pepe, Ramiro, Ángel
+Turnos:
+  00:30 - 01:30: Luis Zayas
+  01:15 - 02:15: Antonio P-M
+  02:15 - 03:15: Javier López, Ramiro
+  03:15 - 04:15: Pepe
+  04:15 - 05:15: Ángel
+  05:15 - 06:15: Jesús
+
+============================================================
+FECHA ADORACIÓN: 2024-01-11
+Asistentes (11): Bernardo, Javi L., Javi R., Jesús, José Carlos, Juanjo, Luis Zayas, P. Enrique, Pepe, y Gonzalo, Ángel
+Turnos:
+  00:30 - 01:30: José Carlos, Luis Zayas, y Gonzalo
+  01:15 - 02:15: Javi L., Juanjo
+  02:15 - 03:15: Javi R.
+  03:15 - 04:15: Jesús, Ángel
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: Pepe, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2024-02-08
+Asistentes (10): Bernardo, Gonzalo, Javi L., Jesús, José Carlos, Luis Zayas, P. Enrique, Pepe, Ramiro, Ángel
+Turnos:
+  00:30 - 01:30: José Carlos, Luis Zayas
+  01:15 - 02:15: Jesús, Ángel
+  02:15 - 03:15: Bernardo
+  03:15 - 04:15: Gonzalo, Javi L.
+  04:15 - 05:15: Ramiro
+  05:15 - 06:15: Pepe, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2024-03-14
+Asistentes (7): Angel, Antonio P-M, Bernardo, Jesús, Luis Zayas, Pepe, Ramiro
+Turnos:
+  00:15 - 01:15: Luis Zayas
+  01:15 - 02:15: Angel
+  02:15 - 03:15: Pepe
+  03:15 - 04:15: Jesús, Ramiro
+  04:15 - 05:15: Bernardo
+  05:00 - 06:00: Antonio P-M
+
+============================================================
+FECHA ADORACIÓN: 2024-04-11
+Asistentes (9): Antonio P-M, Bernardo, Gonzalo U., Javier R., Jesús, José Carlos, Juan José, Pepe, Ángel
+Turnos:
+  00:15 - 01:15: José Carlos, Juan José
+  01:15 - 02:15: Ángel
+  02:15 - 03:15: Bernardo
+  03:15 - 04:15: Pepe
+  04:15 - 05:15: Antonio P-M
+  05:15 - 06:15: Jesús, Gonzalo U., Javier R.
+
+============================================================
+FECHA ADORACIÓN: 2024-05-09
+Asistentes (14): Antonio P-M, Bernardo, Fernando, Gonzalo U., Javi L, Jesus, Jose Luis, Josito, José Carlos, Juan José, P. Gabriel, Pepe Lara, Ramiro, Ángel
+Turnos:
+  01:15 - 02:15: José Carlos, Juan José, Josito, Ángel
+  02:15 - 03:15: Antonio P-M, Fernando, Pepe Lara
+  03:15 - 04:15: Ramiro, Jesus, Javi L
+  04:15 - 05:15: Bernardo, Jose Luis
+  05:15 - 06:15: Gonzalo U., P. Gabriel
+
+============================================================
+FECHA ADORACIÓN: 2024-06-13
+Asistentes (13): Angel G., Antonio P-M, Bernardo, Gonzalo U., Javi López, Jesús, Josito, José Carlos, P. Enrique, Pablo Pollicino, Pepe, Ramiro, y Javi P.
+Turnos:
+  00:30 - 01:30: José Carlos, y Javi P.
+  01:15 - 02:15: Angel G., Gonzalo U.
+  02:15 - 03:15: Bernardo, Antonio P-M
+  03:15 - 04:15: Pablo Pollicino, Josito
+  04:15 - 05:15: Ramiro, Javi López
+  05:15 - 06:15: Pepe, Jesús, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2024-07-18
+Asistentes (10): Ana, Bernardo, Javi López, Javi Pollicino, Jesús, Luis Z., Magda, Pilar Cardenas, Ramiro, y varias
+Turnos:
+  00:15 - 01:15: Luis Z., y varias
+  01:15 - 02:15: Javi Pollicino
+  02:15 - 03:15: Magda, Ana
+  03:15 - 04:15: Javi López
+  04:15 - 05:15: Ramiro
+  05:15 - 06:15: Bernardo, Jesús, Pilar Cardenas
+
+============================================================
+FECHA ADORACIÓN: 2024-08-01
+Asistentes (8): Carmen, Isabella, Javi Pollicino, Jesús, Pablo Pollicino, Paula, Teresa, Ángel
+Turnos:
+  00:15 - 01:15: Paula
+  01:15 - 02:15: Ángel
+  02:15 - 03:15: Carmen
+  03:15 - 04:15: Teresa, Isabella
+  04:15 - 05:15: Pablo Pollicino, Jesús
+  05:15 - 06:15: Javi Pollicino
+
+============================================================
+FECHA ADORACIÓN: 2024-09-12
+Asistentes (8): Bernardo, Javi L., Jesús, Josito, Juanjo, Pepe, Rami, Ángel
+Turnos:
+  00:15 - 01:15: Rami, Josito
+  01:15 - 02:15: Jesús
+  02:15 - 03:15: Ángel
+  03:15 - 04:15: Juanjo, Pepe
+  04:15 - 05:15: Javi L.
+  05:15 - 06:15: Bernardo
+
+============================================================
+FECHA ADORACIÓN: 2024-10-10
+Asistentes (9): Angel, Bernardo, Jesús, Josito, Juanjo, Pablo P., Pepe Azofra, Pepe Lara, Ramiro
+Turnos:
+  23:45 - 00:45: Josito, Juanjo
+  00:00 - 01:00: Pepe Lara
+  01:00 - 02:00: Jesús
+  02:00 - 03:00: Pablo P.
+  03:00 - 04:00: Angel
+  04:00 - 05:00: Ramiro, Bernardo
+  05:00 - 06:00: Pepe Azofra
+
+============================================================
+FECHA ADORACIÓN: 2024-11-14
+Asistentes (9): Antonio P-M, Bernardo, Gonzalo, Javi L., Jesús, Juanjo, Luis Zayas, Ramiro, Ángel
+Turnos:
+  00:20 - 01:20: Luis Zayas, Juanjo
+  01:15 - 02:15: Ramiro, Javi L.
+  02:15 - 03:15: Antonio P-M
+  03:15 - 04:15: Ángel
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: Jesús, Gonzalo
+
+============================================================
+FECHA ADORACIÓN: 2024-12-12
+Asistentes (8): Bernardo, Gonzalo, Jesús, Jose Carlos, Josito, Ramiro, y Juanjo, Ángel
+Turnos:
+  00:30 - 01:30: Jose Carlos, Josito, y Juanjo
+  01:15 - 02:15: Bernardo
+  02:15 - 03:15: Jesús
+  03:15 - 04:15: Ángel
+  04:15 - 05:15: Ramiro
+  05:15 - 06:15: Gonzalo
+
+============================================================
+FECHA ADORACIÓN: 2025-01-09
+Asistentes (11): Bernardo, Gonzalo, Javi L., Javi P., Jero B., Jesús, Jose Carlos, Pepe, Ramiro, y Antonio Pérez, Ángel
+Turnos:
+  00:15 - 01:15: Jose Carlos, y Antonio Pérez
+  01:15 - 02:15: Javi L., Jero B.
+  02:15 - 03:15: Jesús, Gonzalo
+  03:15 - 04:15: Ángel, Bernardo
+  04:15 - 05:15: Javi P., Ramiro
+  05:15 - 06:15: Pepe
+
+============================================================
+FECHA ADORACIÓN: 2025-02-13
+Asistentes (11): Antonio Pérez, Bernardo, Javi L., Jero B., Jesús, Jose Carlos, José Manuel, Pepe A., Pepe L., y Luis Zayas, Ángel
+Turnos:
+  00:15 - 01:15: Jose Carlos, y Luis Zayas
+  01:15 - 02:15: Bernardo, Jero B.
+  02:15 - 03:15: José Manuel, Pepe L.
+  03:15 - 04:15: Ángel, Pepe A.
+  04:15 - 05:15: Antonio Pérez, Javi L.
+  05:15 - 06:15: Jesús
+
+============================================================
+FECHA ADORACIÓN: 2025-03-13
+Asistentes (11): Antonio P-M, Bernardo, Blas Granada, Javi R., Jerónimo, Jesús Serna, Jose Carlos, José Manuel Vives, Pepe A., Pepe L., Ramiro
+Turnos:
+  00:15 - 01:15: Jose Carlos
+  01:15 - 02:15: Pepe L., Blas Granada
+  02:15 - 03:15: José Manuel Vives, Antonio P-M
+  03:15 - 04:15: Ramiro, Javi R.
+  04:15 - 05:15: Jerónimo, Jesús Serna
+  05:15 - 06:15: Bernardo, Pepe A.
+
+============================================================
+FECHA ADORACIÓN: 2025-04-10
+Asistentes (14): Andrés Arévalo, Aránzazu, Bernardo, Fer. P., Flora, Gonzalo, Javi L., Javi P., Jerónimo, José Manuel Vives, Luis Zayas, Marta, Pepe L., Ángel G.
+Turnos:
+  00:15 - 01:15: Marta, Flora, Aránzazu, Luis Zayas
+  01:15 - 02:15: Pepe L., Fer. P., Andrés Arévalo
+  02:15 - 03:15: José Manuel Vives, Ángel G.
+  03:15 - 04:15: Gonzalo, Bernardo
+  04:15 - 05:15: Javi L.
+  05:15 - 06:15: Jerónimo, Javi P.
+
+============================================================
+FECHA ADORACIÓN: 2025-05-08
+Asistentes (14): Antonio P-M, Bernardo, Gonzalo, Jaime Terres, Javi L., Javi R., Jeronimo, Jesús, José Carlos, José Manuel Vives, Pepe A., Pepe L., y P. Enrique, Ángel G.
+Turnos:
+  00:30 - 01:30: José Carlos
+  01:15 - 02:15: Pepe L., Jaime Terres, Pepe A.
+  02:15 - 03:15: Ángel G., Antonio P-M
+  03:15 - 04:15: Jesús, José Manuel Vives
+  04:15 - 05:15: Javi L., Jeronimo
+  05:15 - 06:15: Bernardo, Gonzalo, Javi R., y P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2025-06-12
+Asistentes (9): Antonio P-M, Bernardo, Javi L., Jeronimo, José Carlos, José Manuel Vives, Luis Zayas, Pepe A., Ángel G.
+Turnos:
+  00:20 - 01:20: José Carlos, Luis Zayas, Jeronimo
+  01:15 - 02:15: Antonio P-M
+  02:15 - 03:15: Ángel G.
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Javi L., José Manuel Vives
+  05:15 - 06:15: Pepe A.
+
+============================================================
+FECHA ADORACIÓN: 2025-07-17
+Asistentes (9): Bernardo, Emilio, Fernando, Javi L., José Carlos, Luis Z., Luiszayasjunior, María Pola, Pilar G.
+Turnos:
+  00:15 - 01:15: María Pola, José Carlos, Luis Z., Luiszayasjunior
+  01:15 - 02:15: Emilio
+  02:15 - 03:15: Fernando
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Javi L.
+  05:15 - 06:15: Pilar G.
+
+============================================================
+FECHA ADORACIÓN: 2025-08-07
+Asistentes (4): Bernardo, Javi Rodríguez, Jose Manuel Vives, Luis Pollicino
+Turnos:
+  00:15 - 01:45: Javi Rodríguez
+  01:45 - 03:15: Jose Manuel Vives
+  03:15 - 05:00: Bernardo
+  05:00 - 06:15: Luis Pollicino
+
+============================================================
+FECHA ADORACIÓN: 2025-09-11
+Asistentes (11): Angel, Antonio P-M, Bernardo, Javi L., Javi P., Jero, José Luis P., Luis Zayas, P. Angel Luis, Pepe, Rami
+Turnos:
+  00:30 - 01:30: Luis Zayas
+  01:15 - 02:15: Bernardo, Javi P.
+  02:15 - 03:15: Pepe, Rami
+  03:15 - 04:15: Angel, Jero
+  04:15 - 05:15: Javi L., Antonio P-M
+  05:15 - 06:15: P. Angel Luis, José Luis P.
+
+============================================================
+FECHA ADORACIÓN: 2025-10-09
+Asistentes (10): Antonio P-M, Bernardo, Gonzalo, Javi L., Jero, Luis Zayas, Pablo Pollicino, Pepe Azofra, Ramiro, Ángel
+Turnos:
+  00:30 - 01:30: Luis Zayas, Javi L.
+  01:15 - 02:15: Pepe Azofra, Ramiro
+  02:15 - 03:15: Jero, Gonzalo
+  03:15 - 04:15: Bernardo, Pablo Pollicino
+  04:15 - 05:15: Ángel
+  05:15 - 06:15: Antonio P-M
+
+============================================================
+FECHA ADORACIÓN: 2025-11-13
+Asistentes (8): Angel, Antonio P-M, Bernardo, Jero, José Carlos, Luis Zayas, Pepe Azofra, Pepe Lara
+Turnos:
+  00:30 - 01:30: Luis Zayas, José Carlos
+  01:15 - 02:15: Pepe Lara
+  02:15 - 03:15: Jero, Angel
+  03:15 - 04:15: Bernardo
+  04:15 - 05:15: Pepe Azofra
+  05:15 - 06:15: Antonio P-M
+
+============================================================
+FECHA ADORACIÓN: 2025-12-11
+Asistentes (8): Antonio P-M, Bernardo, Gonzalo U., Javier L., Jerónimo, Luis Zayas, Pepe Azofra, Ramiro
+Turnos:
+  00:30 - 01:30: Luis Zayas
+  01:15 - 02:15: Jerónimo
+  02:15 - 03:15: Gonzalo U., Pepe Azofra
+  03:15 - 04:15: Javier L., Ramiro
+  04:15 - 05:15: Bernardo
+  05:15 - 06:15: Antonio P-M
+
+============================================================
+FECHA ADORACIÓN: 2026-01-08
+Asistentes (10): Angel G., Antonio P-M, Bernardo, Borja Vargas, Gonzalo U., JL Parrondo, Jesus, Luis Zayas, Pepe A., Ramiro
+Turnos:
+  00:25 - 01:25: Luis Zayas
+  01:15 - 02:15: Bernardo, JL Parrondo
+  02:15 - 03:15: Pepe A., Antonio P-M
+  03:15 - 04:15: Jesus, Ramiro
+  04:15 - 05:15: Angel G.
+  05:15 - 06:15: Gonzalo U., Borja Vargas
+
+============================================================
+FECHA ADORACIÓN: 2026-02-12
+Asistentes (15): Antonio P-M, Berardo, Bernardo, Gonzalo U., Jaume, Javi L., Javi P., Jesus, José Carlos, José María B., Luis Zayas, Pepe, Ramiro, Rodrigo L., Ángel G.
+Turnos:
+  00:00 - 01:00: Luis Zayas, José Carlos
+  01:00 - 02:00: Ángel G., Javi P.
+  02:00 - 03:00: Berardo, Rodrigo L., Antonio P-M
+  03:00 - 04:00: Jesus, Bernardo
+  04:00 - 05:00: Ramiro, Javi L.
+  05:00 - 06:00: Gonzalo U., José María B., Pepe, Jaume
+
+============================================================
+FECHA ADORACIÓN: 2026-03-12
+Asistentes (14): Alejandro Pollicino, Antonio P-M, Berardo, Bernardo, Ignacio Castiñeira, Javi L., Javi R., Jesús, José Carlos, Luis Zayas, Pepe A., Pepe L., Ramiro, Ángel G.
+Turnos:
+  00:00 - 01:00: Luis Zayas, José Carlos
+  01:00 - 02:00: Ángel G., Antonio P-M
+  02:00 - 03:00: Pepe L., Jesús
+  03:00 - 04:00: Javi R., Bernardo
+  04:00 - 05:00: Ramiro, Pepe A.
+  05:00 - 06:00: Berardo, Ignacio Castiñeira, Javi L., Alejandro Pollicino
+
+============================================================
+FECHA ADORACIÓN: 2026-04-09
+Asistentes (12): Antonio Pérez-Mosso, Berardo Castiñeira, Emilio Carpio, Ignacio Castiñeira, Jaume Vives, Javier López, Jesús Serna, José Carlos, Juan Pollicino, Luis Zayas, Pepe Azofra, Ángel García
+Turnos:
+  00:30 - 01:30: Luis Zayas, Emilio Carpio, José Carlos
+  01:15 - 02:15: Ángel García, Jesús Serna
+  02:15 - 03:15: Javier López, Antonio Pérez-Mosso
+  03:15 - 04:15: Pepe Azofra
+  04:15 - 05:15: Jaume Vives
+  05:15 - 06:15: Juan Pollicino, Berardo Castiñeira, Ignacio Castiñeira
+
+============================================================
+FECHA ADORACIÓN: 2026-05-14
+Asistentes (17): Antonio Pérez-Mosso, Bernardo Pollicino, Emilio Carpio, Gonzalo Ulloa, Javier López, Javier Rodríguez, Jesús Serna, Juan Pollicino, Luis Pollicino, Luis Zayas, Luis Zayas Jr, Nicolás Azofra, Pepe Azofra, Ramiro Pollicino, Tomás Pollicino, Ángel García, Ángel García Medina
+Turnos:
+  00:15 - 01:15: Luis Zayas, Luis Zayas Jr, Jesús Serna
+  01:15 - 02:15: Javier Rodríguez, Antonio Pérez-Mosso
+  02:15 - 03:15: Javier López, Emilio Carpio
+  03:15 - 04:15: Ángel García, Gonzalo Ulloa
+  04:15 - 05:15: Bernardo Pollicino, Pepe Azofra
+  05:15 - 06:15: Juan Pollicino, Ramiro Pollicino
+  05:45 - 06:15: Tomás Pollicino, Luis Pollicino, Ángel García Medina, Nicolás Azofra
+
+============================================================
+FECHA ADORACIÓN: 2026-06-12
+Asistentes (14): Antonio Pérez-Mosso, Berardo Castiñeira, Bernardo Pollicino, Gonzalo Ulloa, Ignacio Castiñeira, Javier López, Javier Rodríguez, Jesús Serna, Juan Corchado, Luis Zayas, Pablo Pollicino, Pepe Azofra, Ramiro Pollicino, Ángel García
+Turnos:
+  00:00 - 01:00: Luis Zayas, Antonio Pérez-Mosso
+  01:00 - 02:00: Bernardo Pollicino, Pepe Azofra
+  02:00 - 03:00: Javier López, Ángel García
+  03:00 - 04:00: Jesús Serna, Ramiro Pollicino
+  04:00 - 05:00: Pablo Pollicino, Juan Corchado
+  05:00 - 06:00: Ignacio Castiñeira, Berardo Castiñeira, Gonzalo Ulloa, Javier Rodríguez
+
+============================================================
+FECHA ADORACIÓN: 2026-08-06
+Asistentes (19): Antonio Pérez-Mosso, Berardo Castiñeira, Blanca Lizárraga, Ignacio Castiñeira, Javier López, Javier Pérez-Mosso, Jesús Serna, José Carlos, Lurdes, Magdalena Pollicino, Miriam García Medina, Mirian, Pablo Pérez-Mosso, Paula Garibay, Pilar Cardenas, Rocio Palomar, Rodrigo Castiñeira, Tere Cabrerizo, Ángel García
+Turnos:
+  00:00 - 01:00: José Carlos, Paula Garibay, Blanca Lizárraga
+  01:00 - 02:00: Rocio Palomar, Lurdes, Mirian
+  02:00 - 03:00: Tere Cabrerizo, Magdalena Pollicino, Pilar Cardenas
+  03:00 - 04:00: Jesús Serna, Ángel García, Miriam García Medina
+  04:00 - 05:00: Javier López
+  05:00 - 06:00: Berardo Castiñeira, Antonio Pérez-Mosso, Ignacio Castiñeira, Rodrigo Castiñeira, Pablo Pérez-Mosso, Javier Pérez-Mosso
+
+============================================================
+FECHA ADORACIÓN: 2026-09-10
+Asistentes (13): Antonio Pérez-Mosso, Berardo Castiñeira, Berardo Castiñeira Lorenzo, Ignacio Castiñeira, Javi Echeve, Javier Rodríguez, José Carlos, Juanjo, Luis Zayas, P. Enrique, Rodrigo Castiñeira, Santiago Echeve, Ángel García
+Turnos:
+  00:25 - 01:25: Luis Zayas, José Carlos, Javi Echeve, Santiago Echeve
+  01:15 - 02:15: Javier Rodríguez
+  02:15 - 03:15: Juanjo
+  03:15 - 04:15: Ángel García
+  04:15 - 05:15: Antonio Pérez-Mosso
+  05:15 - 06:15: Berardo Castiñeira, Berardo Castiñeira Lorenzo, Ignacio Castiñeira, Rodrigo Castiñeira, P. Enrique
+
+============================================================
+FECHA ADORACIÓN: 2026-10-08
+Asistentes (17): Antonio Pérez-Mosso, Berardo Castiñeira, Bernardo Pollicino, Diego D'Arche, Gonzalo Ulloa, Ignacio Castiñeira, Javier López, José Carlos, Juanjo, Luis Pollicino, Luis Zayas, Nicolás Azofra, Pablo Pollicino, Pepe Azofra, Ramiro Pollicino, Rubén Barrial, Ángel García
+Turnos:
+  00:30 - 01:30: Luis Zayas, Ramiro Pollicino, José Carlos
+  01:15 - 02:15: Pablo Pollicino, Diego D'Arche
+  02:15 - 03:15: Ángel García
+  03:15 - 04:15: Javier López, Juanjo
+  04:15 - 05:15: Bernardo Pollicino, Gonzalo Ulloa
+  05:15 - 06:15: Ignacio Castiñeira, Berardo Castiñeira, Antonio Pérez-Mosso, Rubén Barrial, Pepe Azofra, Nicolás Azofra, Luis Pollicino
+
+============================================================
+FECHA ADORACIÓN: 2026-11-12
+Asistentes (11): Bernardo Pollicino, Gonzalo Ulloa, Javier López, Jerónimo, Jesús Serna, Juanjo, Luis Zayas, Pablo Pollicino, Pepe Azofra, Ramiro Pollicino, Ángel García
+Turnos:
+  00:30 - 01:30: Luis Zayas, Pablo Pollicino, Juanjo
+  01:15 - 02:15: Jerónimo, Ramiro Pollicino
+  02:15 - 03:15: Ángel García, Gonzalo Ulloa
+  03:15 - 04:15: Javier López, Jesús Serna
+  04:15 - 05:15: Pepe Azofra
+  05:15 - 06:15: Bernardo Pollicino
+
+============================================================
+FECHA ADORACIÓN: 2026-12-10
+Asistentes (18): Antonio Pérez-Mosso, Berardo Castiñeira, Bernardo Pollicino, Ignacio Castiñeira, Jaume Vives, Javier López, Javier Rodríguez, Jerónimo, Jesús Serna, Juanjo, Luis Pollicino, Luis Zayas, P. Juan Ganuza, Pablo Pollicino, Pepe Azofra, Ramiro Pollicino, Rodrigo Castiñeira, Ángel García
+Turnos:
+  23:30 - 00:00: Luis Pollicino
+  00:00 - 01:00: Luis Zayas, Pablo Pollicino, Juanjo
+  01:00 - 02:00: Jerónimo, Bernardo Pollicino
+  02:00 - 03:00: Pepe Azofra, Ángel García, Javier Rodríguez
+  03:00 - 04:00: Jesús Serna, Antonio Pérez-Mosso, Jaume Vives
+  04:00 - 05:00: Ramiro Pollicino, Javier López
+  05:00 - 06:00: Berardo Castiñeira, Ignacio Castiñeira, Rodrigo Castiñeira, P. Juan Ganuza

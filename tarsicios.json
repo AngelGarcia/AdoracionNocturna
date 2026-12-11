@@ -1,0 +1,17 @@
+{
+  "_INSTRUCCIONES": "Hijos de adoradores (Tarsicios). Clave: nombre canónico. 'padre' es opcional; 'parentesco' es 'hijo' o 'hija'.",
+
+  "Berardo Castiñeira Lorenzo": {"padre": "Berardo Castiñeira", "parentesco": "hijo"},
+  "Ignacio Castiñeira": {"padre": "Berardo Castiñeira", "parentesco": "hijo"},
+  "Rodrigo Castiñeira": {"padre": "Berardo Castiñeira", "parentesco": "hijo"},
+  "Pablo Pérez-Mosso": {"padre": "Antonio Pérez-Mosso", "parentesco": "hijo"},
+  "Javier Pérez-Mosso": {"padre": "Antonio Pérez-Mosso", "parentesco": "hijo"},
+  "Luis Zayas Jr": {"padre": "Luis Zayas", "parentesco": "hijo"},
+  "Ángel García Medina": {"padre": "Ángel García", "parentesco": "hijo"},
+  "Miriam García Medina": {"padre": "Ángel García", "parentesco": "hija"},
+  "Nicolás Azofra": {"padre": "Pepe Azofra", "parentesco": "hijo"},
+  "Santiago Echeve": {"padre": "Javi Echeve", "parentesco": "hijo"},
+  "Tomás Pollicino López": {"padre": "Ramiro Pollicino", "parentesco": "hijo"},
+  "Luis Pollicino Ganuza": {"padre": "Bernardo Pollicino", "parentesco": "hijo"},
+  "Juan Pollicino Cabrerizo": {"padre": "Javier Pollicino", "parentesco": "hijo"}
+}

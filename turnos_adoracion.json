@@ -1,0 +1,7617 @@
+[
+  {
+    "fecha": "2015-10-08",
+    "fecha_mensaje": "9/10/15",
+    "turnos": [
+      {
+        "hora_inicio": "23:15",
+        "hora_fin": "00:15",
+        "personas": [
+          "Javi Rodríguez",
+          "José Palomar"
+        ]
+      },
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "1:15",
+        "personas": [
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "1:15",
+        "hora_fin": "2:15",
+        "personas": [
+          "Jesús Serna"
+        ]
+      },
+      {
+        "hora_inicio": "2:15",
+        "hora_fin": "3:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "3:15",
+        "hora_fin": "4:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "4:15",
+        "hora_fin": "5:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "5:15",
+        "hora_fin": "6:15",
+        "personas": [
+          "José Pola"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi Pollicino",
+      "Javi Rodríguez",
+      "Jesús Serna",
+      "José Palomar",
+      "José Pola",
+      "Pablo Pollicino",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2015-12-10",
+    "fecha_mensaje": "11/12/15",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "1:15",
+        "personas": [
+          "Jose Luis",
+          "Angel"
+        ]
+      },
+      {
+        "hora_inicio": "1:15",
+        "hora_fin": "2:15",
+        "personas": [
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "2:15",
+        "hora_fin": "3:15",
+        "personas": [
+          "Javi Pollicino",
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "3:15",
+        "hora_fin": "4:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "4:15",
+        "hora_fin": "5:15",
+        "personas": [
+          "Jose Palomar",
+          "José García"
+        ]
+      },
+      {
+        "hora_inicio": "5:15",
+        "hora_fin": "6:15",
+        "personas": [
+          "Pepe"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Bernardo",
+      "Javi Pollicino",
+      "Jesus",
+      "Jose Luis",
+      "Jose Palomar",
+      "José García",
+      "Pablo Pollicino",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2016-01-14",
+    "fecha_mensaje": "15/1/16",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "1:00",
+        "personas": [
+          "Jesus",
+          "Luis Z."
+        ]
+      },
+      {
+        "hora_inicio": "1:00",
+        "hora_fin": "2:00",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "2:00",
+        "hora_fin": "3:00",
+        "personas": [
+          "Lucas",
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "3:00",
+        "hora_fin": "4:00",
+        "personas": [
+          "Bernardo",
+          "Javi P."
+        ]
+      },
+      {
+        "hora_inicio": "4:00",
+        "hora_fin": "5:00",
+        "personas": [
+          "Jose Palomar",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "5:00",
+        "hora_fin": "6:15",
+        "personas": [
+          "Pablo Pollicino",
+          "José C.",
+          "José Luis P.",
+          "Roberto",
+          "Polavieja"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi P.",
+      "Javi R.",
+      "Jesus",
+      "Jose Palomar",
+      "José C.",
+      "José Luis P.",
+      "Lucas",
+      "Luis Z.",
+      "Miguel Jiménez de Cisneros",
+      "Pablo Pollicino",
+      "Pepe",
+      "Polavieja",
+      "Roberto",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2016-04-14",
+    "fecha_mensaje": "15/4/16",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "1:00",
+        "personas": [
+          "Jesus",
+          "Pepe",
+          "y Jose Luis"
+        ]
+      },
+      {
+        "hora_inicio": "1:00",
+        "hora_fin": "2:00",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "2:00",
+        "hora_fin": "3:00",
+        "personas": [
+          "Javi R.",
+          "Angel"
+        ]
+      },
+      {
+        "hora_inicio": "3:00",
+        "hora_fin": "4:00",
+        "personas": [
+          "Lucas",
+          "Jose Antonio"
+        ]
+      },
+      {
+        "hora_inicio": "4:00",
+        "hora_fin": "5:00",
+        "personas": [
+          "Pablo Pollicino",
+          "Josito"
+        ]
+      },
+      {
+        "hora_inicio": "5:00",
+        "hora_fin": "6:15",
+        "personas": [
+          "Bernardo",
+          "Rami",
+          "Roberto"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Bernardo",
+      "Javi Pollicino",
+      "Javi R.",
+      "Jesus",
+      "Jose Antonio",
+      "Josito",
+      "Lucas",
+      "Miguel Jiménez de Cisneros",
+      "Pablo Pollicino",
+      "Pepe",
+      "Rami",
+      "Roberto",
+      "y Jose Luis"
+    ]
+  },
+  {
+    "fecha": "2016-11-10",
+    "fecha_mensaje": "11/11/16",
+    "turnos": [
+      {
+        "hora_inicio": "1:00",
+        "hora_fin": "2:00",
+        "personas": [
+          "Pablo Pollicino",
+          "Josito",
+          "Xavi Serra",
+          "Jose Luis",
+          "Jose Palomar"
+        ]
+      },
+      {
+        "hora_inicio": "2:00",
+        "hora_fin": "3:00",
+        "personas": [
+          "Lucas Rivilla",
+          "Jose Garcia Pola"
+        ]
+      },
+      {
+        "hora_inicio": "3:00",
+        "hora_fin": "4:00",
+        "personas": [
+          "Bernardo",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "4:00",
+        "hora_fin": "5:00",
+        "personas": [
+          "Javi López",
+          "Miguel Jiménez"
+        ]
+      },
+      {
+        "hora_inicio": "5:00",
+        "hora_fin": "6:00",
+        "personas": [
+          "Roberto López",
+          "Julen Barinaga",
+          "Ángel Garcia",
+          "Berardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Javi López",
+      "Javi Pollicino",
+      "Jose Garcia Pola",
+      "Jose Luis",
+      "Jose Palomar",
+      "Josito",
+      "Julen Barinaga",
+      "Lucas Rivilla",
+      "Miguel Jiménez",
+      "Pablo Pollicino",
+      "Roberto López",
+      "Xavi Serra",
+      "Ángel Garcia"
+    ]
+  },
+  {
+    "fecha": "2016-12-08",
+    "fecha_mensaje": "8/12/16",
+    "turnos": [
+      {
+        "hora_inicio": "0:00",
+        "hora_fin": "1:00",
+        "personas": [
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "1:00",
+        "hora_fin": "2:00",
+        "personas": [
+          "Pepe",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "2:00",
+        "hora_fin": "3:00",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "3:00",
+        "hora_fin": "4:00",
+        "personas": [
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "4:00",
+        "hora_fin": "5:00",
+        "personas": [
+          "Javi P."
+        ]
+      },
+      {
+        "hora_inicio": "5:00",
+        "hora_fin": "6:00",
+        "personas": [
+          "Javi R."
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Javi P.",
+      "Javi R.",
+      "Pablo Pollicino",
+      "Pepe",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2017-02-09",
+    "fecha_mensaje": "10/2/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "1:15",
+        "personas": [
+          "Pepe",
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "1:15",
+        "hora_fin": "2:15",
+        "personas": [
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "2:15",
+        "hora_fin": "3:15",
+        "personas": [
+          "Javi Pollicino",
+          "Gabi"
+        ]
+      },
+      {
+        "hora_inicio": "3:15",
+        "hora_fin": "4:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "4:15",
+        "hora_fin": "5:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Lucas"
+        ]
+      },
+      {
+        "hora_inicio": "5:15",
+        "hora_fin": "6:15",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Ángel"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Gabi",
+      "Javi Pollicino",
+      "Jose Carlos",
+      "Lucas",
+      "Miguel Jiménez de Cisneros",
+      "Pablo Pollicino",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2017-03-09",
+    "fecha_mensaje": "10/3/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "1:15",
+        "personas": [
+          "Ángel",
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "1:15",
+        "hora_fin": "2:15",
+        "personas": [
+          "Jero",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "2:15",
+        "hora_fin": "3:15",
+        "personas": [
+          "Miguel Jiménez de Cisneros"
+        ]
+      },
+      {
+        "hora_inicio": "3:15",
+        "hora_fin": "4:15",
+        "personas": [
+          "Lucas"
+        ]
+      },
+      {
+        "hora_inicio": "4:15",
+        "hora_fin": "5:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "5:15",
+        "hora_fin": "6:15",
+        "personas": [
+          "Roberto",
+          "Pepe"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi Pollicino",
+      "Jero",
+      "Jose Carlos",
+      "Lucas",
+      "Miguel Jiménez de Cisneros",
+      "Pepe",
+      "Roberto",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2017-05-11",
+    "fecha_mensaje": "12/5/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "1:15",
+        "personas": [
+          "Roberto",
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "1:15",
+        "hora_fin": "2:15",
+        "personas": [
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "2:15",
+        "hora_fin": "3:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "3:15",
+        "hora_fin": "4:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "4:15",
+        "hora_fin": "5:15",
+        "personas": [
+          "Berardo",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "5:15",
+        "hora_fin": "6:15",
+        "personas": [
+          "Ángel",
+          "Miguel Cisneros"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Javi Pollicino",
+      "Javi Rodríguez",
+      "Jose Carlos",
+      "Miguel Cisneros",
+      "Pablo Pollicino",
+      "Pepe",
+      "Roberto",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2017-06-08",
+    "fecha_mensaje": "9/6/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "1:15",
+        "personas": [
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "1:15",
+        "hora_fin": "2:15",
+        "personas": [
+          "Roberto López",
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "2:15",
+        "hora_fin": "3:15",
+        "personas": [
+          "Javi Pollicino",
+          "José Palomar"
+        ]
+      },
+      {
+        "hora_inicio": "3:15",
+        "hora_fin": "4:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "4:15",
+        "hora_fin": "5:15",
+        "personas": [
+          "Julen",
+          "Lucas"
+        ]
+      },
+      {
+        "hora_inicio": "5:15",
+        "hora_fin": "6:15",
+        "personas": [
+          "Javi Rodríguez"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Javi Pollicino",
+      "Javi Rodríguez",
+      "José Palomar",
+      "Julen",
+      "Lucas",
+      "Pepe Azofra",
+      "Roberto López"
+    ]
+  },
+  {
+    "fecha": "2017-08-03",
+    "fecha_mensaje": "4/8/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Dani",
+          "Cris",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Jose Palomar",
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Paul",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Bernardo",
+          "Maite"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Juan Pollicino",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Leticia",
+          "Tere C.",
+          "Ángel",
+          "Magda"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Cris",
+      "Dani",
+      "Javi Pollicino",
+      "Javi Rodríguez",
+      "Jose Palomar",
+      "José Carlos",
+      "Juan Pollicino",
+      "Leticia",
+      "Magda",
+      "Maite",
+      "Pablo Pollicino",
+      "Paul",
+      "Tere C.",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2017-09-14",
+    "fecha_mensaje": "15/9/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Pablo Pollicino",
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Dani",
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Bernardo",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Pepe",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Berardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Javi Pollicino",
+      "José Carlos",
+      "Miguel Jiménez de Cisneros",
+      "Pablo Pollicino",
+      "Paul",
+      "Pepe",
+      "Ramiro",
+      "Roberto"
+    ]
+  },
+  {
+    "fecha": "2017-10-12",
+    "fecha_mensaje": "13/10/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Alvaro",
+          "Berardo",
+          "Jose Luis"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Dani",
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Bernardo",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Paul",
+          "Jesús"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Alvaro",
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Javi R.",
+      "Jesús",
+      "Jose Luis",
+      "José Carlos",
+      "Pablo Pollicino",
+      "Paul",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2017-11-09",
+    "fecha_mensaje": "10/11/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "José Luis"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Alvaro",
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Dani",
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jose Antonio",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo",
+          "Jero"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesús",
+          "Antonio Gausi"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Alvaro",
+      "Antonio Gausi",
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Jero",
+      "Jesús",
+      "Jose Antonio",
+      "José Carlos",
+      "José Luis",
+      "Pablo Pollicino",
+      "Roberto"
+    ]
+  },
+  {
+    "fecha": "2017-12-14",
+    "fecha_mensaje": "15/12/17",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Javi Rodríguez",
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Rami"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Padre Enrique con otro sacerdote"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Dani",
+      "Javi Rodríguez",
+      "Jesús",
+      "Jose Carlos",
+      "Padre Enrique con otro sacerdote",
+      "Paul",
+      "Rami"
+    ]
+  },
+  {
+    "fecha": "2018-01-11",
+    "fecha_mensaje": "12/1/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "José Carlos",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Dani",
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Paul",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Roberto"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Jesús",
+      "José Carlos",
+      "Miguel Jiménez de Cisneros",
+      "Pablo Pollicino",
+      "Paul",
+      "Ramiro",
+      "Roberto"
+    ]
+  },
+  {
+    "fecha": "2018-02-08",
+    "fecha_mensaje": "9/2/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Dani",
+          "José Luis"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Luis Zayas",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Paul",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Jesús",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Pablo Garcia",
+          "Josito"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Berardo",
+          "Alvaro"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Alvaro",
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Jesús",
+      "Josito",
+      "José Luis",
+      "Luis Zayas",
+      "Pablo Garcia",
+      "Pablo Pollicino",
+      "Paul",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2018-03-08",
+    "fecha_mensaje": "9/3/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Alvaro",
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Paul",
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Dani",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Roberto",
+          "Miguel Jiménez de Cisneros"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Alvaro",
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Jesus",
+      "José Carlos",
+      "Miguel Jiménez de Cisneros",
+      "Paul",
+      "Pepe",
+      "Roberto"
+    ]
+  },
+  {
+    "fecha": "2018-04-12",
+    "fecha_mensaje": "13/4/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Javi Pollicino",
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Roberto",
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Paul",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus",
+          "Antonio Gausi"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Miguel Jiménez de Cisneros"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Gausi",
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Javi Pollicino",
+      "Jesus",
+      "José Carlos",
+      "Miguel Jiménez de Cisneros",
+      "Paul",
+      "Pepe",
+      "Roberto"
+    ]
+  },
+  {
+    "fecha": "2018-05-10",
+    "fecha_mensaje": "11/5/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Roberto",
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus",
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Paul",
+          "Miguel Jiménez de Cisneros"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Javi Rodríguez",
+      "Jesus",
+      "José Carlos",
+      "Miguel Jiménez de Cisneros",
+      "Pablo Pollicino",
+      "Paul",
+      "Roberto"
+    ]
+  },
+  {
+    "fecha": "2018-06-14",
+    "fecha_mensaje": "15/6/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "P. Rubén",
+          "P. Daniel",
+          "y Álvaro"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi R.",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo",
+          "Roberto"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi R.",
+      "Jesús",
+      "José Carlos",
+      "P. Daniel",
+      "P. Rubén",
+      "Pablo Pollicino",
+      "Pepe",
+      "Ramiro",
+      "Roberto",
+      "y Álvaro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2018-07-12",
+    "fecha_mensaje": "13/7/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Juan Pollicino",
+          "José Luis"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi R.",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Daniel",
+          "Roberto"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Daniel",
+      "Javi R.",
+      "Jesús",
+      "José Carlos",
+      "José Luis",
+      "Juan Pollicino",
+      "Pablo Pollicino",
+      "Ramiro",
+      "Roberto"
+    ]
+  },
+  {
+    "fecha": "2018-08-02",
+    "fecha_mensaje": "3/8/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Cris Pulido",
+          "Verónica",
+          "Alejandro"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Magda",
+          "Rocio Palomar",
+          "Carmen Cabre",
+          "Tere Cabre",
+          "Sara",
+          "Reyes"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Daniel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Álvaro"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo",
+          "Javi Pollicino"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Alejandro",
+      "Bernardo",
+      "Carmen Cabre",
+      "Cris Pulido",
+      "Daniel",
+      "Javi Pollicino",
+      "Jesús",
+      "Magda",
+      "Reyes",
+      "Rocio Palomar",
+      "Sara",
+      "Tere Cabre",
+      "Verónica",
+      "Álvaro"
+    ]
+  },
+  {
+    "fecha": "2018-09-13",
+    "fecha_mensaje": "14/9/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Luis",
+          "Luis Zayas",
+          "Luis Fernández"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javier Pollicino",
+          "Segundo",
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Berardo",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo",
+          "Javier López"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javier Rodríguez",
+          "Jesús Serna"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Dani Lozano",
+          "Roberto López"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Dani Lozano",
+      "Javier López",
+      "Javier Pollicino",
+      "Javier Rodríguez",
+      "Jesús Serna",
+      "José Luis",
+      "Luis Fernández",
+      "Luis Zayas",
+      "Paul",
+      "Pepe",
+      "Roberto López",
+      "Segundo"
+    ]
+  },
+  {
+    "fecha": "2018-10-11",
+    "fecha_mensaje": "12/10/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:45",
+        "hora_fin": "02:00",
+        "personas": [
+          "José Carlos",
+          "Dani",
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Javi P.",
+          "Paul",
+          "y Segundo"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Pepe",
+          "Pablo Pollicino",
+          "Jose Antonio",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Ramiro",
+          "Javi R.",
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jero",
+          "Miguel Jiménez de Cisneros",
+          "Jesús",
+          "Gausi"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Gausi",
+      "Javi P.",
+      "Javi R.",
+      "Jero",
+      "Jesús",
+      "Jose Antonio",
+      "José Carlos",
+      "Luis Zayas",
+      "Miguel Jiménez de Cisneros",
+      "Pablo Pollicino",
+      "Paul",
+      "Pepe",
+      "Ramiro",
+      "Roberto",
+      "y Segundo"
+    ]
+  },
+  {
+    "fecha": "2018-11-08",
+    "fecha_mensaje": "9/11/18",
+    "turnos": [
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "José Carlos",
+          "José Luis Ayllón",
+          "Paula Garibay",
+          "Rocio Palomar",
+          "Reyes Palomar",
+          "Cristina Fuentes",
+          "José Luis",
+          "Paz",
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Dani",
+          "Javi P.",
+          "Paul",
+          "y Miguel Ángel",
+          "Jesús",
+          "Javi López",
+          "Juan Ignacio",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Pepe",
+          "Bernardo",
+          "Berardo",
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Jerónimo",
+          "Javi R.",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Tere Cabre",
+          "Cris Velasco",
+          "Sara Garcia",
+          "Roció Cabrerizo",
+          "Inés Díez",
+          "Espe Navarro",
+          "Clara Tendero",
+          "Nuria Díez",
+          "Irene Sánchez",
+          "Carmen Cabrerizo",
+          "Carmen Perez Mosso",
+          "Sara Morais",
+          "Blanca Lizárraga"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Blanca Lizárraga",
+      "Carmen Cabrerizo",
+      "Carmen Perez Mosso",
+      "Clara Tendero",
+      "Cris Velasco",
+      "Cristina Fuentes",
+      "Dani",
+      "Espe Navarro",
+      "Inés Díez",
+      "Irene Sánchez",
+      "Javi López",
+      "Javi P.",
+      "Javi R.",
+      "Jerónimo",
+      "Jesús",
+      "José Carlos",
+      "José Luis",
+      "José Luis Ayllón",
+      "Juan Ignacio",
+      "Luis Zayas",
+      "Nuria Díez",
+      "Paul",
+      "Paula Garibay",
+      "Paz",
+      "Pepe",
+      "Ramiro",
+      "Reyes Palomar",
+      "Roberto",
+      "Rocio Palomar",
+      "Roció Cabrerizo",
+      "Sara Garcia",
+      "Sara Morais",
+      "Tere Cabre",
+      "y Miguel Ángel",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2018-12-13",
+    "fecha_mensaje": "14/12/18",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Ángel",
+          "Berardo",
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "José",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Dani",
+          "Miguel Jiménez"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi López",
+          "Rami"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Paul",
+          "Bernardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Javi López",
+      "Javi R.",
+      "Jesus",
+      "José",
+      "Miguel Jiménez",
+      "Paul",
+      "Pepe",
+      "Rami",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2019-02-14",
+    "fecha_mensaje": "14/2/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Paul",
+          "y Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jesus",
+          "Segundo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Dani",
+          "Jesús Lozano"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi López",
+          "Javier Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ángel",
+          "Miguel Jiménez de Cisneros"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Roberto",
+          "Berardo",
+          "Pepe",
+          "Bernardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Javi López",
+      "Javier Pollicino",
+      "Jesus",
+      "Jesús Lozano",
+      "Miguel Jiménez de Cisneros",
+      "Paul",
+      "Pepe",
+      "Roberto",
+      "Segundo",
+      "y Jose Carlos",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2019-03-14",
+    "fecha_mensaje": "15/3/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Dani",
+          "Roberto",
+          "y Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Paul",
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi Pollicino",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Segundo",
+          "Ramiro"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Javi Pollicino",
+      "Jesus",
+      "Luis Zayas",
+      "Paul",
+      "Ramiro",
+      "Roberto",
+      "Segundo",
+      "y Jose Carlos",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2019-04-11",
+    "fecha_mensaje": "12/4/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Luís",
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo",
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javier Rodríguez",
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Javier Rabentos",
+          "Miguel Jiménez de Cisneros"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Javier Rabentos",
+      "Javier Rodríguez",
+      "Jesús",
+      "Jose Carlos",
+      "José Luís",
+      "Miguel Jiménez de Cisneros",
+      "Paul",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2019-05-09",
+    "fecha_mensaje": "10/5/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Paul",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Luis Zayas",
+          "Miguel Jiménez de Cisneros"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Dani",
+      "Jesús",
+      "José Carlos",
+      "Luis Zayas",
+      "Miguel Jiménez de Cisneros",
+      "Paul",
+      "Roberto",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2019-07-11",
+    "fecha_mensaje": "12/7/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Jose Luis",
+          "José Carlos",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ramiro",
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Segundo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Dani",
+      "Jesús",
+      "Jose Luis",
+      "José Carlos",
+      "P. Enrique",
+      "Ramiro",
+      "Roberto",
+      "Segundo"
+    ]
+  },
+  {
+    "fecha": "2019-08-01",
+    "fecha_mensaje": "2/8/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Rocio",
+          "Magda"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Maria",
+          "Cristina",
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesus",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Javi Rodríguez",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Cristina",
+      "Dani",
+      "Javi Pollicino",
+      "Javi Rodríguez",
+      "Jesus",
+      "Magda",
+      "Maria",
+      "P. Enrique",
+      "Pepe",
+      "Rocio"
+    ]
+  },
+  {
+    "fecha": "2019-09-12",
+    "fecha_mensaje": "13/9/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Dani",
+          "Jose Carlos",
+          "hermano de Dani",
+          "P. Pedro"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "José Luis",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Ramiro"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Jesús",
+      "Jose Carlos",
+      "José Luis",
+      "P. Pedro",
+      "Ramiro",
+      "Roberto",
+      "hermano de Dani",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2019-10-10",
+    "fecha_mensaje": "11/10/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Daniel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Antonio Gausi",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Gausi",
+      "Bernardo",
+      "Daniel",
+      "Javi Pollicino",
+      "Jesús",
+      "Paul",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2019-11-14",
+    "fecha_mensaje": "15/11/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Antonio Gausi",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jose Luis",
+          "Borja",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Jesús"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Gausi",
+      "Bernardo",
+      "Borja",
+      "Dani",
+      "Jesús",
+      "Jose Luis",
+      "José Carlos",
+      "Miguel Jiménez de Cisneros",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2019-12-12",
+    "fecha_mensaje": "13/12/19",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jesús",
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Luis Zayas",
+          "Dani"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Javi Rodríguez",
+      "Jesús",
+      "José Carlos",
+      "Luis Zayas",
+      "Paul",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2020-01-09",
+    "fecha_mensaje": "10/1/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Dani",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel",
+          "Roberto"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Javi Pollicino",
+      "José Carlos",
+      "Pepe",
+      "Roberto",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2020-02-13",
+    "fecha_mensaje": "14/2/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Miguel Serrano",
+          "y Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe",
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Paul",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Dani"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Javi Pollicino",
+      "Jesus",
+      "José Carlos",
+      "Luis Zayas",
+      "Miguel Serrano",
+      "Paul",
+      "Pepe",
+      "y Ángel"
+    ]
+  },
+  {
+    "fecha": "2020-04-09",
+    "fecha_mensaje": "9/4/20",
+    "turnos": [
+      {
+        "hora_inicio": "23:15",
+        "hora_fin": "00:15",
+        "personas": [
+          "Javi Rodríguez",
+          "Miguel Serrano"
+        ]
+      },
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Javi Pollicino",
+          "Roberto López"
+        ]
+      },
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Luis Parrondo",
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:30",
+        "hora_fin": "02:30",
+        "personas": [
+          "Daniel Lozano",
+          "Ángel García"
+        ]
+      },
+      {
+        "hora_inicio": "02:30",
+        "hora_fin": "03:30",
+        "personas": [
+          "Segundo Llorente",
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "03:30",
+        "hora_fin": "04:30",
+        "personas": [
+          "Jesús Serna",
+          "Ramiro Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:30",
+        "hora_fin": "05:30",
+        "personas": [
+          "Antonio Melgarejo",
+          "Bernardo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:30",
+        "hora_fin": "06:30",
+        "personas": [
+          "David Fernández",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "06:30",
+        "hora_fin": "07:30",
+        "personas": [
+          "Jero Bergado",
+          "Berardo Castiñeira",
+          "Fernando Pollicino"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Melgarejo",
+      "Berardo Castiñeira",
+      "Bernardo Pollicino",
+      "Daniel Lozano",
+      "David Fernández",
+      "Fernando Pollicino",
+      "Javi Pollicino",
+      "Javi Rodríguez",
+      "Jero Bergado",
+      "Jesús Serna",
+      "José Luis Parrondo",
+      "Luis Zayas",
+      "Miguel Serrano",
+      "Pablo Pollicino",
+      "Pepe Azofra",
+      "Ramiro Pollicino",
+      "Roberto López",
+      "Segundo Llorente",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2020-05-14",
+    "fecha_mensaje": "14/5/20",
+    "turnos": [
+      {
+        "hora_inicio": "23:30",
+        "hora_fin": "00:30",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Daniel Lozano",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Miguel Jiménez",
+          "Segundo Llorente"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Jesús Serna",
+          "Ramiro Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Antonio Melgarejo",
+          "Bernardo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Ángel García"
+        ]
+      },
+      {
+        "hora_inicio": "06:00",
+        "hora_fin": "07:00",
+        "personas": [
+          "Juan Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "06:30",
+        "hora_fin": "07:30",
+        "personas": [
+          "Pepe Azofra",
+          "David Fernández"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Melgarejo",
+      "Bernardo Pollicino",
+      "Daniel Lozano",
+      "David Fernández",
+      "Javi Pollicino",
+      "Jesús Serna",
+      "Juan Pollicino",
+      "Luis Zayas",
+      "Miguel Jiménez",
+      "Pablo Pollicino",
+      "Pepe Azofra",
+      "Ramiro Pollicino",
+      "Segundo Llorente",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2020-06-11",
+    "fecha_mensaje": "12/6/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:45",
+        "hora_fin": "02:00",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:30",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:30",
+        "hora_fin": "05:45",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:30",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Jesus",
+      "Luis Zayas",
+      "P. Enrique",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2020-07-09",
+    "fecha_mensaje": "10/7/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Luis Zayas",
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ramiro",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi Rodríguez",
+      "Jesus",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pablo Pollicino",
+      "Paul",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2020-08-06",
+    "fecha_mensaje": "6/8/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "Cristina Fuentes",
+          "Ana Medina",
+          "Magdalena Pollicino",
+          "Daniel Lozano"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe",
+          "Javier Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Fernando",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique",
+          "P. Juan"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Ana Medina",
+      "Bernardo",
+      "Cristina Fuentes",
+      "Daniel Lozano",
+      "Fernando",
+      "Javier Pollicino",
+      "Jesus",
+      "Magdalena Pollicino",
+      "P. Enrique",
+      "P. Juan",
+      "Paul",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2020-09-10",
+    "fecha_mensaje": "11/9/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Ramiro",
+          "José Carlos",
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javi Pollicino",
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi Pollicino",
+      "Jesús",
+      "José Carlos",
+      "Luis Zayas",
+      "Miguel Jiménez de Cisneros",
+      "P. Enrique",
+      "Paul",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2020-10-08",
+    "fecha_mensaje": "9/10/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Angel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Antonio Gausi"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo",
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Luis Zayas",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Antonio Gausi",
+      "Bernardo",
+      "Javi Rodríguez",
+      "Jesus",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2020-12-10",
+    "fecha_mensaje": "11/12/20",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Javi Pollicino",
+      "Jesús",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-01-14",
+    "fecha_mensaje": "15/1/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Miguel Jiménez de Cisneros",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pepe",
+          "Nicolás"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi Pollicino",
+      "Miguel Jiménez de Cisneros",
+      "Nicolás",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-02-11",
+    "fecha_mensaje": "12/2/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Paul"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Jesus",
+      "P. Enrique",
+      "Paul",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-03-11",
+    "fecha_mensaje": "12/3/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:45",
+        "hora_fin": "01:45",
+        "personas": [
+          "Borja"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesus",
+          "Berna"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Paul",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berna",
+      "Borja",
+      "Javi Pollicino",
+      "Jesus",
+      "P. Enrique",
+      "Paul",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-04-08",
+    "fecha_mensaje": "8/4/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "Borja",
+          "José Luis"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Luis Zayas",
+          "Javi P."
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi R.",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique",
+          "Bernardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Borja",
+      "Javi P.",
+      "Javi R.",
+      "Jesús",
+      "José Luis",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-05-13",
+    "fecha_mensaje": "14/5/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Ramiro",
+          "amigo de Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Luis. Zayas",
+          "Miguel J."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Angel",
+          "Javier P."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi R.",
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique",
+          "Dani"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Bernardo",
+      "Dani",
+      "Javi R.",
+      "Javier P.",
+      "Jesus",
+      "Luis. Zayas",
+      "Miguel J.",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro",
+      "amigo de Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-06-10",
+    "fecha_mensaje": "11/6/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Jesus",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo",
+          "Pepe",
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ramiro",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi P.",
+          "Segundo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi R.",
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique",
+          "y Luis Zayas"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Gonzalo",
+      "Javi P.",
+      "Javi R.",
+      "Jesus",
+      "José Carlos",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro",
+      "Segundo",
+      "y Luis Zayas",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-07-08",
+    "fecha_mensaje": "9/7/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:35",
+        "hora_fin": "01:35",
+        "personas": [
+          "Antonio Gausi",
+          "Gonzalo",
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Angel",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Luis Zayas",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Antonio Gausi",
+      "Bernardo",
+      "Dani",
+      "Gonzalo",
+      "Jesus",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2021-08-05",
+    "fecha_mensaje": "6/8/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:30",
+        "personas": [
+          "Marta"
+        ]
+      },
+      {
+        "hora_inicio": "01:30",
+        "hora_fin": "03:00",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:30",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:30",
+        "hora_fin": "06:15",
+        "personas": [
+          "Magda"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Magda",
+      "Marta",
+      "Pepe"
+    ]
+  },
+  {
+    "fecha": "2021-09-09",
+    "fecha_mensaje": "10/9/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ramiro",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javi Pollicino",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Dani"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Dani",
+      "Javi Pollicino",
+      "Javi Rodríguez",
+      "Jesús",
+      "Luis Zayas",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-10-14",
+    "fecha_mensaje": "15/10/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Bernardo",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Luis Zayas",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javi P.",
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesus",
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jose Luis",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Gonzalo",
+      "Javi P.",
+      "Javi R.",
+      "Jesus",
+      "Jose Luis",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-11-11",
+    "fecha_mensaje": "12/11/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Jose Carlos",
+          "Josito Carreras"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Luis Zayas",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Dani",
+      "Jesus",
+      "Jose Carlos",
+      "Josito Carreras",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2021-12-09",
+    "fecha_mensaje": "10/12/21",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:30",
+        "personas": [
+          "Dani"
+        ]
+      },
+      {
+        "hora_inicio": "02:30",
+        "hora_fin": "03:45",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:45",
+        "hora_fin": "05:00",
+        "personas": [
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique",
+          "Jesús"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Dani",
+      "Gonzalo",
+      "Jesús",
+      "P. Enrique",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2022-01-13",
+    "fecha_mensaje": "14/1/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:30",
+        "hora_fin": "02:45",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "02:45",
+        "hora_fin": "04:00",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesus",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Jesus",
+      "Luis Zayas",
+      "P. Enrique",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2022-02-10",
+    "fecha_mensaje": "11/2/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "José Carlos",
+          "Antonio Gausi",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Ángel",
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jerónimo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Gausi",
+      "Bernardo",
+      "Javi Rodríguez",
+      "Jerónimo",
+      "Jesus",
+      "José Carlos",
+      "Luis Zayas",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2022-03-10",
+    "fecha_mensaje": "11/3/22",
+    "turnos": [
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Borja",
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Angel",
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus",
+          "Jero"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "p. Enrique",
+          "Pepe",
+          "Luis Zayas"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Bernardo",
+      "Borja",
+      "Gonzalo",
+      "Jero",
+      "Jesus",
+      "Jose Carlos",
+      "Luis Zayas",
+      "Pepe",
+      "Ramiro",
+      "p. Enrique"
+    ]
+  },
+  {
+    "fecha": "2022-04-07",
+    "fecha_mensaje": "8/4/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesús Serna",
+          "Francisco de Asís Serna"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo",
+          "Rami"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "p. Enrique",
+          "Jero"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Francisco de Asís Serna",
+      "Gonzalo",
+      "Jero",
+      "Jesús Serna",
+      "Luis Zayas",
+      "Pepe",
+      "Rami",
+      "p. Enrique"
+    ]
+  },
+  {
+    "fecha": "2022-05-12",
+    "fecha_mensaje": "13/5/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pepe",
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "p. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi Rodríguez",
+      "Jesus",
+      "Jose Carlos",
+      "Luis Zayas",
+      "Pepe",
+      "p. Enrique"
+    ]
+  },
+  {
+    "fecha": "2022-06-09",
+    "fecha_mensaje": "10/6/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Josito"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jesus",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Rami"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Luis Zayas",
+          "Gonzalo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Gonzalo",
+      "Javi Pollicino",
+      "Jesus",
+      "Josito",
+      "Luis Zayas",
+      "Pepe",
+      "Rami"
+    ]
+  },
+  {
+    "fecha": "2022-07-21",
+    "fecha_mensaje": "22/7/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Ana",
+          "Marta",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Magda",
+          "Pilar"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Carlos",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique",
+          "Berardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Ana",
+      "Berardo",
+      "Bernardo",
+      "Carlos",
+      "Javi Pollicino",
+      "Jesús",
+      "José Carlos",
+      "Magda",
+      "Marta",
+      "P. Enrique",
+      "Pilar"
+    ]
+  },
+  {
+    "fecha": "2022-08-04",
+    "fecha_mensaje": "5/8/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Leyre",
+          "Carmen",
+          "Cris"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Magda"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesus",
+          "Bernardo P."
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ángel Garcia"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "p. Enrique",
+          "Berardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo P.",
+      "Carmen",
+      "Cris",
+      "Jesus",
+      "Leyre",
+      "Magda",
+      "Pepe",
+      "p. Enrique",
+      "Ángel Garcia"
+    ]
+  },
+  {
+    "fecha": "2022-09-08",
+    "fecha_mensaje": "8/9/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Ángel",
+          "Cucu"
+        ]
+      },
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José María Carrera"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo",
+          "Fernando"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe",
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ramiro",
+          "Javi Lopez"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Javier P.",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berardo",
+      "Bernardo",
+      "Cucu",
+      "Fernando",
+      "Javi Lopez",
+      "Javier P.",
+      "Jesus",
+      "José María Carrera",
+      "P. Enrique",
+      "Pablo Pollicino",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2022-10-13",
+    "fecha_mensaje": "14/10/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Josito",
+          "Cucu"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ramiro",
+          "Javi López"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Gonzalo",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Cucu",
+      "Gonzalo",
+      "Javi López",
+      "Jesus",
+      "Josito",
+      "José Carlos",
+      "P. Enrique",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2022-11-10",
+    "fecha_mensaje": "11/11/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "y Josito"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Ramiro",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Jesús",
+      "José Carlos",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro",
+      "y Josito",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2022-12-08",
+    "fecha_mensaje": "9/12/22",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:30",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Pablo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Jesus",
+      "Juanjo",
+      "P. Pablo",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-01-12",
+    "fecha_mensaje": "13/1/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Carlos",
+          "Josito",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Gonzalo",
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus",
+          "Javi P."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Rami",
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ángel",
+          "Berna"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "José Luis",
+          "P. Pablo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Berna",
+      "Gonzalo",
+      "Javi L.",
+      "Javi P.",
+      "Javi R.",
+      "Jesus",
+      "Josito",
+      "José Carlos",
+      "José Luis",
+      "Juanjo",
+      "P. Pablo",
+      "Rami",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-02-09",
+    "fecha_mensaje": "10/2/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Carlos",
+          "Josito",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:30",
+        "hora_fin": "02:30",
+        "personas": [
+          "Ángel",
+          "Ramiro",
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:30",
+        "hora_fin": "03:30",
+        "personas": [
+          "Berardo",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "P. Ignacio"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Berardo",
+      "Javi Pollicino",
+      "Josito",
+      "José Carlos",
+      "Juanjo",
+      "P. Ignacio",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-03-09",
+    "fecha_mensaje": "9/3/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Berardo",
+          "Jero"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Antonio P-M",
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Ángel"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Berardo",
+      "Bernardo",
+      "Javi R.",
+      "Jero",
+      "Jesus",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-04-13",
+    "fecha_mensaje": "14/4/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Antonio PM"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jesus"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio PM",
+      "Bernardo",
+      "Javi Pollicino",
+      "Jesus",
+      "José Carlos",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-05-11",
+    "fecha_mensaje": "12/5/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Josito",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel G."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesús S."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javier L."
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique",
+          "Gonzalo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Gonzalo",
+      "Javier L.",
+      "Jesús S.",
+      "Josito",
+      "José Carlos",
+      "Juanjo",
+      "P. Enrique",
+      "Ángel G."
+    ]
+  },
+  {
+    "fecha": "2023-06-08",
+    "fecha_mensaje": "9/6/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:45",
+        "hora_fin": "01:45",
+        "personas": [
+          "José Carlos",
+          "Josito",
+          "Juanjo",
+          "y Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel G."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesús S."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javier L.",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javier L.",
+      "Jesús S.",
+      "Josito",
+      "José Carlos",
+      "Juanjo",
+      "P. Enrique",
+      "Ramiro",
+      "y Luis Zayas",
+      "Ángel G."
+    ]
+  },
+  {
+    "fecha": "2023-07-13",
+    "fecha_mensaje": "14/7/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:45",
+        "hora_fin": "01:45",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Josito",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Berardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Angel"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesus"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Berardo",
+      "Bernardo",
+      "Jesus",
+      "Josito",
+      "Luis Zayas",
+      "Pablo Pollicino"
+    ]
+  },
+  {
+    "fecha": "2023-09-14",
+    "fecha_mensaje": "15/9/23",
+    "turnos": [
+      {
+        "hora_inicio": "01:30",
+        "hora_fin": "02:30",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javier L."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesús",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javier L.",
+      "Jesús",
+      "P. Enrique",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-10-12",
+    "fecha_mensaje": "12/10/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:30",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "01:30",
+        "hora_fin": "02:45",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "02:45",
+        "hora_fin": "04:00",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javier P."
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javier P.",
+      "Jesús",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-11-09",
+    "fecha_mensaje": "10/11/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Josito",
+          "José Carlos",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javi L.",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi P.",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Antonio P-M",
+          "Pepe"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Gonzalo",
+      "Javi L.",
+      "Javi P.",
+      "Jesús",
+      "Josito",
+      "José Carlos",
+      "Juanjo",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2023-12-14",
+    "fecha_mensaje": "15/12/23",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javier López",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesús"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Javier López",
+      "Jesús",
+      "Luis Zayas",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-01-11",
+    "fecha_mensaje": "12/1/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Carlos",
+          "Luis Zayas",
+          "y Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javi L.",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesús",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi L.",
+      "Javi R.",
+      "Jesús",
+      "José Carlos",
+      "Juanjo",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pepe",
+      "y Gonzalo",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-02-08",
+    "fecha_mensaje": "9/2/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Carlos",
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jesús",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Gonzalo",
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Gonzalo",
+      "Javi L.",
+      "Jesús",
+      "José Carlos",
+      "Luis Zayas",
+      "P. Enrique",
+      "Pepe",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-03-14",
+    "fecha_mensaje": "15/3/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Angel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesús",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Antonio P-M"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Antonio P-M",
+      "Bernardo",
+      "Jesús",
+      "Luis Zayas",
+      "Pepe",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2024-04-11",
+    "fecha_mensaje": "12/4/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "José Carlos",
+          "Juan José"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesús",
+          "Gonzalo U.",
+          "Javier R."
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Gonzalo U.",
+      "Javier R.",
+      "Jesús",
+      "José Carlos",
+      "Juan José",
+      "Pepe",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-05-09",
+    "fecha_mensaje": "10/5/24",
+    "turnos": [
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "José Carlos",
+          "Juan José",
+          "Josito",
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Antonio P-M",
+          "Fernando",
+          "Pepe Lara"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ramiro",
+          "Jesus",
+          "Javi L"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo",
+          "Jose Luis"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Gonzalo U.",
+          "P. Gabriel"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Fernando",
+      "Gonzalo U.",
+      "Javi L",
+      "Jesus",
+      "Jose Luis",
+      "Josito",
+      "José Carlos",
+      "Juan José",
+      "P. Gabriel",
+      "Pepe Lara",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-06-13",
+    "fecha_mensaje": "14/6/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Carlos",
+          "y Javi P."
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Angel G.",
+          "Gonzalo U."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Bernardo",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Josito"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ramiro",
+          "Javi López"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe",
+          "Jesús",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel G.",
+      "Antonio P-M",
+      "Bernardo",
+      "Gonzalo U.",
+      "Javi López",
+      "Jesús",
+      "Josito",
+      "José Carlos",
+      "P. Enrique",
+      "Pablo Pollicino",
+      "Pepe",
+      "Ramiro",
+      "y Javi P."
+    ]
+  },
+  {
+    "fecha": "2024-07-18",
+    "fecha_mensaje": "19/7/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Luis Z.",
+          "y varias"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Magda",
+          "Ana"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javi López"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo",
+          "Jesús",
+          "Pilar Cardenas"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Ana",
+      "Bernardo",
+      "Javi López",
+      "Javi Pollicino",
+      "Jesús",
+      "Luis Z.",
+      "Magda",
+      "Pilar Cardenas",
+      "Ramiro",
+      "y varias"
+    ]
+  },
+  {
+    "fecha": "2024-08-01",
+    "fecha_mensaje": "2/8/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Paula"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Carmen"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Teresa",
+          "Isabella"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Javi Pollicino"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Carmen",
+      "Isabella",
+      "Javi Pollicino",
+      "Jesús",
+      "Pablo Pollicino",
+      "Paula",
+      "Teresa",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-09-12",
+    "fecha_mensaje": "13/9/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Rami",
+          "Josito"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Juanjo",
+          "Pepe"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi L.",
+      "Jesús",
+      "Josito",
+      "Juanjo",
+      "Pepe",
+      "Rami",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-10-10",
+    "fecha_mensaje": "10/10/24",
+    "turnos": [
+      {
+        "hora_inicio": "23:45",
+        "hora_fin": "00:45",
+        "personas": [
+          "Josito",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Pepe Lara"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Pablo P."
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Angel"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Ramiro",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Pepe Azofra"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Bernardo",
+      "Jesús",
+      "Josito",
+      "Juanjo",
+      "Pablo P.",
+      "Pepe Azofra",
+      "Pepe Lara",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2024-11-14",
+    "fecha_mensaje": "15/11/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:20",
+        "hora_fin": "01:20",
+        "personas": [
+          "Luis Zayas",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ramiro",
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesús",
+          "Gonzalo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Gonzalo",
+      "Javi L.",
+      "Jesús",
+      "Juanjo",
+      "Luis Zayas",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2024-12-12",
+    "fecha_mensaje": "13/12/24",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Jose Carlos",
+          "Josito",
+          "y Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Gonzalo"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Gonzalo",
+      "Jesús",
+      "Jose Carlos",
+      "Josito",
+      "Ramiro",
+      "y Juanjo",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2025-01-09",
+    "fecha_mensaje": "10/1/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Jose Carlos",
+          "y Antonio Pérez"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javi L.",
+          "Jero B."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jesús",
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi P.",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Gonzalo",
+      "Javi L.",
+      "Javi P.",
+      "Jero B.",
+      "Jesús",
+      "Jose Carlos",
+      "Pepe",
+      "Ramiro",
+      "y Antonio Pérez",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2025-02-13",
+    "fecha_mensaje": "14/2/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Jose Carlos",
+          "y Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo",
+          "Jero B."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "José Manuel",
+          "Pepe L."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel",
+          "Pepe A."
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Antonio Pérez",
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jesús"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez",
+      "Bernardo",
+      "Javi L.",
+      "Jero B.",
+      "Jesús",
+      "Jose Carlos",
+      "José Manuel",
+      "Pepe A.",
+      "Pepe L.",
+      "y Luis Zayas",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2025-03-13",
+    "fecha_mensaje": "14/3/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Jose Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe L.",
+          "Blas Granada"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "José Manuel Vives",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ramiro",
+          "Javi R."
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jerónimo",
+          "Jesús Serna"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo",
+          "Pepe A."
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Blas Granada",
+      "Javi R.",
+      "Jerónimo",
+      "Jesús Serna",
+      "Jose Carlos",
+      "José Manuel Vives",
+      "Pepe A.",
+      "Pepe L.",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2025-04-10",
+    "fecha_mensaje": "11/4/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Marta",
+          "Flora",
+          "Aránzazu",
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe L.",
+          "Fer. P.",
+          "Andrés Arévalo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "José Manuel Vives",
+          "Ángel G."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Gonzalo",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Jerónimo",
+          "Javi P."
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Andrés Arévalo",
+      "Aránzazu",
+      "Bernardo",
+      "Fer. P.",
+      "Flora",
+      "Gonzalo",
+      "Javi L.",
+      "Javi P.",
+      "Jerónimo",
+      "José Manuel Vives",
+      "Luis Zayas",
+      "Marta",
+      "Pepe L.",
+      "Ángel G."
+    ]
+  },
+  {
+    "fecha": "2025-05-08",
+    "fecha_mensaje": "9/5/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe L.",
+          "Jaime Terres",
+          "Pepe A."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel G.",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesús",
+          "José Manuel Vives"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi L.",
+          "Jeronimo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo",
+          "Gonzalo",
+          "Javi R.",
+          "y P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Gonzalo",
+      "Jaime Terres",
+      "Javi L.",
+      "Javi R.",
+      "Jeronimo",
+      "Jesús",
+      "José Carlos",
+      "José Manuel Vives",
+      "Pepe A.",
+      "Pepe L.",
+      "y P. Enrique",
+      "Ángel G."
+    ]
+  },
+  {
+    "fecha": "2025-06-12",
+    "fecha_mensaje": "13/6/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:20",
+        "hora_fin": "01:20",
+        "personas": [
+          "José Carlos",
+          "Luis Zayas",
+          "Jeronimo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel G."
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi L.",
+          "José Manuel Vives"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pepe A."
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Javi L.",
+      "Jeronimo",
+      "José Carlos",
+      "José Manuel Vives",
+      "Luis Zayas",
+      "Pepe A.",
+      "Ángel G."
+    ]
+  },
+  {
+    "fecha": "2025-07-17",
+    "fecha_mensaje": "18/7/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "María Pola",
+          "José Carlos",
+          "Luis Z.",
+          "Luiszayasjunior"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Emilio"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Fernando"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Pilar G."
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Emilio",
+      "Fernando",
+      "Javi L.",
+      "José Carlos",
+      "Luis Z.",
+      "Luiszayasjunior",
+      "María Pola",
+      "Pilar G."
+    ]
+  },
+  {
+    "fecha": "2025-08-07",
+    "fecha_mensaje": "8/8/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:45",
+        "personas": [
+          "Javi Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "01:45",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jose Manuel Vives"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "05:00",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:15",
+        "personas": [
+          "Luis Pollicino"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo",
+      "Javi Rodríguez",
+      "Jose Manuel Vives",
+      "Luis Pollicino"
+    ]
+  },
+  {
+    "fecha": "2025-09-11",
+    "fecha_mensaje": "12/9/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo",
+          "Javi P."
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe",
+          "Rami"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Angel",
+          "Jero"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Javi L.",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "P. Angel Luis",
+          "José Luis P."
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Antonio P-M",
+      "Bernardo",
+      "Javi L.",
+      "Javi P.",
+      "Jero",
+      "José Luis P.",
+      "Luis Zayas",
+      "P. Angel Luis",
+      "Pepe",
+      "Rami"
+    ]
+  },
+  {
+    "fecha": "2025-10-09",
+    "fecha_mensaje": "10/10/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas",
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe Azofra",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jero",
+          "Gonzalo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo",
+          "Pablo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Ángel"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Antonio P-M"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Gonzalo",
+      "Javi L.",
+      "Jero",
+      "Luis Zayas",
+      "Pablo Pollicino",
+      "Pepe Azofra",
+      "Ramiro",
+      "Ángel"
+    ]
+  },
+  {
+    "fecha": "2025-11-13",
+    "fecha_mensaje": "14/11/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pepe Lara"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Jero",
+          "Angel"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Antonio P-M"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel",
+      "Antonio P-M",
+      "Bernardo",
+      "Jero",
+      "José Carlos",
+      "Luis Zayas",
+      "Pepe Azofra",
+      "Pepe Lara"
+    ]
+  },
+  {
+    "fecha": "2025-12-11",
+    "fecha_mensaje": "12/12/25",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jerónimo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Gonzalo U.",
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javier L.",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Antonio P-M"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Bernardo",
+      "Gonzalo U.",
+      "Javier L.",
+      "Jerónimo",
+      "Luis Zayas",
+      "Pepe Azofra",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2026-01-08",
+    "fecha_mensaje": "9/1/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:25",
+        "hora_fin": "01:25",
+        "personas": [
+          "Luis Zayas"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Bernardo",
+          "JL Parrondo"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Pepe A.",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Jesus",
+          "Ramiro"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Angel G."
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Gonzalo U.",
+          "Borja Vargas"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Angel G.",
+      "Antonio P-M",
+      "Bernardo",
+      "Borja Vargas",
+      "Gonzalo U.",
+      "JL Parrondo",
+      "Jesus",
+      "Luis Zayas",
+      "Pepe A.",
+      "Ramiro"
+    ]
+  },
+  {
+    "fecha": "2026-02-12",
+    "fecha_mensaje": "13/2/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Luis Zayas",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Ángel G.",
+          "Javi P."
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Berardo",
+          "Rodrigo L.",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Jesus",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Ramiro",
+          "Javi L."
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Gonzalo U.",
+          "José María B.",
+          "Pepe",
+          "Jaume"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio P-M",
+      "Berardo",
+      "Bernardo",
+      "Gonzalo U.",
+      "Jaume",
+      "Javi L.",
+      "Javi P.",
+      "Jesus",
+      "José Carlos",
+      "José María B.",
+      "Luis Zayas",
+      "Pepe",
+      "Ramiro",
+      "Rodrigo L.",
+      "Ángel G."
+    ]
+  },
+  {
+    "fecha": "2026-03-12",
+    "fecha_mensaje": "13/3/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Luis Zayas",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Ángel G.",
+          "Antonio P-M"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Pepe L.",
+          "Jesús"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Javi R.",
+          "Bernardo"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Ramiro",
+          "Pepe A."
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Berardo",
+          "Ignacio Castiñeira",
+          "Javi L.",
+          "Alejandro Pollicino"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Alejandro Pollicino",
+      "Antonio P-M",
+      "Berardo",
+      "Bernardo",
+      "Ignacio Castiñeira",
+      "Javi L.",
+      "Javi R.",
+      "Jesús",
+      "José Carlos",
+      "Luis Zayas",
+      "Pepe A.",
+      "Pepe L.",
+      "Ramiro",
+      "Ángel G."
+    ]
+  },
+  {
+    "fecha": "2026-04-09",
+    "fecha_mensaje": "9/4/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas",
+          "Emilio Carpio",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Ángel García",
+          "Jesús Serna"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javier López",
+          "Antonio Pérez-Mosso"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Jaume Vives"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Juan Pollicino",
+          "Berardo Castiñeira",
+          "Ignacio Castiñeira"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez-Mosso",
+      "Berardo Castiñeira",
+      "Emilio Carpio",
+      "Ignacio Castiñeira",
+      "Jaume Vives",
+      "Javier López",
+      "Jesús Serna",
+      "José Carlos",
+      "Juan Pollicino",
+      "Luis Zayas",
+      "Pepe Azofra",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2026-05-14",
+    "fecha_mensaje": "14/5/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:15",
+        "hora_fin": "01:15",
+        "personas": [
+          "Luis Zayas",
+          "Luis Zayas Jr",
+          "Jesús Serna"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javier Rodríguez",
+          "Antonio Pérez-Mosso"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Javier López",
+          "Emilio Carpio"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel García",
+          "Gonzalo Ulloa"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo Pollicino",
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Juan Pollicino",
+          "Ramiro Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "05:45",
+        "hora_fin": "06:15",
+        "personas": [
+          "Tomás Pollicino",
+          "Luis Pollicino",
+          "Ángel García Medina",
+          "Nicolás Azofra"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez-Mosso",
+      "Bernardo Pollicino",
+      "Emilio Carpio",
+      "Gonzalo Ulloa",
+      "Javier López",
+      "Javier Rodríguez",
+      "Jesús Serna",
+      "Juan Pollicino",
+      "Luis Pollicino",
+      "Luis Zayas",
+      "Luis Zayas Jr",
+      "Nicolás Azofra",
+      "Pepe Azofra",
+      "Ramiro Pollicino",
+      "Tomás Pollicino",
+      "Ángel García",
+      "Ángel García Medina"
+    ]
+  },
+  {
+    "fecha": "2026-06-12",
+    "fecha_mensaje": "12/6/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Luis Zayas",
+          "Antonio Pérez-Mosso"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Bernardo Pollicino",
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Javier López",
+          "Ángel García"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Jesús Serna",
+          "Ramiro Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Pablo Pollicino",
+          "Juan Corchado"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Ignacio Castiñeira",
+          "Berardo Castiñeira",
+          "Gonzalo Ulloa",
+          "Javier Rodríguez"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez-Mosso",
+      "Berardo Castiñeira",
+      "Bernardo Pollicino",
+      "Gonzalo Ulloa",
+      "Ignacio Castiñeira",
+      "Javier López",
+      "Javier Rodríguez",
+      "Jesús Serna",
+      "Juan Corchado",
+      "Luis Zayas",
+      "Pablo Pollicino",
+      "Pepe Azofra",
+      "Ramiro Pollicino",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2026-08-06",
+    "fecha_mensaje": "6/8/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "José Carlos",
+          "Paula Garibay",
+          "Blanca Lizárraga"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Rocio Palomar",
+          "Lurdes",
+          "Mirian"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Tere Cabrerizo",
+          "Magdalena Pollicino",
+          "Pilar Cardenas"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Jesús Serna",
+          "Ángel García",
+          "Miriam García Medina"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Javier López"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Berardo Castiñeira",
+          "Antonio Pérez-Mosso",
+          "Ignacio Castiñeira",
+          "Rodrigo Castiñeira",
+          "Pablo Pérez-Mosso",
+          "Javier Pérez-Mosso"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez-Mosso",
+      "Berardo Castiñeira",
+      "Blanca Lizárraga",
+      "Ignacio Castiñeira",
+      "Javier López",
+      "Javier Pérez-Mosso",
+      "Jesús Serna",
+      "José Carlos",
+      "Lurdes",
+      "Magdalena Pollicino",
+      "Miriam García Medina",
+      "Mirian",
+      "Pablo Pérez-Mosso",
+      "Paula Garibay",
+      "Pilar Cardenas",
+      "Rocio Palomar",
+      "Rodrigo Castiñeira",
+      "Tere Cabrerizo",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2026-09-10",
+    "fecha_mensaje": "10/9/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:25",
+        "hora_fin": "01:25",
+        "personas": [
+          "Luis Zayas",
+          "José Carlos",
+          "Javi Echeve",
+          "Santiago Echeve"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Javier Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Ángel García"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Antonio Pérez-Mosso"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Berardo Castiñeira",
+          "Berardo Castiñeira Lorenzo",
+          "Ignacio Castiñeira",
+          "Rodrigo Castiñeira",
+          "P. Enrique"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez-Mosso",
+      "Berardo Castiñeira",
+      "Berardo Castiñeira Lorenzo",
+      "Ignacio Castiñeira",
+      "Javi Echeve",
+      "Javier Rodríguez",
+      "José Carlos",
+      "Juanjo",
+      "Luis Zayas",
+      "P. Enrique",
+      "Rodrigo Castiñeira",
+      "Santiago Echeve",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2026-10-08",
+    "fecha_mensaje": "8/10/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas",
+          "Ramiro Pollicino",
+          "José Carlos"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Pablo Pollicino",
+          "Diego D'Arche"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel García"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javier López",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Bernardo Pollicino",
+          "Gonzalo Ulloa"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Ignacio Castiñeira",
+          "Berardo Castiñeira",
+          "Antonio Pérez-Mosso",
+          "Rubén Barrial",
+          "Pepe Azofra",
+          "Nicolás Azofra",
+          "Luis Pollicino"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez-Mosso",
+      "Berardo Castiñeira",
+      "Bernardo Pollicino",
+      "Diego D'Arche",
+      "Gonzalo Ulloa",
+      "Ignacio Castiñeira",
+      "Javier López",
+      "José Carlos",
+      "Juanjo",
+      "Luis Pollicino",
+      "Luis Zayas",
+      "Nicolás Azofra",
+      "Pablo Pollicino",
+      "Pepe Azofra",
+      "Ramiro Pollicino",
+      "Rubén Barrial",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2026-11-12",
+    "fecha_mensaje": "12/11/26",
+    "turnos": [
+      {
+        "hora_inicio": "00:30",
+        "hora_fin": "01:30",
+        "personas": [
+          "Luis Zayas",
+          "Pablo Pollicino",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:15",
+        "hora_fin": "02:15",
+        "personas": [
+          "Jerónimo",
+          "Ramiro Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:15",
+        "hora_fin": "03:15",
+        "personas": [
+          "Ángel García",
+          "Gonzalo Ulloa"
+        ]
+      },
+      {
+        "hora_inicio": "03:15",
+        "hora_fin": "04:15",
+        "personas": [
+          "Javier López",
+          "Jesús Serna"
+        ]
+      },
+      {
+        "hora_inicio": "04:15",
+        "hora_fin": "05:15",
+        "personas": [
+          "Pepe Azofra"
+        ]
+      },
+      {
+        "hora_inicio": "05:15",
+        "hora_fin": "06:15",
+        "personas": [
+          "Bernardo Pollicino"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Bernardo Pollicino",
+      "Gonzalo Ulloa",
+      "Javier López",
+      "Jerónimo",
+      "Jesús Serna",
+      "Juanjo",
+      "Luis Zayas",
+      "Pablo Pollicino",
+      "Pepe Azofra",
+      "Ramiro Pollicino",
+      "Ángel García"
+    ]
+  },
+  {
+    "fecha": "2026-12-10",
+    "fecha_mensaje": "10/12/26",
+    "turnos": [
+      {
+        "hora_inicio": "23:30",
+        "hora_fin": "00:00",
+        "personas": [
+          "Luis Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "00:00",
+        "hora_fin": "01:00",
+        "personas": [
+          "Luis Zayas",
+          "Pablo Pollicino",
+          "Juanjo"
+        ]
+      },
+      {
+        "hora_inicio": "01:00",
+        "hora_fin": "02:00",
+        "personas": [
+          "Jerónimo",
+          "Bernardo Pollicino"
+        ]
+      },
+      {
+        "hora_inicio": "02:00",
+        "hora_fin": "03:00",
+        "personas": [
+          "Pepe Azofra",
+          "Ángel García",
+          "Javier Rodríguez"
+        ]
+      },
+      {
+        "hora_inicio": "03:00",
+        "hora_fin": "04:00",
+        "personas": [
+          "Jesús Serna",
+          "Antonio Pérez-Mosso",
+          "Jaume Vives"
+        ]
+      },
+      {
+        "hora_inicio": "04:00",
+        "hora_fin": "05:00",
+        "personas": [
+          "Ramiro Pollicino",
+          "Javier López"
+        ]
+      },
+      {
+        "hora_inicio": "05:00",
+        "hora_fin": "06:00",
+        "personas": [
+          "Berardo Castiñeira",
+          "Ignacio Castiñeira",
+          "Rodrigo Castiñeira",
+          "P. Juan Ganuza"
+        ]
+      }
+    ],
+    "todas_personas": [
+      "Antonio Pérez-Mosso",
+      "Berardo Castiñeira",
+      "Bernardo Pollicino",
+      "Ignacio Castiñeira",
+      "Jaume Vives",
+      "Javier López",
+      "Javier Rodríguez",
+      "Jerónimo",
+      "Jesús Serna",
+      "Juanjo",
+      "Luis Pollicino",
+      "Luis Zayas",
+      "P. Juan Ganuza",
+      "Pablo Pollicino",
+      "Pepe Azofra",
+      "Ramiro Pollicino",
+      "Rodrigo Castiñeira",
+      "Ángel García"
+    ]
+  }
+]
